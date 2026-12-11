@@ -1,0 +1,90 @@
+
+==============================================================================
+FISHCARE - STAGE 2b - APPLY MAPPING, GROUPS, DUPLICATES
+==============================================================================
+Created on : 2026-11-29 21:18:10
+
+------------------------------------------------------------------------------
+1. MAPPING FILE CHECK
+------------------------------------------------------------------------------
+Mapping rows: 26  - no blanks, no spelling variants, nothing missing.
+
+------------------------------------------------------------------------------
+2. WHAT HAPPENED TO THE IMAGES
+------------------------------------------------------------------------------
+    9742  kept
+    4127  excluded_mapping
+     793  duplicate
+       3  label_conflict
+   14665  total in inventory
+
+Of the kept images, 2137 are inside .7z archives and are NOT yet checked for
+exact duplicates (Stage 2c does that while extracting them).
+
+------------------------------------------------------------------------------
+3. KEPT IMAGES PER CLASS
+------------------------------------------------------------------------------
+'groups' = estimated number of different photos (copies of one photo count once).
+
+Aeromoniasis
+    images:  2830    groups:   413
+    from: archive5_south_asia 250, yolov8_fish_disease_v1i 2580
+Bacterial Gill Disease
+    images:   524    groups:   502
+    from: archive5_south_asia 249, matsyadx_bd 275
+Bacterial Red Disease
+    images:   901    groups:   887
+    from: archive5_south_asia 248, matsyadx_bd 653
+Branchitis
+    images:  1290    groups:    86
+    from: yolov8_fish_disease_v1i 1290
+EUS (Epizootic Ulcerative Syndrome)
+    images:   332    groups:   332
+    from: matsyadx_bd 332
+Fungal Disease (Saprolegniasis)
+    images:   251    groups:   237
+    from: archive5_south_asia 250, yolov8_fish_disease_v1i 1
+Healthy
+    images:  1228    groups:  1204
+    from: archive5_south_asia 250, matsyadx_bd 877, yolov8_fish_disease_v1i 101
+Keratitis
+    images:   899    groups:    60
+    from: yolov8_fish_disease_v1i 899
+Lymphocystis
+    images:   975    groups:    65
+    from: yolov8_fish_disease_v1i 975
+Parasitic Disease
+    images:   262    groups:   251
+    from: archive5_south_asia 249, yolov8_fish_disease_v1i 13
+Viral White Tail Disease
+    images:   250    groups:   233
+    from: archive5_south_asia 250
+
+Classes: 11   Kept images: 9742   Groups: 4270
+
+------------------------------------------------------------------------------
+4. EXACT DUPLICATES (identical file contents)
+------------------------------------------------------------------------------
+Sets of identical files in the SAME class      : 789 (793 extra files marked 'duplicate')
+Sets of identical files in DIFFERENT classes   : 1 (3 images marked 'label_conflict')
+
+Examples - same class (first 8):
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (1).jpeg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (1).jpeg
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (1).jpg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (1).jpg
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (1).png  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (1).png
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (10).jpg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (10).jpg
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (11).jpg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (11).jpg
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (116).jpg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (116).jpg
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (117).jpg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (117).jpg
+  - Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease/Bacterial Red disease (12).jpg  |  Bacterial Red Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease/Bacterial Red disease (12).jpg
+
+Examples - label conflict (first 8):
+  - Bacterial Gill Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial gill disease/Bacterial gill disease (35).jpg  |  Bacterial Gill Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial gill disease/Bacterial gill disease (35).jpg  |  Parasitic Disease: archive (5)/Freshwater Fish Disease Aquaculture in south asia/Train/Parasitic diseases/Parasitic diseases (240).jpg
+
+------------------------------------------------------------------------------
+5. WHAT THIS DOES NOT CATCH YET
+------------------------------------------------------------------------------
+Exact fingerprints only find byte-identical files. Flipped, resized or re-saved copies of
+one photo have different fingerprints. Name-based groups catch many Roboflow copies, but
+the same photo can also appear in two different datasets. A picture-similarity check is
+planned after Stage 2c, once all images are in our clean folder.

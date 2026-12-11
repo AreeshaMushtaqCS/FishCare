@@ -1,0 +1,75 @@
+{
+  "created": "2026-12-05T21:31:50.446524",
+  "scikit_learn": "1.8.0",
+  "classes": [
+    "Aeromoniasis",
+    "Bacterial Gill Disease",
+    "Bacterial Red Disease",
+    "Branchitis",
+    "EUS (Epizootic Ulcerative Syndrome)",
+    "Fungal Disease (Saprolegniasis)",
+    "Healthy",
+    "Keratitis",
+    "Lymphocystis",
+    "Parasitic Disease",
+    "Viral White Tail Disease"
+  ],
+  "image_size": 128,
+  "feature_layout": {
+    "color": 47,
+    "texture": 40,
+    "hog": 1764
+  },
+  "best_model_by_cv": "Gradient Boosting",
+  "cv_results": {
+    "Logistic Regression": {
+      "macro_f1": 0.5183284534031178,
+      "macro_f1_std": 0.013520517527769161,
+      "accuracy": 0.5475952796794451,
+      "seconds": 272.55491852760315,
+      "file": "Logistic_Regression.joblib"
+    },
+    "SVM (RBF kernel)": {
+      "macro_f1": 0.5466337640453063,
+      "macro_f1_std": 0.01707574303808388,
+      "accuracy": 0.6034391141114609,
+      "seconds": 83.17810797691345,
+      "file": "SVM__RBF_kernel.joblib"
+    },
+    "k-Nearest Neighbours": {
+      "macro_f1": 0.3555517614283194,
+      "macro_f1_std": 0.015076298871292762,
+      "accuracy": 0.44644480376734685,
+      "seconds": 21.41318917274475,
+      "file": "k_Nearest_Neighbours.joblib"
+    },
+    "Random Forest": {
+      "macro_f1": 0.6532591418554461,
+      "macro_f1_std": 0.028829850754650558,
+      "accuracy": 0.702986102486768,
+      "seconds": 144.36064314842224,
+      "file": "Random_Forest.joblib"
+    },
+    "Gradient Boosting": {
+      "macro_f1": 0.7028600372179021,
+      "macro_f1_std": 0.030684033857524697,
+      "accuracy": 0.7781569180786814,
+      "seconds": 422.996787071228,
+      "file": "Gradient_Boosting.joblib"
+    }
+  },
+  "baselines": {
+    "Baseline: random guess": {
+      "macro_f1": 0.0778302862811155,
+      "macro_f1_std": 0.007840315383967589,
+      "accuracy": 0.08886801028292882
+    },
+    "Baseline: brightness + sharpness only": {
+      "macro_f1": 0.23896928919060456,
+      "macro_f1_std": 0.01331549458136219,
+      "accuracy": 0.26979676929899943
+    }
+  },
+  "split_file": "data/splits/split_v1.csv",
+  "note": "Models are trained on the TRAIN part only. The test part is untouched until Stage 5."
+}

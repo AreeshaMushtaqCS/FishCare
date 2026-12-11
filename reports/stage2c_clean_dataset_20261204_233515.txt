@@ -1,0 +1,79 @@
+
+==============================================================================
+FISHCARE - STAGE 2c - BUILD THE CLEAN DATASET
+==============================================================================
+Created on : 2026-12-04 23:35:15
+
+------------------------------------------------------------------------------
+1. DISK SPACE
+------------------------------------------------------------------------------
+Images to place in the clean dataset : 9742  (5.2 GB)
+Space needed (with safety margin)    : 6.7 GB
+Free space on the project drive      : 36.8 GB
+
+------------------------------------------------------------------------------
+2. EXTRACTING FROM .7z ARCHIVES (into data/_stg)
+------------------------------------------------------------------------------
+  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Gill Diseases.7z: 275/275 images extracted
+  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Red Diseases.7z: 653/653 images extracted
+  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Epizootic Ulcerative Syndrome (EUS).7z: 332/332 images extracted
+  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Healthy Fish.7z: 877/877 images extracted
+
+------------------------------------------------------------------------------
+3. DUPLICATE CHECK INCLUDING THE .7z IMAGES
+------------------------------------------------------------------------------
+Additional exact duplicates found      : 0
+Additional images with label conflicts : 0
+
+------------------------------------------------------------------------------
+4. FINAL STATUS OF ALL INVENTORY IMAGES
+------------------------------------------------------------------------------
+    9742  kept
+    4127  excluded_mapping
+     793  duplicate
+       3  label_conflict
+   14665  total
+
+------------------------------------------------------------------------------
+5. THE CLEAN DATASET
+------------------------------------------------------------------------------
+Location: C:\Users\My Device\PycharmProjects\FishCare\data\clean
+'groups' = estimated different photos (copies of one photo count once).
+
+Aeromoniasis
+    images:  2830    groups:   413
+    from: archive5_south_asia 250, yolov8_fish_disease_v1i 2580
+Bacterial_Gill_Disease
+    images:   524    groups:   502
+    from: archive5_south_asia 249, matsyadx_bd 275
+Bacterial_Red_Disease
+    images:   901    groups:   887
+    from: archive5_south_asia 248, matsyadx_bd 653
+Branchitis
+    images:  1290    groups:    86
+    from: yolov8_fish_disease_v1i 1290
+EUS_Epizootic_Ulcerative_Syndrome
+    images:   332    groups:   332
+    from: matsyadx_bd 332
+Fungal_Disease_Saprolegniasis
+    images:   251    groups:   237
+    from: archive5_south_asia 250, yolov8_fish_disease_v1i 1
+Healthy
+    images:  1228    groups:  1204
+    from: archive5_south_asia 250, matsyadx_bd 877, yolov8_fish_disease_v1i 101
+Keratitis
+    images:   899    groups:    60
+    from: yolov8_fish_disease_v1i 899
+Lymphocystis
+    images:   975    groups:    65
+    from: yolov8_fish_disease_v1i 975
+Parasitic_Disease
+    images:   262    groups:   251
+    from: archive5_south_asia 249, yolov8_fish_disease_v1i 13
+Viral_White_Tail_Disease
+    images:   250    groups:   233
+    from: archive5_south_asia 250
+
+Total images: 9742   Total groups: 4270   Classes: 11
+Files in data/clean on disk: 9742
+Size of the clean dataset  : 5.2 GB   (images shrunk: 0, max side setting: off)

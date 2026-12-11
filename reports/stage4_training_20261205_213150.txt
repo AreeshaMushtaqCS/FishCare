@@ -1,0 +1,73 @@
+==============================================================================
+FISHCARE - STAGE 4 - SPLIT, TRAIN AND COMPARE MODELS
+==============================================================================
+Created on : 2026-12-05 21:31:50
+Images: 9707   Classes: 11   Groups: 2774   Features: 1851 (87 colour+texture, 1764 HOG)
+Split: created C:\Users\My Device\PycharmProjects\FishCare\data\splits\split_v1.csv
+
+------------------------------------------------------------------------------
+1. THE SPLIT (by group: no photo is on both sides)
+------------------------------------------------------------------------------
+class                                  train img train grp  test img  test grp
+Aeromoniasis                                2248       301       563        79
+Bacterial Gill Disease                       419       259       104        64
+Bacterial Red Disease                        713       407       178       101
+Branchitis                                  1035        56       255        14
+EUS (Epizootic Ulcerative Syndrome)          265        90        67        23
+Fungal Disease (Saprolegniasis)              198       179        50        48
+Healthy                                      982       479       246       106
+Keratitis                                    720        47       179        12
+Lymphocystis                                 780        45       195        12
+Parasitic Disease                            208       185        52        46
+Viral White Tail Disease                     200       175        50        46
+TOTAL                                       7768      2223      1939       551
+
+Datasets on each side (images):
+  archive5_south_asia          train   1380   test    347
+  matsyadx_bd                  train   1787   test    350
+  yolov8_fish_disease_v1i      train   4601   test   1242
+
+------------------------------------------------------------------------------
+2. CROSS-VALIDATION RESULTS (training part only, 5 folds, photo-weighted)
+------------------------------------------------------------------------------
+macro-F1 = average F1 over the classes (every class counts the same). 1.00 is perfect.
+
+model                                     macro-F1   (+/-)  accuracy  minutes
+Gradient Boosting                            0.703   0.031     0.778      7.0
+Random Forest                                0.653   0.029     0.703      2.4
+SVM (RBF kernel)                             0.547   0.017     0.603      1.4
+Logistic Regression                          0.518   0.014     0.548      4.5
+k-Nearest Neighbours                         0.356   0.015     0.446      0.4
+
+Baseline: random guess                       0.078   0.008     0.089
+Baseline: brightness + sharpness only        0.239   0.013     0.270
+
+The brightness + sharpness baseline is clearly weaker than the real models.
+
+------------------------------------------------------------------------------
+3. BEST MODEL PER CLASS: Gradient Boosting (cross-validation predictions, photo-weighted)
+------------------------------------------------------------------------------
+class                                  precision  recall     F1 train grp
+Aeromoniasis                                0.61    0.82   0.70       301
+Bacterial Gill Disease                      0.84    0.81   0.82       259
+Bacterial Red Disease                       0.82    0.81   0.82       407
+Branchitis                                  0.57    0.52   0.55        56
+EUS (Epizootic Ulcerative Syndrome)         0.83    0.82   0.83        90
+Fungal Disease (Saprolegniasis)             0.75    0.70   0.73       179
+Healthy                                     0.91    0.87   0.89       479
+Keratitis                                   0.37    0.23   0.28        47
+Lymphocystis                                0.68    0.64   0.66        45
+Parasitic Disease                           0.79    0.72   0.75       185
+Viral White Tail Disease                    0.78    0.71   0.74       175
+
+------------------------------------------------------------------------------
+4. FINAL TRAINING (every model on the whole training part)
+------------------------------------------------------------------------------
+  saved C:\Users\My Device\PycharmProjects\FishCare\models\candidates\Logistic_Regression.joblib
+  saved C:\Users\My Device\PycharmProjects\FishCare\models\candidates\SVM__RBF_kernel.joblib
+  saved C:\Users\My Device\PycharmProjects\FishCare\models\candidates\k_Nearest_Neighbours.joblib
+  saved C:\Users\My Device\PycharmProjects\FishCare\models\candidates\Random_Forest.joblib
+  saved C:\Users\My Device\PycharmProjects\FishCare\models\candidates\Gradient_Boosting.joblib
+
+The TEST set was not used for anything in this stage.
+Best model by cross-validation: Gradient Boosting

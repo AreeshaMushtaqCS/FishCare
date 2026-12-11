@@ -1,0 +1,20 @@
+# environment and IDE
+venv/
+.venv/
+.idea/
+__pycache__/
+*.pyc
+
+# big or private data stays on your computer
+data/clean/
+data/features/
+data/preview/
+data/_stg/
+data/inventory/
+data/clean_manifest.csv
+data/clean_manifest_grouped.csv
+models/candidates/
+webapp/instance/
+
+# your own test pictures (may be copyrighted photos from the web)
+/fish*.jpg

@@ -1,0 +1,15 @@
+==============================================================================
+FISHCARE - STAGE 4b - STYLE-NORMALISED FEATURES (v2)
+==============================================================================
+Created on : 2026-12-06 09:56:45   Images: 9707   Workers: 4
+
+Processed successfully : 9707   Failed: 0   Time: 3.5 minutes
+Missing/infinite numbers: 0
+
+Did the pictures become more alike? (measured AFTER normalisation)
+dataset                      images  brightness   sharpness
+archive5_south_asia            1727       0.533     0.00151
+matsyadx_bd                    2137       0.517     0.00203
+yolov8_fish_disease_v1i        5843       0.474     0.00199
+(Stage 3, before normalisation, brightness was 0.55 / 0.60 / 0.42 and sharpness
+ 0.011 / 0.020 / 0.019 for archive5 / MatsyaDx / YOLO.)

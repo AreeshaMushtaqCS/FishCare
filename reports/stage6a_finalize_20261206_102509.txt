@@ -1,0 +1,52 @@
+==============================================================================
+FISHCARE - STAGE 6a - FINALISE THE MODEL
+==============================================================================
+Created on : 2026-12-06 10:25:09
+
+------------------------------------------------------------------------------
+1. CAN WE TRUST THE PROBABILITIES? (train-only model, test photos, photo-weighted)
+------------------------------------------------------------------------------
+Train-only model on the test set: accuracy 0.823, macro-F1 0.782  (same as Stage 5)
+
+model says      photos*   share  was right
+0.0 - 0.4          10      2%        30%
+0.4 - 0.5          13      2%        20%
+0.5 - 0.6          18      3%        26%
+0.6 - 0.7          18      3%        32%
+0.7 - 0.8          28      5%        60%
+0.8 - 0.9          34      6%        70%
+0.9 - 1.0         428     78%        92%
+* photos = groups counted once each.
+
+threshold     answers above it  right among them
+0.5                        96%               85%
+0.6                        92%               87%
+0.7                        89%               89%
+0.8                        84%               91%
+0.9                        78%               92%
+Chosen 'confident' threshold: 0.6
+
+------------------------------------------------------------------------------
+2. TRAINING THE FINAL MODEL ON ALL LABELLED IMAGES
+------------------------------------------------------------------------------
+Trained on 9707 images (2774 photo groups), 11 classes, 1.0 minutes.
+
+------------------------------------------------------------------------------
+3. SELF-CHECK: does fishcare_predict.py give exactly the Stage 3 numbers?
+------------------------------------------------------------------------------
+Largest difference over 25 images: 0.00e+00
+OK: the predictor measures pictures exactly like the training did.
+
+------------------------------------------------------------------------------
+4. SMOKE TEST (saved model + predictor on 6 pictures)
+------------------------------------------------------------------------------
+These pictures were part of the final training, so this only proves that the files work.
+  true: Branchitis                         predicted: Branchitis                         100%  confident
+  true: Healthy                            predicted: Healthy                            100%  confident
+  true: Lymphocystis                       predicted: Lymphocystis                       100%  confident
+  true: Aeromoniasis                       predicted: Aeromoniasis                       100%  confident
+  true: Branchitis                         predicted: Branchitis                         100%  confident
+  true: Bacterial Gill Disease             predicted: Bacterial Gill Disease             100%  confident
+
+Saved: C:\Users\My Device\PycharmProjects\FishCare\models\fishcare_final.joblib
+Saved: C:\Users\My Device\PycharmProjects\FishCare\models\fishcare_final_info.json

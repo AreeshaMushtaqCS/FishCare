@@ -1,0 +1,18 @@
+{
+ "images": 9707,
+ "groups": 2774,
+ "n_sources": 4,
+ "test": {
+  "accuracy": 0.823,
+  "macro_f1": 0.782,
+  "f1_lo": 0.734,
+  "f1_hi": 0.821,
+  "test_groups": 551
+ },
+ "cross_dataset": {
+  "a_to_b": 0.344,
+  "b_to_a": 0.181,
+  "chance": 0.33
+ },
+ "note": "Class scores are for the train-only model on the held-out test photos; the deployed model was retrained on all photos."
+}

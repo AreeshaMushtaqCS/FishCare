@@ -1,0 +1,188 @@
+
+==============================================================================
+FISHCARE - STAGE 1b - DEEP INSPECTION REPORT
+==============================================================================
+Created on     : 2026-11-29 20:03:06
+Folder scanned : C:\Users\My Device\Downloads\fishcare_data
+Mode           : READ-ONLY (nothing is renamed, moved, deleted or extracted)
+
+==============================================================================
+A. YOLO DATASETS (images + labels folders)
+==============================================================================
+
+------------------------------------------------------------------------------
+YOLO split: archive (6)/ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/1. BG
+------------------------------------------------------------------------------
+data.yaml used           : NOT FOUND
+Images                   : 198
+Label files (.txt)       : 198
+Images with no label file: 0
+Label files with no image: 0
+Empty label files        : 0  (image has no annotated object)
+Images with 1 class only : 198
+Images with 2+ classes   : 0  (several objects of different classes)
+
+  id  class name                    images containing it    boxes
+   0  (not in data.yaml)                             198      510
+
+
+------------------------------------------------------------------------------
+YOLO split: archive (6)/ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/2. WSSV
+------------------------------------------------------------------------------
+data.yaml used           : NOT FOUND
+Images                   : 328
+Label files (.txt)       : 328
+Images with no label file: 0
+Label files with no image: 0
+Empty label files        : 0  (image has no annotated object)
+Images with 1 class only : 328
+Images with 2+ classes   : 0  (several objects of different classes)
+
+  id  class name                    images containing it    boxes
+   0  (not in data.yaml)                             328     3035
+
+
+------------------------------------------------------------------------------
+YOLO split: fish disease.v1i.yolov8/train
+------------------------------------------------------------------------------
+data.yaml used           : fish disease.v1i.yolov8/data.yaml
+Images                   : 9011
+Label files (.txt)       : 9011
+Images with no label file: 0
+Label files with no image: 0
+Empty label files        : 269  (image has no annotated object)
+Images with 1 class only : 7085
+Images with 2+ classes   : 1657  (several objects of different classes)
+
+  id  class name                    images containing it    boxes
+   0  1                                                1        1
+   1  Aeromoniasis                                  3972     6342
+   2  branchitis                                    1730     1775
+   3  healthy                                        101     1189
+   4  ichthyophthiriasis                              14       20
+   5  keratitis                                     1797     1946
+   6  lymphocystis                                  1709     1934
+   7  object                                        1133     1853
+   8  saprolegniasis                                   2        3
+
+Roboflow-style names     : 9011 images, but only 3172 different source names.
+  -> about 5839 images look like augmented COPIES of other images.
+     Copies of one photo must never be split across train and test (data leakage).
+
+==============================================================================
+B. '_classes.csv' DATASETS
+==============================================================================
+
+------------------------------------------------------------------------------
+CSV: fishdisease.v1i.multiclass/train/_classes.csv
+------------------------------------------------------------------------------
+Images listed            : 801
+Images with no class set : 0
+Images with 2+ classes   : 0
+
+     252  cloudy-eye
+     150  hemorrhage-skin
+     169  pop-eye
+     230  skin-ulcer
+
+Roboflow-style names     : 801 images, only 723 different source names.
+  -> about 78 images look like augmented COPIES of other images.
+
+------------------------------------------------------------------------------
+CSV: fishdisease.v1i.multiclass/valid/_classes.csv
+------------------------------------------------------------------------------
+Images listed            : 266
+Images with no class set : 0
+Images with 2+ classes   : 0
+
+      84  cloudy-eye
+      50  hemorrhage-skin
+      55  pop-eye
+      77  skin-ulcer
+
+Roboflow-style names     : 266 images, only 259 different source names.
+  -> about 7 images look like augmented COPIES of other images.
+
+==============================================================================
+C. .7z ARCHIVES (file list only, nothing extracted)
+==============================================================================
+
+------------------------------------------------------------------------------
+7Z: MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Gill Diseases.7z
+------------------------------------------------------------------------------
+Size on disk       : 582.2 MB
+Total files        : 275
+Images             : 275  (584.3 MB uncompressed)
+Image types        : .jpg: 275
+YOLO label files   : 0
+
+Folder structure (images counted per folder):
+  +-- Bacterial Gill Diseases/   [275 images]
+  |   +-- Grass_carp_(Ctenopharyngodon idella)/   [106 images]
+  |   +-- Rui_(Labeo rohita)/   [82 images]
+  |   +-- Silver_carp_(Hypophthalmichthys molitrix)/   [87 images]
+
+Folders that directly contain images:
+      106  Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)
+       82  Bacterial Gill Diseases/Rui_(Labeo rohita)
+       87  Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)
+
+------------------------------------------------------------------------------
+7Z: MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Red Diseases.7z
+------------------------------------------------------------------------------
+Size on disk       : 1.5 GB
+Total files        : 653
+Images             : 653  (1.5 GB uncompressed)
+Image types        : .jpg: 653
+YOLO label files   : 0
+
+Folder structure (images counted per folder):
+  +-- Bacterial Red Diseases/   [653 images]
+  |   +-- Grass_carp_(Ctenopharyngodon idella)/   [227 images]
+  |   +-- Rui_(Labeo rohita)/   [266 images]
+  |   +-- Silver_carp_(Hypophthalmichthys molitrix)/   [160 images]
+
+Folders that directly contain images:
+      227  Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)
+      266  Bacterial Red Diseases/Rui_(Labeo rohita)
+      160  Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)
+
+------------------------------------------------------------------------------
+7Z: MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Epizootic Ulcerative Syndrome (EUS).7z
+------------------------------------------------------------------------------
+Size on disk       : 706.0 MB
+Total files        : 332
+Images             : 332  (708.6 MB uncompressed)
+Image types        : .jpg: 332
+YOLO label files   : 0
+
+Folder structure (images counted per folder):
+  +-- Epizootic Ulcerative Syndrome (EUS)/   [332 images]
+  |   +-- Grass_carp_(Ctenopharyngodon idella)/   [86 images]
+  |   +-- Rui_(Labeo rohita)/   [212 images]
+  |   +-- Silver_carp_(Hypophthalmichthys molitrix)/   [34 images]
+
+Folders that directly contain images:
+       86  Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)
+      212  Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)
+       34  Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)
+
+------------------------------------------------------------------------------
+7Z: MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Healthy Fish.7z
+------------------------------------------------------------------------------
+Size on disk       : 2.3 GB
+Total files        : 877
+Images             : 877  (2.3 GB uncompressed)
+Image types        : .jpg: 877
+YOLO label files   : 0
+
+Folder structure (images counted per folder):
+  +-- Healthy Fish/   [877 images]
+  |   +-- Grass_carp_(Ctenopharyngodon idella)/   [222 images]
+  |   +-- Rui_(Labeo rohita)/   [259 images]
+  |   +-- Silver_carp_(Hypophthalmichthys molitrix)/   [396 images]
+
+Folders that directly contain images:
+      222  Healthy Fish/Grass_carp_(Ctenopharyngodon idella)
+      259  Healthy Fish/Rui_(Labeo rohita)
+      396  Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)

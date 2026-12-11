@@ -1,0 +1,47 @@
+==============================================================================
+FISHCARE - STAGE 3 - FEATURE EXTRACTION
+==============================================================================
+Created on : 2026-12-05 21:18:54
+Images     : 9707   Workers: 4   Picture size: 128x128
+
+------------------------------------------------------------------------------
+1. RESULT
+------------------------------------------------------------------------------
+Images processed successfully : 9707
+Images that failed            : 0
+Time taken                    : 5.2 minutes
+Feature shapes                : color (9707, 47), texture (9707, 40), hog (9707, 1764)
+Missing/infinite numbers      : 0
+
+------------------------------------------------------------------------------
+2. IMAGES PER CLASS (rows in the feature file)
+------------------------------------------------------------------------------
+   2811 images   380 groups   Aeromoniasis
+    523 images   323 groups   Bacterial Gill Disease
+    891 images   508 groups   Bacterial Red Disease
+   1290 images    70 groups   Branchitis
+    332 images   113 groups   EUS (Epizootic Ulcerative Syndrome)
+    248 images   227 groups   Fungal Disease (Saprolegniasis)
+   1228 images   585 groups   Healthy
+    899 images    59 groups   Keratitis
+    975 images    57 groups   Lymphocystis
+    260 images   231 groups   Parasitic Disease
+    250 images   221 groups   Viral White Tail Disease
+
+------------------------------------------------------------------------------
+3. DIAGNOSIS: DO THE DATASETS LOOK DIFFERENT? (not features, just a check)
+------------------------------------------------------------------------------
+If one dataset is much brighter or sharper than the others, a model could learn
+'which dataset' instead of 'which disease'. We will test for this in Stage 5.
+
+dataset                      images  brightness   sharpness
+archive5_south_asia            1727       0.551     0.01123
+matsyadx_bd                    2137       0.601     0.01997
+yolov8_fish_disease_v1i        5843       0.421     0.01917
+
+------------------------------------------------------------------------------
+4. FILES WRITTEN
+------------------------------------------------------------------------------
+  C:\Users\My Device\PycharmProjects\FishCare\data\features\features_v1.npz
+  C:\Users\My Device\PycharmProjects\FishCare\data\features\features_meta.csv
+  C:\Users\My Device\PycharmProjects\FishCare\data\features\feature_names.json

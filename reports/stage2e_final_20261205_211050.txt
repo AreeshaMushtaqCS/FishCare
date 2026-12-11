@@ -1,0 +1,58 @@
+
+==============================================================================
+FISHCARE - STAGE 2e - FINAL MANIFEST
+==============================================================================
+Created on : 2026-12-05 21:10:50
+
+------------------------------------------------------------------------------
+1. SAME PHOTO UNDER TWO CLASSES
+------------------------------------------------------------------------------
+Flagged images (Stage 2d)           : 13
+Groups containing a flagged image   : 8
+Images left out with those groups   : 35
+       19  Aeromoniasis
+        1  Bacterial Gill Disease
+       10  Bacterial Red Disease
+        3  Fungal Disease (Saprolegniasis)
+        2  Parasitic Disease
+
+------------------------------------------------------------------------------
+2. FINAL DATASET (what Stage 3 will use)
+------------------------------------------------------------------------------
+'groups' = estimated different photos after picture-similarity grouping.
+
+Aeromoniasis
+    images:  2811   groups:  380
+    from: archive5_south_asia 246, yolov8_fish_disease_v1i 2565
+Bacterial Gill Disease
+    images:   523   groups:  323
+    from: archive5_south_asia 248, matsyadx_bd 275
+Bacterial Red Disease
+    images:   891   groups:  508
+    from: archive5_south_asia 238, matsyadx_bd 653
+Branchitis
+    images:  1290   groups:   70   <-- very few different photos
+    from: yolov8_fish_disease_v1i 1290
+EUS (Epizootic Ulcerative Syndrome)
+    images:   332   groups:  113
+    from: matsyadx_bd 332
+Fungal Disease (Saprolegniasis)
+    images:   248   groups:  227
+    from: archive5_south_asia 248
+Healthy
+    images:  1228   groups:  585
+    from: archive5_south_asia 250, matsyadx_bd 877, yolov8_fish_disease_v1i 101
+Keratitis
+    images:   899   groups:   59   <-- very few different photos
+    from: yolov8_fish_disease_v1i 899
+Lymphocystis
+    images:   975   groups:   57   <-- very few different photos
+    from: yolov8_fish_disease_v1i 975
+Parasitic Disease
+    images:   260   groups:  231
+    from: archive5_south_asia 247, yolov8_fish_disease_v1i 13
+Viral White Tail Disease
+    images:   250   groups:  221
+    from: archive5_south_asia 250
+
+Total images: 9707   Total groups: 2774   Classes: 11

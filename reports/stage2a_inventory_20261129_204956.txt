@@ -1,0 +1,67 @@
+
+==============================================================================
+FISHCARE - STAGE 2a - IMAGE INVENTORY
+==============================================================================
+Created on     : 2026-11-29 20:49:56
+Datasets folder: C:\Users\My Device\Downloads\fishcare_data
+Mode           : originals are only READ (nothing extracted, copied or changed)
+
+------------------------------------------------------------------------------
+1. SOURCES READ
+------------------------------------------------------------------------------
+    2450  archive5_south_asia   [matches Stage 1/1b]
+    9011  yolov8_fish_disease_v1i   [matches Stage 1/1b]
+    1067  multiclass_v1i   [matches Stage 1/1b]
+    2137  matsyadx_bd   [matches Stage 1/1b]
+   14665  TOTAL images in the inventory
+
+------------------------------------------------------------------------------
+2. SOURCES LEFT OUT ON PURPOSE
+------------------------------------------------------------------------------
+  archive (6): shrimp images, not fish
+  Fish disease 9911.v1i.yolov8: no label files at all, so no image can be given a label
+
+------------------------------------------------------------------------------
+4. LABELS FOUND PER SOURCE
+------------------------------------------------------------------------------
+
+[archive5_south_asia]
+     350  Bacterial diseases - Aeromoniasis
+     350  Bacterial gill disease
+     350  Bacterial Red disease
+     350  Fungal diseases Saprolegniasis
+     350  Healthy Fish
+     350  Parasitic diseases
+     350  Viral diseases White tail disease
+
+[matsyadx_bd]
+     275  Bacterial Gill Diseases
+     653  Bacterial Red Diseases
+     332  Epizootic Ulcerative Syndrome (EUS)
+     877  Healthy Fish
+
+[multiclass_v1i]
+     336  cloudy-eye
+     200  hemorrhage-skin
+     224  pop-eye
+     307  skin-ulcer
+
+[yolov8_fish_disease_v1i]
+       1  1
+    2662  Aeromoniasis
+    1293  branchitis
+     101  healthy
+      13  ichthyophthiriasis
+     906  keratitis
+     975  lymphocystis
+    1657  MULTI
+     269  NONE
+    1133  object
+       1  saprolegniasis
+
+------------------------------------------------------------------------------
+5. POSSIBLE AUGMENTED COPIES (Roboflow-style names)
+------------------------------------------------------------------------------
+  yolov8_fish_disease_v1i: 9011 images belong to 3172 groups
+  multiclass_v1i: 1067 images belong to 951 groups
+  (images in one group are copies of one photo; Stage 2c keeps each group together)

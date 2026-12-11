@@ -1,0 +1,180 @@
+{
+  "scanned_folder": "C:\\Users\\My Device\\Downloads\\fishcare_data",
+  "created": "2026-11-29T20:03:06.127022",
+  "results": [
+    {
+      "type": "yolo",
+      "split_folder": "archive (6)/ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/1. BG",
+      "yaml": null,
+      "images": 198,
+      "label_files": 198,
+      "images_without_label": 0,
+      "empty_labels": 0,
+      "single_class_images": 198,
+      "multi_class_images": 0,
+      "classes": {
+        "0": {
+          "name": null,
+          "images": 198,
+          "boxes": 510
+        }
+      },
+      "roboflow_named_images": 0,
+      "roboflow_unique_sources": 0
+    },
+    {
+      "type": "yolo",
+      "split_folder": "archive (6)/ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/2. WSSV",
+      "yaml": null,
+      "images": 328,
+      "label_files": 328,
+      "images_without_label": 0,
+      "empty_labels": 0,
+      "single_class_images": 328,
+      "multi_class_images": 0,
+      "classes": {
+        "0": {
+          "name": null,
+          "images": 328,
+          "boxes": 3035
+        }
+      },
+      "roboflow_named_images": 0,
+      "roboflow_unique_sources": 0
+    },
+    {
+      "type": "yolo",
+      "split_folder": "fish disease.v1i.yolov8/train",
+      "yaml": "fish disease.v1i.yolov8/data.yaml",
+      "images": 9011,
+      "label_files": 9011,
+      "images_without_label": 0,
+      "empty_labels": 269,
+      "single_class_images": 7085,
+      "multi_class_images": 1657,
+      "classes": {
+        "0": {
+          "name": "1",
+          "images": 1,
+          "boxes": 1
+        },
+        "1": {
+          "name": "Aeromoniasis",
+          "images": 3972,
+          "boxes": 6342
+        },
+        "2": {
+          "name": "branchitis",
+          "images": 1730,
+          "boxes": 1775
+        },
+        "3": {
+          "name": "healthy",
+          "images": 101,
+          "boxes": 1189
+        },
+        "4": {
+          "name": "ichthyophthiriasis",
+          "images": 14,
+          "boxes": 20
+        },
+        "5": {
+          "name": "keratitis",
+          "images": 1797,
+          "boxes": 1946
+        },
+        "6": {
+          "name": "lymphocystis",
+          "images": 1709,
+          "boxes": 1934
+        },
+        "7": {
+          "name": "object",
+          "images": 1133,
+          "boxes": 1853
+        },
+        "8": {
+          "name": "saprolegniasis",
+          "images": 2,
+          "boxes": 3
+        }
+      },
+      "roboflow_named_images": 9011,
+      "roboflow_unique_sources": 3172
+    },
+    {
+      "type": "classes_csv",
+      "file": "fishdisease.v1i.multiclass/train/_classes.csv",
+      "images": 801,
+      "no_class": 0,
+      "multi_class": 0,
+      "per_class": {
+        "hemorrhage-skin": 150,
+        "pop-eye": 169,
+        "cloudy-eye": 252,
+        "skin-ulcer": 230
+      },
+      "roboflow_named_images": 801,
+      "roboflow_unique_sources": 723
+    },
+    {
+      "type": "classes_csv",
+      "file": "fishdisease.v1i.multiclass/valid/_classes.csv",
+      "images": 266,
+      "no_class": 0,
+      "multi_class": 0,
+      "per_class": {
+        "cloudy-eye": 84,
+        "skin-ulcer": 77,
+        "hemorrhage-skin": 50,
+        "pop-eye": 55
+      },
+      "roboflow_named_images": 266,
+      "roboflow_unique_sources": 259
+    },
+    {
+      "type": "7z",
+      "file": "MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Gill Diseases.7z",
+      "images": 275,
+      "total_files": 275,
+      "folders_with_images": {
+        "Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)": 106,
+        "Bacterial Gill Diseases/Rui_(Labeo rohita)": 82,
+        "Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)": 87
+      }
+    },
+    {
+      "type": "7z",
+      "file": "MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Red Diseases.7z",
+      "images": 653,
+      "total_files": 653,
+      "folders_with_images": {
+        "Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)": 227,
+        "Bacterial Red Diseases/Rui_(Labeo rohita)": 266,
+        "Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)": 160
+      }
+    },
+    {
+      "type": "7z",
+      "file": "MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Epizootic Ulcerative Syndrome (EUS).7z",
+      "images": 332,
+      "total_files": 332,
+      "folders_with_images": {
+        "Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)": 86,
+        "Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)": 212,
+        "Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)": 34
+      }
+    },
+    {
+      "type": "7z",
+      "file": "MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Healthy Fish.7z",
+      "images": 877,
+      "total_files": 877,
+      "folders_with_images": {
+        "Healthy Fish/Grass_carp_(Ctenopharyngodon idella)": 222,
+        "Healthy Fish/Rui_(Labeo rohita)": 259,
+        "Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)": 396
+      }
+    }
+  ]
+}

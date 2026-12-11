@@ -1,0 +1,1940 @@
+﻿image_id,group_id,source,true_class,predicted_class,correct
+img_000007,g00005,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000008,g00006,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000014,g00012,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000016,g00014,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000023,g00019,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000026,g00019,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000027,g00022,archive5_south_asia,Bacterial Red Disease,Aeromoniasis,0
+img_000043,g00032,archive5_south_asia,Bacterial Red Disease,Bacterial Gill Disease,0
+img_000044,g00033,archive5_south_asia,Bacterial Red Disease,Bacterial Gill Disease,0
+img_000045,g00034,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000046,g00012,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000047,g00012,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000048,g00012,archive5_south_asia,Bacterial Red Disease,Aeromoniasis,0
+img_000053,g00039,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000064,g00047,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000078,g00058,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000080,g00060,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000082,g00062,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000084,g00064,archive5_south_asia,Bacterial Red Disease,Viral White Tail Disease,0
+img_000091,g00070,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000092,g00071,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000095,g00074,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000096,g00074,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000098,g00076,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000101,g00078,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000102,g00078,archive5_south_asia,Aeromoniasis,Healthy,0
+img_000103,g00078,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000105,g00080,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000109,g00084,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000119,g00094,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000121,g00096,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000122,g00078,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000129,g00100,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000130,g00101,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000141,g00110,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000144,g00096,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000145,g00113,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000152,g00113,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000153,g00117,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000167,g00129,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000171,g00133,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000172,g00134,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000183,g00143,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000197,g00153,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000213,g00166,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000214,g00167,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000217,g00169,archive5_south_asia,Bacterial Gill Disease,Parasitic Disease,0
+img_000218,g00169,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000219,g00170,archive5_south_asia,Bacterial Gill Disease,Aeromoniasis,0
+img_000220,g00170,archive5_south_asia,Bacterial Gill Disease,Parasitic Disease,0
+img_000225,g00169,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000226,g00169,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000230,g00169,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000231,g00169,archive5_south_asia,Bacterial Gill Disease,Healthy,0
+img_000232,g00169,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000238,g00179,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000239,g00169,archive5_south_asia,Bacterial Gill Disease,Healthy,0
+img_000242,g00169,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000260,g00184,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000265,g00189,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000282,g00200,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000285,g00201,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000289,g00203,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000298,g00211,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_000301,g00214,archive5_south_asia,Fungal Disease (Saprolegniasis),Bacterial Red Disease,0
+img_000302,g00214,archive5_south_asia,Fungal Disease (Saprolegniasis),Bacterial Gill Disease,0
+img_000303,g00214,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000314,g00223,archive5_south_asia,Fungal Disease (Saprolegniasis),Bacterial Red Disease,0
+img_000316,g00225,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000318,g00227,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000326,g00235,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000328,g00237,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000333,g00239,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000337,g00243,archive5_south_asia,Fungal Disease (Saprolegniasis),Healthy,0
+img_000345,g00249,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000348,g00251,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000349,g00252,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000351,g00254,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000362,g00262,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000363,g00263,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000369,g00267,archive5_south_asia,Fungal Disease (Saprolegniasis),Parasitic Disease,0
+img_000375,g00273,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000381,g00277,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000388,g00283,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000391,g00286,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_000404,g00293,archive5_south_asia,Healthy,Healthy,1
+img_000405,g00293,archive5_south_asia,Healthy,Healthy,1
+img_000414,g00300,archive5_south_asia,Healthy,Healthy,1
+img_000440,g00312,archive5_south_asia,Healthy,Healthy,1
+img_000455,g00321,archive5_south_asia,Healthy,Aeromoniasis,0
+img_000458,g00323,archive5_south_asia,Healthy,Healthy,1
+img_000462,g00326,archive5_south_asia,Healthy,Healthy,1
+img_000474,g00334,archive5_south_asia,Healthy,Healthy,1
+img_000475,g00334,archive5_south_asia,Healthy,Healthy,1
+img_000476,g00334,archive5_south_asia,Healthy,Aeromoniasis,0
+img_000478,g00335,archive5_south_asia,Healthy,Aeromoniasis,0
+img_000490,g00293,archive5_south_asia,Healthy,Healthy,1
+img_000507,g00351,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000508,g00352,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000515,g00359,archive5_south_asia,Parasitic Disease,Aeromoniasis,0
+img_000520,g00364,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000524,g00366,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000527,g00364,archive5_south_asia,Parasitic Disease,Healthy,0
+img_000532,g00359,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000533,g00359,archive5_south_asia,Parasitic Disease,Healthy,0
+img_000534,g00359,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000552,g00388,archive5_south_asia,Parasitic Disease,Healthy,0
+img_000559,g00394,archive5_south_asia,Parasitic Disease,Bacterial Red Disease,0
+img_000562,g00397,archive5_south_asia,Parasitic Disease,Healthy,0
+img_000566,g00401,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000578,g00411,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000585,g00417,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000588,g00420,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000595,g00425,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000597,g00427,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_000611,g00436,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000626,g00447,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000630,g00450,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000631,g00451,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000638,g00453,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000642,g00457,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000645,g00460,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000646,g00461,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000650,g00463,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000655,g00468,archive5_south_asia,Viral White Tail Disease,Aeromoniasis,0
+img_000657,g00470,archive5_south_asia,Viral White Tail Disease,Fungal Disease (Saprolegniasis),0
+img_000660,g00451,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000661,g00451,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000662,g00451,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000666,g00476,archive5_south_asia,Viral White Tail Disease,Aeromoniasis,0
+img_000669,g00479,archive5_south_asia,Viral White Tail Disease,Healthy,0
+img_000671,g00481,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000675,g00483,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000685,g00491,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000686,g00492,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000687,g00493,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000693,g00497,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_000705,g00503,archive5_south_asia,Bacterial Red Disease,Viral White Tail Disease,0
+img_000711,g00509,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000725,g00520,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000735,g00529,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000739,g00530,archive5_south_asia,Bacterial Red Disease,Parasitic Disease,0
+img_000755,g00544,archive5_south_asia,Bacterial Red Disease,Parasitic Disease,0
+img_000765,g00552,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000772,g00558,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000780,g00566,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000783,g00568,archive5_south_asia,Bacterial Red Disease,Healthy,0
+img_000788,g00573,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000798,g00582,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000805,g00588,archive5_south_asia,Bacterial Red Disease,Bacterial Gill Disease,0
+img_000807,g00590,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000808,g00591,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000809,g00592,archive5_south_asia,Bacterial Red Disease,Fungal Disease (Saprolegniasis),0
+img_000811,g00594,archive5_south_asia,Bacterial Red Disease,Fungal Disease (Saprolegniasis),0
+img_000822,g00601,archive5_south_asia,Bacterial Red Disease,Aeromoniasis,0
+img_000827,g00606,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000932,g00638,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000934,g00639,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000939,g00643,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000944,g00646,archive5_south_asia,Bacterial Red Disease,Bacterial Red Disease,1
+img_000949,g00650,archive5_south_asia,Bacterial Red Disease,Aeromoniasis,0
+img_000950,g00651,archive5_south_asia,Bacterial Red Disease,Parasitic Disease,0
+img_000956,g00652,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000972,g00657,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000973,g00658,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000980,g00664,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000985,g00669,archive5_south_asia,Aeromoniasis,Bacterial Gill Disease,0
+img_000989,g00672,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_000991,g00674,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001003,g00685,archive5_south_asia,Aeromoniasis,Healthy,0
+img_001005,g00687,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001010,g00691,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001012,g00693,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001021,g00701,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001025,g00705,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001026,g00706,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001038,g00717,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001039,g00718,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001045,g00723,archive5_south_asia,Aeromoniasis,Bacterial Gill Disease,0
+img_001047,g00725,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001048,g00726,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001050,g00728,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001057,g00734,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001058,g00735,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001060,g00737,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001063,g00740,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001071,g00744,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001074,g00747,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001086,g00758,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001094,g00765,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001113,g00782,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001170,g00786,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001173,g00789,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001182,g00794,archive5_south_asia,Aeromoniasis,Viral White Tail Disease,0
+img_001184,g00796,archive5_south_asia,Aeromoniasis,Aeromoniasis,1
+img_001221,g00806,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001230,g00813,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001245,g00826,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001247,g00828,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001248,g00829,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001249,g00830,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001254,g00833,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001258,g00837,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001261,g00840,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001269,g00846,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001270,g00847,archive5_south_asia,Bacterial Gill Disease,Aeromoniasis,0
+img_001278,g00853,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001279,g00854,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001280,g00855,archive5_south_asia,Bacterial Gill Disease,Bacterial Red Disease,0
+img_001282,g00857,archive5_south_asia,Bacterial Gill Disease,Aeromoniasis,0
+img_001286,g00861,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001290,g00864,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001294,g00868,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001312,g00884,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001313,g00885,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001325,g00893,archive5_south_asia,Bacterial Gill Disease,Healthy,0
+img_001326,g00894,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001331,g00899,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001339,g00906,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001350,g00916,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001353,g00919,archive5_south_asia,Bacterial Gill Disease,Viral White Tail Disease,0
+img_001401,g00925,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001413,g00932,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001414,g00933,archive5_south_asia,Bacterial Gill Disease,Parasitic Disease,0
+img_001417,g00934,archive5_south_asia,Bacterial Gill Disease,Parasitic Disease,0
+img_001429,g00943,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001430,g00944,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001442,g00949,archive5_south_asia,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_001458,g00954,archive5_south_asia,Fungal Disease (Saprolegniasis),Viral White Tail Disease,0
+img_001460,g00956,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001479,g00966,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001485,g00972,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001496,g00982,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001505,g00987,archive5_south_asia,Fungal Disease (Saprolegniasis),Aeromoniasis,0
+img_001516,g00996,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001526,g01005,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001528,g01007,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001531,g01010,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001532,g01011,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001538,g01016,archive5_south_asia,Fungal Disease (Saprolegniasis),Parasitic Disease,0
+img_001542,g01018,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001548,g01022,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001553,g01027,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001558,g01031,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001559,g01032,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001578,g01047,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001587,g01055,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001593,g01060,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001594,g01061,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001603,g01069,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001604,g01070,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001605,g01071,archive5_south_asia,Fungal Disease (Saprolegniasis),Bacterial Red Disease,0
+img_001608,g01074,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001664,g01080,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001675,g01083,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001686,g01092,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001694,g01098,archive5_south_asia,Fungal Disease (Saprolegniasis),Fungal Disease (Saprolegniasis),1
+img_001707,g01102,archive5_south_asia,Healthy,Healthy,1
+img_001710,g01104,archive5_south_asia,Healthy,Healthy,1
+img_001719,g00293,archive5_south_asia,Healthy,Healthy,1
+img_001723,g01113,archive5_south_asia,Healthy,Healthy,1
+img_001733,g01117,archive5_south_asia,Healthy,Healthy,1
+img_001739,g01122,archive5_south_asia,Healthy,Healthy,1
+img_001759,g01129,archive5_south_asia,Healthy,Healthy,1
+img_001767,g01135,archive5_south_asia,Healthy,Healthy,1
+img_001782,g01147,archive5_south_asia,Healthy,Viral White Tail Disease,0
+img_001784,g01149,archive5_south_asia,Healthy,Healthy,1
+img_001791,g01154,archive5_south_asia,Healthy,Fungal Disease (Saprolegniasis),0
+img_001793,g01156,archive5_south_asia,Healthy,Keratitis,0
+img_001811,g01172,archive5_south_asia,Healthy,Bacterial Red Disease,0
+img_001817,g01176,archive5_south_asia,Healthy,Keratitis,0
+img_001822,g01181,archive5_south_asia,Healthy,Healthy,1
+img_001831,g01186,archive5_south_asia,Healthy,Aeromoniasis,0
+img_001835,g01190,archive5_south_asia,Healthy,Healthy,1
+img_001836,g01191,archive5_south_asia,Healthy,Fungal Disease (Saprolegniasis),0
+img_001842,g01196,archive5_south_asia,Healthy,Aeromoniasis,0
+img_001844,g01198,archive5_south_asia,Healthy,Fungal Disease (Saprolegniasis),0
+img_001851,g01204,archive5_south_asia,Healthy,Healthy,1
+img_001855,g01208,archive5_south_asia,Healthy,Keratitis,0
+img_001870,g01210,archive5_south_asia,Healthy,Healthy,1
+img_001871,g01211,archive5_south_asia,Healthy,Healthy,1
+img_001901,g01215,archive5_south_asia,Healthy,Healthy,1
+img_001913,g01217,archive5_south_asia,Healthy,Healthy,1
+img_001917,g01218,archive5_south_asia,Healthy,Parasitic Disease,0
+img_001918,g00312,archive5_south_asia,Healthy,Healthy,1
+img_001947,g01228,archive5_south_asia,Healthy,Healthy,1
+img_001950,g01129,archive5_south_asia,Healthy,Healthy,1
+img_001957,g01231,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_001959,g01233,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_001969,g01241,archive5_south_asia,Parasitic Disease,Bacterial Red Disease,0
+img_001970,g01242,archive5_south_asia,Parasitic Disease,Bacterial Gill Disease,0
+img_001985,g01256,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_001986,g01257,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002005,g01273,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002023,g01287,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002033,g01294,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002035,g01296,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002036,g01297,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002054,g01313,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002057,g01316,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002058,g01317,archive5_south_asia,Parasitic Disease,Aeromoniasis,0
+img_002060,g01319,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002061,g01320,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002062,g01321,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002067,g01323,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002073,g01329,archive5_south_asia,Parasitic Disease,Viral White Tail Disease,0
+img_002084,g01339,archive5_south_asia,Parasitic Disease,Bacterial Red Disease,0
+img_002098,g01352,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002100,g01353,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002104,g01357,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002109,g01362,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002181,g01364,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002183,g01366,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002184,g01367,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002191,g01370,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002193,g01372,archive5_south_asia,Parasitic Disease,Aeromoniasis,0
+img_002194,g01373,archive5_south_asia,Parasitic Disease,Parasitic Disease,1
+img_002196,g01375,archive5_south_asia,Parasitic Disease,Aeromoniasis,0
+img_002197,g01376,archive5_south_asia,Parasitic Disease,Aeromoniasis,0
+img_002208,g01380,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002218,g01387,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002220,g01389,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002221,g01390,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002230,g01395,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002241,g01405,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002246,g01410,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002252,g01415,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002256,g01419,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002257,g01420,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002264,g01426,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002266,g01428,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002273,g01434,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002278,g01439,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002285,g01445,archive5_south_asia,Viral White Tail Disease,Bacterial Red Disease,0
+img_002287,g01447,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002289,g01449,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002306,g01464,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002309,g01467,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002312,g01470,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002333,g01484,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002339,g01490,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002344,g01494,archive5_south_asia,Viral White Tail Disease,Bacterial Gill Disease,0
+img_002352,g01502,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002356,g01505,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002358,g00447,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002410,g01508,archive5_south_asia,Viral White Tail Disease,Fungal Disease (Saprolegniasis),0
+img_002441,g01519,archive5_south_asia,Viral White Tail Disease,Viral White Tail Disease,1
+img_002455,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_002463,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_002509,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_002574,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_002621,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_002662,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_002722,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_002781,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_002850,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_002915,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_002983,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003034,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003045,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003086,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003116,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003150,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003184,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003215,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003254,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003287,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003322,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003358,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003391,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003406,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003449,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003489,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003510,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003528,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003541,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003555,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003575,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003591,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003611,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003624,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003630,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003644,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003658,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003669,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003681,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003691,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003702,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003709,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003716,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003727,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003735,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003736,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003752,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003766,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003773,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003782,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003789,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003798,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003811,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003817,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003821,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003823,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003824,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003832,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003842,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003844,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003846,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003847,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003851,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003870,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003881,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003891,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003892,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003893,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003894,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003896,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003897,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003899,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003901,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003905,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003906,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003910,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003911,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003915,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003916,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003917,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003918,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003919,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003920,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003921,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003923,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003927,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003928,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003929,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003931,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003932,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003933,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003934,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003935,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003936,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003938,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003939,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003943,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003945,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003949,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003951,g01527,yolov8_fish_disease_v1i,Healthy,Healthy,1
+img_003953,g01527,yolov8_fish_disease_v1i,Healthy,Aeromoniasis,0
+img_003966,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_003967,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_003968,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_003969,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_003970,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004002,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004003,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004004,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004008,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004009,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004010,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004026,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004027,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004028,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004029,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004030,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_004031,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004074,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004075,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Fungal Disease (Saprolegniasis),0
+img_004076,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_004077,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004078,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004079,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004095,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004096,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004097,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004104,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_004105,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_004106,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004119,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004120,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004121,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004143,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_004144,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004145,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004149,g01577,yolov8_fish_disease_v1i,Keratitis,Healthy,0
+img_004150,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004151,g01577,yolov8_fish_disease_v1i,Keratitis,Healthy,0
+img_004152,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004153,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004154,g01578,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004155,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004156,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004157,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004170,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004171,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004172,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004197,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004198,g01591,yolov8_fish_disease_v1i,Aeromoniasis,EUS (Epizootic Ulcerative Syndrome),0
+img_004199,g01591,yolov8_fish_disease_v1i,Aeromoniasis,EUS (Epizootic Ulcerative Syndrome),0
+img_004200,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004201,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004202,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004215,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004216,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004217,g01597,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004221,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004222,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004223,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004230,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004231,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004232,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_004284,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004285,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004286,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004317,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_004318,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_004319,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004332,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004333,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004334,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004350,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004351,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004352,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004353,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_004354,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_004355,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_004362,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004363,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004364,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004368,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004369,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_004370,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004371,g01637,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004372,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004373,g01637,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004389,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004390,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004391,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_004473,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004474,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004475,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004485,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004486,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004487,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004488,g01671,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_004489,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004490,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004515,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_004516,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_004517,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_004521,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004522,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004523,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004524,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004525,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004526,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_004536,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004537,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004538,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_004545,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004546,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004547,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004599,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004600,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004601,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004686,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Viral White Tail Disease,0
+img_004687,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004688,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004737,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004738,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004739,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004743,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004744,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004745,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004761,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004762,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004763,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004764,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004765,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004766,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004800,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004801,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004802,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004839,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_004840,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_004841,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_004857,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004858,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004859,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004890,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004891,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_004892,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004896,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004897,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004898,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004899,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004900,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004901,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004917,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004918,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004919,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_004929,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004930,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004931,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004947,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004948,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004949,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004959,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004960,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004961,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004974,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004975,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004976,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_004986,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004987,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_004988,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005001,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005002,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005003,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005019,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005020,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005021,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005037,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005038,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005039,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005061,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005062,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005063,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005096,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005097,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005098,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005138,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005139,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005140,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005147,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005148,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005149,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005162,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005163,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005164,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005171,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005172,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005173,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005180,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_005181,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_005182,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_005186,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005187,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005188,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005207,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005208,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005209,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005288,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005289,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005290,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005295,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005296,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005297,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005338,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_005339,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_005340,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_005356,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005357,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005358,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005368,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005369,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005370,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005380,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005381,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005383,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_005387,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005388,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005389,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005425,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005426,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005428,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005485,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005486,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005487,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005491,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005493,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005495,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005557,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005559,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005560,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005569,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005570,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005571,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005601,g01548,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005602,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005603,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005604,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005605,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005607,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005663,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Fungal Disease (Saprolegniasis),0
+img_005664,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005665,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005666,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005667,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005668,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005685,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005686,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005687,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005694,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005695,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005696,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005709,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005710,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005711,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005733,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005734,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_005735,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_005739,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005740,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005741,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_005742,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005743,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005744,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005745,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005746,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005747,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005760,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005761,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005762,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005787,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005788,g01591,yolov8_fish_disease_v1i,Aeromoniasis,EUS (Epizootic Ulcerative Syndrome),0
+img_005789,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005790,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005791,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005792,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005805,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005806,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005807,g01597,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_005811,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005812,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005813,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005820,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005821,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005822,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_005874,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005875,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005876,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005907,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_005908,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_005909,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005922,g01626,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005923,g01626,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005924,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_005940,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005941,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005942,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005943,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_005944,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_005945,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_005952,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005953,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005954,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005958,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005959,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_005960,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_005961,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005962,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005963,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005979,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005980,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_005981,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006063,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006064,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006065,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006075,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006076,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006077,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006078,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006079,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006080,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006105,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_006106,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_006107,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_006111,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006112,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006113,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006114,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006115,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006116,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_006126,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_006127,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_006128,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_006135,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006136,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006137,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006189,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006190,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006191,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006276,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Viral White Tail Disease,0
+img_006277,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006278,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006327,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006328,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006329,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006333,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006334,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006335,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006351,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006352,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006353,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006354,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006355,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006356,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006390,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006391,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006392,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006429,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_006430,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_006431,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_006447,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006448,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006449,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006480,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006481,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006482,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006486,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006487,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006488,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006489,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006490,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006491,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006507,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_006508,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_006509,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_006519,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006520,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006521,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006537,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006538,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006539,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006549,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006550,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006551,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006564,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006565,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006566,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006576,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006577,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006578,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006591,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006592,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006593,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006609,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006610,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006611,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006627,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006628,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006629,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006651,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006652,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006653,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006687,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006688,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006689,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006729,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006730,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006731,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_006738,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006739,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006740,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006753,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006754,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006755,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006762,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006763,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006764,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006771,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_006772,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_006773,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_006777,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006778,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006779,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006798,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_006799,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_006800,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_006879,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006880,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006881,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_006885,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006886,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006887,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006927,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_006928,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_006929,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_006945,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006946,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006947,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006957,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006958,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006959,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006966,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006967,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006968,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_006972,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006973,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006974,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_006999,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007000,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007001,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007032,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007033,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007034,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007035,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007036,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007037,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007068,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007069,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007070,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007074,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007075,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007076,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007092,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007093,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007094,g01548,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007095,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007096,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007097,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007140,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_007141,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007142,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007143,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007144,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007145,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007161,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007162,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007163,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007170,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007171,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007172,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007185,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Lymphocystis,0
+img_007186,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007187,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007209,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007210,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007211,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007215,g01577,yolov8_fish_disease_v1i,Keratitis,Healthy,0
+img_007216,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007217,g01577,yolov8_fish_disease_v1i,Keratitis,Healthy,0
+img_007218,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007219,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007220,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007221,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007222,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007223,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007236,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007237,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007238,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007263,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007264,g01591,yolov8_fish_disease_v1i,Aeromoniasis,EUS (Epizootic Ulcerative Syndrome),0
+img_007265,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007266,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007267,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007268,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007281,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007282,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007283,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007287,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007288,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007289,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007296,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007297,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007298,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_007350,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007351,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007352,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Lymphocystis,0
+img_007383,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007384,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007385,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_007398,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_007399,g01626,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_007400,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_007416,g01630,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_007417,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007418,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007419,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_007420,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_007421,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_007428,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007429,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007430,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007434,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_007435,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007436,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007437,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007438,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007439,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007455,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007456,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007457,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_007539,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007540,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007541,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007551,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007552,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007553,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007554,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007555,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007556,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007581,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_007582,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_007583,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_007587,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007588,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007589,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007590,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007591,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007592,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_007602,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007603,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007604,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_007611,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007612,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007613,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_007665,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007666,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007667,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007752,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Viral White Tail Disease,0
+img_007753,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007754,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007803,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007804,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007805,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007809,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007810,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007811,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007827,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007828,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007829,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007830,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007831,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007832,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007866,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007867,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007868,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007905,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_007906,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_007907,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_007923,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007924,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007925,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007956,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007957,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007958,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_007962,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007963,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007964,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007965,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007966,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007967,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_007983,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_007984,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_007985,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_007995,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007996,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_007997,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008013,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008014,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008015,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008025,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008026,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008027,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008040,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008041,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008042,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008052,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008053,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008054,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008067,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008068,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008069,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008085,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008086,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008087,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008103,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008104,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008105,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008127,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008128,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008129,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008163,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008164,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008165,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008205,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008206,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008207,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008214,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008215,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008216,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008229,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008230,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008231,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008238,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008239,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008240,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008247,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_008248,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_008249,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_008253,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008254,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008255,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008274,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008275,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008276,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008355,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008356,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008357,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008361,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008362,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008363,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008403,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_008404,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_008405,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_008421,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008422,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008423,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008433,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008434,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008435,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008442,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008443,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008444,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_008448,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008449,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008450,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008475,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008476,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008477,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008508,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_008509,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_008510,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_008511,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008512,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008513,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008544,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008545,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008546,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008550,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008551,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008552,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008568,g01548,yolov8_fish_disease_v1i,Keratitis,Lymphocystis,0
+img_008569,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008570,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008571,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_008572,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_008573,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008616,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_008617,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008618,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008619,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008620,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008621,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008637,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008638,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008639,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008646,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008647,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008648,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008661,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008662,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008663,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008685,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008686,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_008687,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008691,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008692,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008693,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008694,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008695,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008696,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008697,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008698,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008699,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008712,g01582,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008713,g01582,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008714,g01582,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_008739,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008740,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_008741,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008742,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008743,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008744,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008757,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008758,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008759,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008763,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008764,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008765,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008772,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008773,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008774,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_008826,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008827,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008828,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008859,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008860,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008861,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_008874,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_008875,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_008876,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_008892,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008893,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008894,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008895,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_008896,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_008897,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_008904,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008905,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008906,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008910,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_008911,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_008912,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_008913,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008914,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008915,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008931,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008932,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_008933,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009015,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009016,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009017,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009027,g01670,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_009028,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009029,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009030,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_009031,g01671,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_009032,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_009057,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_009058,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_009059,g01679,yolov8_fish_disease_v1i,Branchitis,Healthy,0
+img_009063,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009064,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009065,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009066,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_009067,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_009068,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_009078,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_009079,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_009080,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_009087,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009088,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009089,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009141,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009142,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009143,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009228,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Red Disease,0
+img_009229,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009230,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009279,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009280,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009281,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009285,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009286,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009287,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009303,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009304,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009305,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009306,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009307,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009308,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009342,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009343,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009344,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009381,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009382,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009383,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009399,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009400,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009401,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009432,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009433,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009434,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009438,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009439,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009440,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009441,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009442,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009443,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009459,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_009460,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_009461,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_009471,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009472,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009473,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009489,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009490,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009491,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009501,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009502,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009503,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009516,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009517,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009518,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009528,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009529,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009530,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009543,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009544,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009545,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009561,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009562,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009563,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009579,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009580,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009581,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009603,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009604,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009605,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009639,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009640,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009641,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009681,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009682,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009683,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_009690,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009691,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009692,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009705,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009706,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009707,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009714,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009715,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009716,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009723,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009724,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009725,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009729,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009730,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009731,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009750,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_009751,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_009752,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_009831,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009832,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009833,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009837,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009838,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009839,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009879,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_009880,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_009881,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_009897,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009898,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009899,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009909,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009910,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009911,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009918,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009919,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009920,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_009924,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009925,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009926,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_009951,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009952,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009953,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_009983,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Lymphocystis,0
+img_009984,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_009985,g01532,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_009986,g01533,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_009987,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_009988,g01533,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010019,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010020,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010021,g01541,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010025,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010026,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010027,g01543,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010043,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010044,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010045,g01548,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010046,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010047,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_010048,g01549,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_010091,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010092,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_010093,g01558,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_010094,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010095,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010096,g01559,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010112,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010113,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010114,g01562,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010121,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_010122,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010123,g01564,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_010136,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010137,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010138,g01568,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010160,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_010161,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010162,g01576,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_010166,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010167,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010168,g01577,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010169,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010170,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010171,g01578,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010172,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010173,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010174,g01579,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010187,g01582,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010188,g01582,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010189,g01582,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010214,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010215,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010216,g01591,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010217,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010218,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010219,g01592,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010232,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010233,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010234,g01597,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010238,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010239,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010240,g01598,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010247,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010248,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010249,g01600,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_010301,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010302,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010303,g01614,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010334,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_010335,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010336,g01621,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Gill Disease,0
+img_010349,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_010350,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_010351,g01626,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_010367,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010368,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010369,g01630,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010370,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_010371,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_010372,g01631,yolov8_fish_disease_v1i,Lymphocystis,Branchitis,0
+img_010379,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010380,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010381,g01634,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010385,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_010386,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Healthy,0
+img_010387,g01636,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010388,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010389,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010390,g01637,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010406,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010407,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010408,g01643,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_010490,g01666,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_010491,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010492,g01666,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010502,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010503,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010504,g01670,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010505,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010506,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010507,g01671,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010532,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_010533,g01679,yolov8_fish_disease_v1i,Branchitis,Aeromoniasis,0
+img_010534,g01679,yolov8_fish_disease_v1i,Branchitis,Healthy,0
+img_010538,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010539,g01680,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010540,g01680,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010541,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010542,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010543,g01681,yolov8_fish_disease_v1i,Branchitis,Keratitis,0
+img_010553,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010554,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010555,g01684,yolov8_fish_disease_v1i,Keratitis,Aeromoniasis,0
+img_010562,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010563,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010564,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010616,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010617,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010618,g01699,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010703,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Bacterial Red Disease,0
+img_010704,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010705,g01718,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010754,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010755,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010756,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010760,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010761,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010762,g01732,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010778,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010779,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010780,g01737,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010781,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010782,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010783,g01738,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010817,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010818,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010819,g01687,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010856,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_010857,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_010858,g01748,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_010874,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010875,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010876,g01753,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010907,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010908,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010909,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_010913,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010914,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010915,g01765,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010916,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010917,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010918,g01766,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010934,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_010935,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_010936,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_010946,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010947,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010948,g01774,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010964,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010965,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010966,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_010976,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010977,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010978,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010991,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010992,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_010993,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011003,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011004,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011005,g01788,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011018,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011019,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011020,g01793,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011036,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011037,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011038,g01798,yolov8_fish_disease_v1i,Aeromoniasis,Keratitis,0
+img_011054,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011055,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011056,g01803,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011078,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_011079,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_011080,g01808,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_011114,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011115,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011116,g01730,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011156,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_011157,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_011158,g01815,yolov8_fish_disease_v1i,Lymphocystis,Lymphocystis,1
+img_011165,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011166,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011167,g01816,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011180,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011181,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011182,g01819,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011189,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011190,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011191,g01820,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011198,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_011199,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_011200,g01823,yolov8_fish_disease_v1i,Keratitis,Branchitis,0
+img_011204,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011205,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011206,g01825,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011225,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_011226,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_011227,g01831,yolov8_fish_disease_v1i,Keratitis,Keratitis,1
+img_011306,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011307,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011308,g01763,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011312,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011313,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011314,g01846,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011354,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_011355,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_011356,g01771,yolov8_fish_disease_v1i,Lymphocystis,Aeromoniasis,0
+img_011372,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011373,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011374,g01778,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011384,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011385,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011386,g01780,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011393,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011394,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011395,g01785,yolov8_fish_disease_v1i,Branchitis,Branchitis,1
+img_011399,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011400,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011401,g01858,yolov8_fish_disease_v1i,Aeromoniasis,Aeromoniasis,1
+img_011426,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011427,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011428,g01862,yolov8_fish_disease_v1i,Aeromoniasis,Branchitis,0
+img_011455,g00364,yolov8_fish_disease_v1i,Parasitic Disease,Healthy,0
+img_011460,g00352,yolov8_fish_disease_v1i,Parasitic Disease,Parasitic Disease,1
+img_012531,g01870,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012539,g01876,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012541,g01878,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012543,g01878,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012603,g01894,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012626,g01901,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012627,g01902,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012628,g01902,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012629,g01902,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012630,g01902,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012642,g01911,matsyadx_bd,Bacterial Gill Disease,Healthy,0
+img_012694,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012695,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012696,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012697,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012698,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012699,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012700,g01936,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012717,g01948,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012723,g01951,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012724,g01951,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012725,g01951,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012727,g01953,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012728,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012729,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012730,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012731,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012732,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012733,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012734,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Red Disease,0
+img_012735,g01954,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012741,g01956,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012744,g01959,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012745,g01959,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012749,g01961,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012759,g01964,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012760,g01964,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012761,g01964,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012762,g01964,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012763,g01964,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012764,g01965,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012765,g01965,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012767,g01967,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012768,g01967,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012769,g01967,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012770,g01967,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012771,g01967,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012772,g01968,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012773,g01967,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012786,g01978,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012787,g01978,matsyadx_bd,Bacterial Gill Disease,Bacterial Gill Disease,1
+img_012808,g01988,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012809,g01989,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012810,g01990,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012821,g01997,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012822,g01997,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012824,g01999,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012825,g01999,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012834,g02004,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012835,g02004,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012836,g02004,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012837,g02004,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012838,g02005,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012839,g02005,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012840,g02005,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012845,g02007,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012855,g02010,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012863,g02015,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012864,g02015,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012865,g02015,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012866,g02015,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012867,g02015,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012868,g02015,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012869,g02016,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012870,g02016,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012871,g02016,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012872,g02016,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012873,g02016,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012874,g02016,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012881,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012882,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012883,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012884,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012885,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012886,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012887,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012888,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012889,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012890,g02018,matsyadx_bd,Bacterial Red Disease,EUS (Epizootic Ulcerative Syndrome),0
+img_012893,g02021,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012903,g02028,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012912,g02034,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012918,g02037,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012919,g02037,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012920,g02037,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012921,g02037,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012922,g02037,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012946,g02045,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012947,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012948,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012949,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012950,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012951,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012952,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012953,g02046,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012960,g02049,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012961,g02049,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012962,g02049,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012963,g02049,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012984,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012985,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012986,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012987,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012988,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012989,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012990,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012991,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012992,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012993,g02057,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012997,g02059,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012998,g02059,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_012999,g02059,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013020,g02069,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013021,g02069,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013022,g02069,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013032,g02075,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013033,g02076,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013034,g02077,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013042,g02085,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013043,g02086,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013062,g02103,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013063,g02104,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013064,g02105,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013076,g02112,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013077,g02112,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013078,g02113,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013084,g02117,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013088,g02120,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013099,g02130,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013100,g02130,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013123,g02147,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013124,g02147,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013128,g02151,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013164,g02162,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013210,g02172,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013211,g02172,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013214,g02175,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013226,g02182,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013233,g02184,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013234,g02184,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013235,g02184,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013241,g02188,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013273,g02194,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013291,g02205,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013297,g02207,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013298,g02207,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013314,g02214,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013317,g02217,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013318,g02217,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013322,g02219,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013323,g02219,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013324,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013325,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013326,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013327,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013328,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013329,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013330,g02220,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013380,g02235,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013381,g02235,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013383,g02237,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013410,g02250,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013412,g02252,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013413,g02252,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013440,g02260,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013441,g02260,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013442,g02260,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013444,g02262,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013445,g02262,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013447,g02264,matsyadx_bd,Bacterial Red Disease,Bacterial Red Disease,1
+img_013457,g02269,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013458,g02270,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013459,g02270,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013460,g02270,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013461,g02270,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013469,g02274,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013483,g02283,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013488,g02287,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013489,g02287,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013490,g02288,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013509,g02300,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013543,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013544,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013545,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013546,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013547,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013548,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013549,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013550,g02307,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013597,g02317,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013598,g02317,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013610,g02324,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013611,g02324,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013634,g02330,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013635,g02330,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013660,g02342,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013661,g02342,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013662,g02342,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013663,g02342,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013664,g02342,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013665,g02342,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013666,g02343,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013667,g02343,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013670,g02346,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013673,g02348,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013674,g02348,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013675,g02348,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013676,g02348,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013677,g02348,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013687,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013688,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013689,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013690,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013691,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013692,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013693,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013694,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013695,g02351,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013708,g02358,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013733,g02363,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013734,g02364,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013735,g02364,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013736,g02364,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013749,g02368,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013750,g02368,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Healthy,0
+img_013751,g02368,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013764,g02372,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013767,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013768,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013769,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013770,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013771,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Red Disease,0
+img_013772,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Gill Disease,0
+img_013773,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013774,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),Bacterial Gill Disease,0
+img_013775,g02374,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013776,g02375,matsyadx_bd,EUS (Epizootic Ulcerative Syndrome),EUS (Epizootic Ulcerative Syndrome),1
+img_013789,g02382,matsyadx_bd,Healthy,Healthy,1
+img_013806,g02390,matsyadx_bd,Healthy,Healthy,1
+img_013807,g02390,matsyadx_bd,Healthy,Healthy,1
+img_013808,g02390,matsyadx_bd,Healthy,Healthy,1
+img_013809,g02390,matsyadx_bd,Healthy,Healthy,1
+img_013817,g02398,matsyadx_bd,Healthy,Healthy,1
+img_013820,g02401,matsyadx_bd,Healthy,Healthy,1
+img_013867,g02417,matsyadx_bd,Healthy,Healthy,1
+img_013868,g02417,matsyadx_bd,Healthy,Healthy,1
+img_013874,g02421,matsyadx_bd,Healthy,Healthy,1
+img_013875,g02422,matsyadx_bd,Healthy,Healthy,1
+img_013877,g02424,matsyadx_bd,Healthy,Healthy,1
+img_013878,g02424,matsyadx_bd,Healthy,Healthy,1
+img_013884,g02427,matsyadx_bd,Healthy,Healthy,1
+img_013885,g02428,matsyadx_bd,Healthy,Healthy,1
+img_013886,g02429,matsyadx_bd,Healthy,Healthy,1
+img_013887,g02429,matsyadx_bd,Healthy,Healthy,1
+img_013905,g02435,matsyadx_bd,Healthy,Healthy,1
+img_013922,g02440,matsyadx_bd,Healthy,Healthy,1
+img_013928,g02445,matsyadx_bd,Healthy,Healthy,1
+img_013931,g02447,matsyadx_bd,Healthy,Healthy,1
+img_013943,g02451,matsyadx_bd,Healthy,Healthy,1
+img_013944,g02451,matsyadx_bd,Healthy,Healthy,1
+img_013949,g02455,matsyadx_bd,Healthy,Healthy,1
+img_013950,g02455,matsyadx_bd,Healthy,Healthy,1
+img_013953,g02458,matsyadx_bd,Healthy,Healthy,1
+img_014005,g02485,matsyadx_bd,Healthy,Healthy,1
+img_014007,g02487,matsyadx_bd,Healthy,Healthy,1
+img_014012,g02492,matsyadx_bd,Healthy,Healthy,1
+img_014014,g02494,matsyadx_bd,Healthy,Healthy,1
+img_014016,g02496,matsyadx_bd,Healthy,Healthy,1
+img_014022,g02501,matsyadx_bd,Healthy,Healthy,1
+img_014034,g02507,matsyadx_bd,Healthy,Healthy,1
+img_014035,g02507,matsyadx_bd,Healthy,Healthy,1
+img_014036,g02507,matsyadx_bd,Healthy,Healthy,1
+img_014054,g02518,matsyadx_bd,Healthy,Healthy,1
+img_014055,g02519,matsyadx_bd,Healthy,Healthy,1
+img_014057,g02521,matsyadx_bd,Healthy,Healthy,1
+img_014063,g02526,matsyadx_bd,Healthy,Healthy,1
+img_014067,g02530,matsyadx_bd,Healthy,Healthy,1
+img_014069,g02532,matsyadx_bd,Healthy,Healthy,1
+img_014075,g02534,matsyadx_bd,Healthy,Healthy,1
+img_014082,g02540,matsyadx_bd,Healthy,Healthy,1
+img_014085,g02543,matsyadx_bd,Healthy,Healthy,1
+img_014090,g02547,matsyadx_bd,Healthy,Healthy,1
+img_014093,g02549,matsyadx_bd,Healthy,Healthy,1
+img_014112,g02563,matsyadx_bd,Healthy,Healthy,1
+img_014113,g02563,matsyadx_bd,Healthy,Healthy,1
+img_014114,g02564,matsyadx_bd,Healthy,Healthy,1
+img_014115,g02565,matsyadx_bd,Healthy,Healthy,1
+img_014116,g02565,matsyadx_bd,Healthy,Healthy,1
+img_014117,g02565,matsyadx_bd,Healthy,Healthy,1
+img_014127,g02573,matsyadx_bd,Healthy,Healthy,1
+img_014131,g02576,matsyadx_bd,Healthy,Healthy,1
+img_014134,g02579,matsyadx_bd,Healthy,Healthy,1
+img_014135,g02580,matsyadx_bd,Healthy,Healthy,1
+img_014153,g02588,matsyadx_bd,Healthy,Healthy,1
+img_014157,g02590,matsyadx_bd,Healthy,Healthy,1
+img_014168,g02599,matsyadx_bd,Healthy,Healthy,1
+img_014169,g02600,matsyadx_bd,Healthy,Healthy,1
+img_014171,g02602,matsyadx_bd,Healthy,Healthy,1
+img_014172,g02602,matsyadx_bd,Healthy,Healthy,1
+img_014219,g02632,matsyadx_bd,Healthy,Healthy,1
+img_014220,g02632,matsyadx_bd,Healthy,Healthy,1
+img_014227,g02637,matsyadx_bd,Healthy,Healthy,1
+img_014228,g02638,matsyadx_bd,Healthy,Healthy,1
+img_014240,g02646,matsyadx_bd,Healthy,Healthy,1
+img_014243,g02649,matsyadx_bd,Healthy,Healthy,1
+img_014244,g02650,matsyadx_bd,Healthy,Healthy,1
+img_014251,g02655,matsyadx_bd,Healthy,Healthy,1
+img_014253,g02657,matsyadx_bd,Healthy,Healthy,1
+img_014254,g02657,matsyadx_bd,Healthy,Healthy,1
+img_014343,g02683,matsyadx_bd,Healthy,Healthy,1
+img_014344,g02683,matsyadx_bd,Healthy,Healthy,1
+img_014381,g02694,matsyadx_bd,Healthy,Healthy,1
+img_014426,g02708,matsyadx_bd,Healthy,Healthy,1
+img_014427,g02708,matsyadx_bd,Healthy,Healthy,1
+img_014428,g02709,matsyadx_bd,Healthy,Healthy,1
+img_014446,g02715,matsyadx_bd,Healthy,Healthy,1
+img_014447,g02715,matsyadx_bd,Healthy,Healthy,1
+img_014448,g02715,matsyadx_bd,Healthy,Healthy,1
+img_014449,g02715,matsyadx_bd,Healthy,Healthy,1
+img_014452,g02717,matsyadx_bd,Healthy,Healthy,1
+img_014453,g02717,matsyadx_bd,Healthy,Healthy,1
+img_014454,g02717,matsyadx_bd,Healthy,Healthy,1
+img_014455,g02717,matsyadx_bd,Healthy,Healthy,1
+img_014458,g02719,matsyadx_bd,Healthy,Healthy,1
+img_014459,g02719,matsyadx_bd,Healthy,Healthy,1
+img_014460,g02719,matsyadx_bd,Healthy,Healthy,1
+img_014478,g02726,matsyadx_bd,Healthy,Healthy,1
+img_014479,g02726,matsyadx_bd,Healthy,Healthy,1
+img_014481,g02728,matsyadx_bd,Healthy,Healthy,1
+img_014544,g02747,matsyadx_bd,Healthy,Healthy,1
+img_014562,g02754,matsyadx_bd,Healthy,Healthy,1
+img_014563,g02754,matsyadx_bd,Healthy,Healthy,1
+img_014564,g02754,matsyadx_bd,Healthy,Healthy,1
+img_014599,g02760,matsyadx_bd,Healthy,Healthy,1
+img_014600,g02760,matsyadx_bd,Healthy,Healthy,1
+img_014603,g02763,matsyadx_bd,Healthy,Healthy,1
+img_014604,g02763,matsyadx_bd,Healthy,Healthy,1
+img_014605,g02763,matsyadx_bd,Healthy,Healthy,1
+img_014626,g02769,matsyadx_bd,Healthy,Healthy,1
+img_014627,g02769,matsyadx_bd,Healthy,Healthy,1

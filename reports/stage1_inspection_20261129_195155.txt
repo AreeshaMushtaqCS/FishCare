@@ -1,0 +1,300 @@
+
+==============================================================================
+FISHCARE - STAGE 1 - DATASET INSPECTION REPORT
+==============================================================================
+Created on     : 2026-11-29 19:51:55
+Folder scanned : C:\Users\My Device\Downloads\fishcare_data
+Mode           : READ-ONLY (nothing is renamed, moved, deleted or extracted)
+
+------------------------------------------------------------------------------
+1. OVERVIEW
+------------------------------------------------------------------------------
+Files found (all levels)   : 24391
+Sub-folders at the top     : 6
+ZIP files                  : 0
+Images outside ZIPs        : 14837
+Incomplete downloads       : 0
+
+------------------------------------------------------------------------------
+2. LOOSE FILES DIRECTLY IN THE MAIN FOLDER
+------------------------------------------------------------------------------
+     2.4 KB  gitattributes
+     1.1 KB  LICENSE.md
+     9.6 KB  README.md
+
+==============================================================================
+3. EXTRACTED FOLDERS
+==============================================================================
+
+------------------------------------------------------------------------------
+FOLDER: archive (5)
+------------------------------------------------------------------------------
+Total files        : 2451
+Images             : 2450  (24.5 MB)
+Image types        : .jpg: 2228, .jpeg: 158, .png: 58, .webp: 6
+Splits detected    : train: 1750, test: 700
+YOLO label files   : 0  (.txt files inside a 'labels' folder)
+Metadata files     : 1
+Incomplete files   : 0
+
+Metadata / annotation files:
+   290.9 KB  Freshwater Fish Disease Aquaculture in south asia/Train.csv
+
+Folder structure (images counted per folder):
+  +-- Freshwater Fish Disease Aquaculture in south asia/   [2450 images]
+  |   +-- Test/   [700 images]
+  |   |   +-- Bacterial diseases - Aeromoniasis/   [100 images]
+  |   |   +-- Bacterial gill disease/   [100 images]
+  |   |   +-- Bacterial Red disease/   [100 images]
+  |   |   +-- Fungal diseases Saprolegniasis/   [100 images]
+  |   |   +-- Healthy Fish/   [100 images]
+  |   |   +-- Parasitic diseases/   [100 images]
+  |   |   +-- Viral diseases White tail disease/   [100 images]
+  |   +-- Train/   [1750 images]
+  |   |   +-- Bacterial diseases - Aeromoniasis/   [250 images]
+  |   |   +-- Bacterial gill disease/   [250 images]
+  |   |   +-- Bacterial Red disease/   [250 images]
+  |   |   +-- Fungal diseases Saprolegniasis/   [250 images]
+  |   |   +-- Healthy Fish/   [250 images]
+  |   |   +-- Parasitic diseases/   [250 images]
+  |   |   +-- Viral diseases White tail disease/   [250 images]
+
+Folders that directly contain images (these names are often the class labels):
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial diseases - Aeromoniasis
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial gill disease
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Fungal diseases Saprolegniasis
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Healthy Fish
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Parasitic diseases
+      100  Freshwater Fish Disease Aquaculture in south asia/Test/Viral diseases White tail disease
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial diseases - Aeromoniasis
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial gill disease
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Fungal diseases Saprolegniasis
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Healthy Fish
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Parasitic diseases
+      250  Freshwater Fish Disease Aquaculture in south asia/Train/Viral diseases White tail disease
+
+  --- first lines of: Freshwater Fish Disease Aquaculture in south asia/Train.csv
+      Folder Name,Image Filename,Image Path
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (1).jpeg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - Ae
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (1).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - Aer
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (1).png,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - Aer
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (10).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - Ae
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (100).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (101).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (102).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (103).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (104).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (105).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+      Bacterial diseases - Aeromoniasis,Bacterial diseases - Aeromoniasis (106).jpg,Freshwater Fish Disease Aquaculture in south asia\Bacterial diseases - A
+
+------------------------------------------------------------------------------
+FOLDER: archive (6)
+------------------------------------------------------------------------------
+Total files        : 2203
+Images             : 1675  (412.9 MB)
+Image types        : .jpg: 1675
+Splits detected    : none (no train/valid/test folder names found)
+YOLO label files   : 526  (.txt files inside a 'labels' folder)
+Metadata files     : 0
+Incomplete files   : 0
+
+Other file types: .docx: 1, .xlsx: 1
+
+Folder structure (images counted per folder):
+  +-- ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/   [1675 images]
+  |   +-- Root/   [1675 images]
+  |   |   +-- Annotated Diseased Shrimp Images/   [526 images]
+  |   |   |   +-- Annotated Diseased Shrimp Images/   [526 images]
+  |   |   |   |   +-- 1. BG/   [198 images]
+  |   |   |   |   |   +-- ... (2 deeper folders not shown)
+  |   |   |   |   +-- 2. WSSV/   [328 images]
+  |   |   |   |   |   +-- ... (2 deeper folders not shown)
+  |   |   +-- Raw Images/   [1149 images]
+  |   |   |   +-- Raw Images/   [1149 images]
+  |   |   |   |   +-- 1. Healthy/   [403 images]
+  |   |   |   |   +-- 2. BG/   [198 images]
+  |   |   |   |   +-- 3. WSSV/   [328 images]
+  |   |   |   |   +-- 4. WSSV_BG/   [220 images]
+
+Folders that directly contain images (these names are often the class labels):
+      198  ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/1. BG/images
+      328  ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/2. WSSV/images
+      403  ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/1. Healthy
+      198  ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/2. BG
+      328  ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/3. WSSV
+      220  ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/4. WSSV_BG
+
+
+------------------------------------------------------------------------------
+FOLDER: Fish disease 9911.v1i.yolov8
+------------------------------------------------------------------------------
+Total files        : 636
+Images             : 634  (65.5 MB)
+Image types        : .jpg: 634
+Splits detected    : test: 634
+YOLO label files   : 0  (.txt files inside a 'labels' folder)
+Metadata files     : 2
+Incomplete files   : 0
+
+Metadata / annotation files:
+      960 B  README.roboflow.txt
+      369 B  data.yaml
+
+Folder structure (images counted per folder):
+  +-- test/   [634 images]
+  |   +-- images/   [634 images]
+
+Folders that directly contain images (these names are often the class labels):
+      634  test/images
+
+  --- first lines of: data.yaml
+      train: ../train/images
+      val: ../valid/images
+      test: ../test/images
+      
+      nc: 10
+      names: ['Bighead', 'Carp', 'EUS', 'Eye Disease', 'Fin Lesions', 'Grass Carp', 'Rotten Gills', 'Skin disease', 'Snakehead', 'Tilapia']
+      
+      roboflow:
+        workspace: amasj
+        project: fish-disease-9911-tgoeh
+        version: 1
+        license: CC BY 4.0
+
+------------------------------------------------------------------------------
+FOLDER: fish disease.v1i.yolov8
+------------------------------------------------------------------------------
+Total files        : 18024
+Images             : 9011  (345.5 MB)
+Image types        : .jpg: 9011
+Splits detected    : train: 9011
+YOLO label files   : 9011  (.txt files inside a 'labels' folder)
+Metadata files     : 2
+Incomplete files   : 0
+
+Metadata / annotation files:
+      900 B  README.roboflow.txt
+      369 B  data.yaml
+
+Folder structure (images counted per folder):
+  +-- train/   [9011 images]
+  |   +-- images/   [9011 images]
+  |   +-- labels/   [0 images]
+
+Folders that directly contain images (these names are often the class labels):
+     9011  train/images
+
+  --- first lines of: data.yaml
+      train: ../train/images
+      val: ../valid/images
+      test: ../test/images
+      
+      nc: 9
+      names: ['1', 'Aeromoniasis', 'branchitis', 'healthy', 'ichthyophthiriasis', 'keratitis', 'lymphocystis', 'object', 'saprolegniasis']
+      
+      roboflow:
+        workspace: amasj
+        project: fish-disease-fqkyc-5cs9a
+        version: 1
+        license: CC BY 4.0
+
+------------------------------------------------------------------------------
+FOLDER: fishdisease.v1i.multiclass
+------------------------------------------------------------------------------
+Total files        : 1070
+Images             : 1067  (53.3 MB)
+Image types        : .jpg: 1067
+Splits detected    : train: 801, validation: 266
+YOLO label files   : 0  (.txt files inside a 'labels' folder)
+Metadata files     : 3
+Incomplete files   : 0
+
+Metadata / annotation files:
+      914 B  README.roboflow.txt
+    52.9 KB  train/_classes.csv
+    17.8 KB  valid/_classes.csv
+
+Folder structure (images counted per folder):
+  +-- train/   [801 images]
+  +-- valid/   [266 images]
+
+Folders that directly contain images (these names are often the class labels):
+      801  train
+      266  valid
+
+  --- first lines of: train/_classes.csv
+      filename,cloudy-eye,hemorrhage-skin,pop-eye,skin-ulcer
+      40_jpeg.rf.a2449b1f92ccdd51a51964d6ef5d66da.jpg,0,1,0,0
+      R1_jpg.rf.39d50536f9510efde4c00c55a8bffdbd.jpg,0,1,0,0
+      IMG_4171_JPG_jpg.rf.0d67ed5d841b35d0add4c9006771daa7.jpg,0,0,1,0
+      IMG_20241019_110040_197_jpg.rf.311513c2128dd84c557229390c05244c.jpg,1,0,0,0
+      qa1-210-_jpg.rf.a3f642a34158ccaaf9fd3f9067b19e0b.jpg,0,0,1,0
+      tlv-544-another-copy-_jpg.rf.fda6ea7d128dbfc4aba3c4af375c46da.jpg,0,0,0,1
+      TLV-13-_jpg.rf.0dac349950ab6ac046fb58d48386a951.jpg,0,1,0,0
+      photo_2024-10-17_16-52-00_jpg.rf.85556724e8d52bbf0133998d9ea9ade8.jpg,1,0,0,0
+      aug_origin_191_jpg.rf.e0e0d3c180d25ef8f1181f52870674c1.jpg,0,0,0,1
+      images-141-_jpg.rf.102a8b06ca19caaa06a156a57b4bdc2f.jpg,0,0,0,1
+      images-148-_jpg.rf.282ae12a1ca51e2165bc436ff6df65f3.jpg,0,0,0,1
+  --- first lines of: valid/_classes.csv
+      filename,cloudy-eye,hemorrhage-skin,pop-eye,skin-ulcer
+      photo_2024-10-17_16-58-29_jpg.rf.08acc58a5261b516b458cef9cd4c6101.jpg,1,0,0,0
+      tlv-573-3rd-copy-_jpg.rf.e08a7c18fc80062842d428a5a359de84.jpg,0,0,0,1
+      tlv-586-3rd-copy-_jpg.rf.0e89a6a58602666ddd32f7520e3c0982.jpg,0,0,0,1
+      Bacterial-Red-disease-4-_png.rf.a36738bb2385078b7801491dd9add6ba.jpg,0,1,0,0
+      tlv-596-3rd-copy-_jpg.rf.26b1dd37d2470a993df9b8c6446ea671.jpg,0,1,0,0
+      tlv-595-3rd-copy-_jpg.rf.e25395e052e5c9da330a0dde48de5bec.jpg,0,1,0,0
+      aug_origin_251-copy-_jpg.rf.52558b68c8f25b3a9c5f8a94e28d8dbc.jpg,0,0,0,1
+      tlv-569-4th-copy-_jpg.rf.be4f84eab7170309bfd8aa2d5db56dbd.jpg,0,0,0,1
+      tlv-604-3rd-copy-_jpg.rf.8093e8ab44e6dead8e722e714ac1cd3a.jpg,0,0,0,1
+      DSC_2536_JPG_jpg.rf.ebfb4db5f20ab8c870d73f0ae880e13b.jpg,0,0,1,0
+      qa1-215-_jpg.rf.de9f5ca751d872a46fee01b5dd039175.jpg,0,0,1,0
+
+------------------------------------------------------------------------------
+FOLDER: MatsyaDx-BD An image dataset of freshwater fish di
+------------------------------------------------------------------------------
+Total files        : 4
+Images             : 0  (0 B)
+Splits detected    : none (no train/valid/test folder names found)
+YOLO label files   : 0  (.txt files inside a 'labels' folder)
+Metadata files     : 0
+Incomplete files   : 0
+
+Other archives (NOT inspected - only ZIP is supported):
+   582.2 MB  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Gill Diseases.7z
+     1.5 GB  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Bacterial Red Diseases.7z
+   706.0 MB  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Epizootic Ulcerative Syndrome (EUS).7z
+     2.3 GB  MatsyaDx-BD An image dataset of freshwater fish di/MatsyaDx-BD/Healthy Fish.7z
+
+Folder structure (images counted per folder):
+  +-- MatsyaDx-BD An image dataset of freshwater fish di/   [0 images]
+  |   +-- MatsyaDx-BD/   [0 images]
+
+Folders that directly contain images (these names are often the class labels):
+  (no folder directly contains images)
+
+
+==============================================================================
+4. ZIP FILES (inspected without extracting)
+==============================================================================
+  (no ZIP files found)
+
+==============================================================================
+5. SUMMARY TABLE
+==============================================================================
+Type     Images  Splits                   Meta  Name
+folder     2450  test,train                  1  archive (5)
+folder     1675  -                           0  archive (6)
+folder      634  test                        2  Fish disease 9911.v1i.yolov8
+folder     9011  train                       2  fish disease.v1i.yolov8
+folder     1067  train,validation            3  fishdisease.v1i.multiclass
+folder        0  -                           0  MatsyaDx-BD An image dataset of freshwater fish di
+
+==============================================================================
+6. HINTS (not confirmed - please verify)
+==============================================================================
+  * 'MatsyaDx-BD An image dataset of freshwater fish di' contains no images (it may be code, documents or only labels).
+
+Reminder: these are counts of IMAGE FILES, not proof that every image is a good,
+correctly-labelled fish photo. Mapping to our 4 classes happens in Stage 2.

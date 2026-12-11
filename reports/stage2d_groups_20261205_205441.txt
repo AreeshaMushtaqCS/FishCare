@@ -1,0 +1,124 @@
+
+==============================================================================
+FISHCARE - STAGE 2d - SIMILARITY GROUPS
+==============================================================================
+Created on : 2026-12-05 20:54:41
+Images in the clean dataset : 9742
+Similarity threshold        : 0.97
+Images read successfully    : 9742
+
+------------------------------------------------------------------------------
+1. HOW SIMILAR IS EACH IMAGE TO ITS CLOSEST NEIGHBOUR?
+------------------------------------------------------------------------------
+(1.00 = same picture. This helps us judge whether the threshold is sensible.)
+  below 0.80         1205  images
+  0.80 - 0.85         312  images
+  0.85 - 0.90         231  images
+  0.90 - 0.95         479  images
+  0.95 - 0.97         610  images
+  0.97 - 0.98         748  images
+  0.98 - 0.99        1278  images
+  0.99 and above     4879  images
+
+------------------------------------------------------------------------------
+2. GROUPS PER CLASS
+------------------------------------------------------------------------------
+'name groups' = Stage 2b (file names).  'final groups' = after picture similarity.
+
+Aeromoniasis
+    images:  2830   name groups:   413   final groups:   382   groups mixing 2+ datasets: 1
+Bacterial Gill Disease
+    images:   524   name groups:   502   final groups:   324   groups mixing 2+ datasets: 0
+Bacterial Red Disease
+    images:   901   name groups:   887   final groups:   510   groups mixing 2+ datasets: 0
+Branchitis
+    images:  1290   name groups:    86   final groups:    70   groups mixing 2+ datasets: 0
+EUS (Epizootic Ulcerative Syndrome)
+    images:   332   name groups:   332   final groups:   113   groups mixing 2+ datasets: 0
+Fungal Disease (Saprolegniasis)
+    images:   251   name groups:   237   final groups:   229   groups mixing 2+ datasets: 0
+Healthy
+    images:  1228   name groups:  1204   final groups:   585   groups mixing 2+ datasets: 0
+Keratitis
+    images:   899   name groups:    60   final groups:    59   groups mixing 2+ datasets: 0
+Lymphocystis
+    images:   975   name groups:    65   final groups:    57   groups mixing 2+ datasets: 0
+Parasitic Disease
+    images:   262   name groups:   251   final groups:   232   groups mixing 2+ datasets: 12
+Viral White Tail Disease
+    images:   250   name groups:   233   final groups:   221   groups mixing 2+ datasets: 0
+
+Total images: 9742   Total final groups: 2782
+
+------------------------------------------------------------------------------
+3. GROUP SIZES
+------------------------------------------------------------------------------
+  groups with 1 image      : 1944
+  groups with 2-5          : 390
+  groups with 6-20         : 403
+  groups with more than 20 : 45
+
+Ten largest groups (a very large group can mean the threshold is too low):
+  g01527:  101 images, class Healthy, datasets: yolov8_fish_disease_v1i
+  g01534:   30 images, class Aeromoniasis, datasets: yolov8_fish_disease_v1i
+  g01542:   30 images, class Aeromoniasis, datasets: yolov8_fish_disease_v1i
+  g01585:   30 images, class Branchitis, datasets: yolov8_fish_disease_v1i
+  g01589:   30 images, class Lymphocystis, datasets: yolov8_fish_disease_v1i
+  g01605:   30 images, class Branchitis, datasets: yolov8_fish_disease_v1i
+  g01612:   30 images, class Branchitis, datasets: yolov8_fish_disease_v1i
+  g01629:   30 images, class Aeromoniasis, datasets: yolov8_fish_disease_v1i
+  g01648:   30 images, class Lymphocystis, datasets: yolov8_fish_disease_v1i
+  g01678:   30 images, class Aeromoniasis, datasets: yolov8_fish_disease_v1i
+
+------------------------------------------------------------------------------
+4. SAME PHOTO, DIFFERENT CLASS (not merged, please review)
+------------------------------------------------------------------------------
+Pairs with similarity >= 0.97 but different classes: 13
+Images involved: 13
+
+Class pairs most often involved:
+     11  Aeromoniasis  <->  Bacterial Red Disease
+      1  Bacterial Gill Disease  <->  Fungal Disease (Saprolegniasis)
+      1  Fungal Disease (Saprolegniasis)  <->  Parasitic Disease
+
+Examples (highest similarity first):
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000021.jpg
+         Aeromoniasis: data/clean/Aeromoniasis/img_008394.jpg
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000021.jpg
+         Aeromoniasis: data/clean/Aeromoniasis/img_009871.jpg
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000021.jpg
+         Aeromoniasis: data/clean/Aeromoniasis/img_011347.jpg
+  1.000  Bacterial Gill Disease: data/clean/Bacterial_Gill_Disease/img_000229.jpg
+         Fungal Disease (Saprolegniasis): data/clean/Fungal_Disease_Saprolegniasis/img_000386.jpeg
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000072.jpeg
+         Aeromoniasis: data/clean/Aeromoniasis/img_008394.jpg
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000072.jpeg
+         Aeromoniasis: data/clean/Aeromoniasis/img_009871.jpg
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000072.jpeg
+         Aeromoniasis: data/clean/Aeromoniasis/img_011347.jpg
+  1.000  Parasitic Disease: data/clean/Parasitic_Disease/img_000558.jpg
+         Fungal Disease (Saprolegniasis): data/clean/Fungal_Disease_Saprolegniasis/img_011454.jpg
+  1.000  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000040.jpg
+         Aeromoniasis: data/clean/Aeromoniasis/img_000127.png
+  0.989  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000072.jpeg
+         Aeromoniasis: data/clean/Aeromoniasis/img_006920.jpg
+  0.989  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000021.jpg
+         Aeromoniasis: data/clean/Aeromoniasis/img_006920.jpg
+  0.973  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000072.jpeg
+         Aeromoniasis: data/clean/Aeromoniasis/img_006919.jpg
+  0.973  Bacterial Red Disease: data/clean/Bacterial_Red_Disease/img_000021.jpg
+         Aeromoniasis: data/clean/Aeromoniasis/img_006919.jpg
+
+------------------------------------------------------------------------------
+5. PAIRS MERGED INTO GROUPS
+------------------------------------------------------------------------------
+Pairs of similar images inside the same class: 15068
+    15046  same dataset
+       22  different datasets
+
+------------------------------------------------------------------------------
+6. WHAT COMES NEXT
+------------------------------------------------------------------------------
+final 'group_id' values are saved in data/clean_manifest_grouped.csv.
+Stage 3 reads that file. The train/test split (Stage 4) will be done BY GROUP so that
+copies of one photo never end up on both sides.

@@ -1,0 +1,29 @@
+==============================================================================
+FISHCARE - STAGE 6b - UNUSUAL-PICTURE CHECK
+==============================================================================
+Created on : 2026-12-06 16:15:48
+Numbers per picture after the model's own preprocessing: 187
+
+------------------------------------------------------------------------------
+1. FALSE ALARMS: how many normal pictures get flagged?
+------------------------------------------------------------------------------
+Reference distances and threshold come from the TRAIN part only (cross-fitted, one picture per photo).
+Test pictures flagged as unusual: 10 of 1939 images (0.5%), photo-weighted 1.5%
+These are normal, never-seen pictures from the same datasets, so this is the false-alarm rate
+(the design target is 1 %). Pictures from NEW sources will be flagged more often.
+
+------------------------------------------------------------------------------
+2. ARTIFICIAL NON-FISH PICTURES (should be flagged)
+------------------------------------------------------------------------------
+picture                       distance    farther than   flagged
+pure white                        25.8           99.1%       YES
+pure black                        27.3           99.3%       YES
+pure blue                         40.1          100.0%       YES
+random noise                      71.9          100.0%       YES
+black-white checkerboard         137.7          100.0%       YES
+horizontal gradient              107.4          100.0%       YES
+(threshold distance = 24.8)
+
+Saved: models/fishcare_ood.joblib
+Now test your own pictures, including the chair and the table:
+    python src/fishcare_predict.py fish8.jpg

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FishCare — Aquatic Health Intelligence</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/fishcare.css') }}">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="visually-hidden" id="announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+<div class="app">
+<aside class="sidebar">
+ <div class="brand"><div class="brand-mark"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 16c5-8 15-9 21 0-6 9-16 8-21 0Z" fill="#07517e"/><path d="m24 16 5-5v10l-5-5Z" fill="#07517e"/><circle cx="12" cy="14" r="1.5" fill="#eaffff"/><path d="M15 9c2 3 2 9 0 14" stroke="#d9f8ff" stroke-width="1.4"/></svg></div><div><div class="brand-name">fishcare</div><div class="brand-sub">AQUATIC INTELLIGENCE</div></div></div>
+ <div><div class="nav-label">Workspace</div><nav class="nav" aria-label="Main navigation"><a class="active" href="#dashboard" data-screen="dashboard"><span class="nav-ico" aria-hidden="true">⌂</span>Overview</a><a href="#scanner" data-screen="scanner"><span class="nav-ico" aria-hidden="true">◎</span>AI health scan</a><a href="#anatomy" data-screen="anatomy"><span class="nav-ico" aria-hidden="true">◉</span>Fish anatomy</a><a href="#conditions" data-screen="conditions"><span class="nav-ico" aria-hidden="true">✧</span>Condition library</a><a href="#history" data-screen="history"><span class="nav-ico" aria-hidden="true">◷</span>Scan history</a><a href="#care" data-screen="care"><span class="nav-ico" aria-hidden="true">♡</span>Care guide</a><a href="#settings" data-screen="settings"><span class="nav-ico" aria-hidden="true">⚙</span>Settings</a></nav></div>
+ <div class="side-bottom"><div class="nav-label">Your workspace</div><div class="pond-card"><strong>Small steps. Healthier ponds.</strong><p>Use clear photos in natural light for a more useful visual assessment.</p><a class="pond-link" href="#scanner" data-screen="scanner">Start a new scan ↗</a></div></div>
+</aside>
+<main class="main" id="main" tabindex="-1">
+ <header class="topbar">
+  <div class="crumb"><span id="crumbParent">Workspace</span>&nbsp; / &nbsp;<b id="crumbCurrent">Overview</b></div>
+  <div class="top-actions">
+   <button class="theme-btn" id="themeToggle" type="button" aria-pressed="false"><span id="themeIcon" aria-hidden="true">☼</span><span id="themeText">Dark theme</span></button>
+   <button class="icon-btn" id="noticeBtn" type="button" aria-label="Notifications"><span aria-hidden="true">♧</span></button>
+   <div class="avatar" role="img" aria-label="Profile">FC</div>
+  </div>
+ </header>
+
+ <section class="screen active" id="screen-dashboard" data-title="Overview">
+  <section class="headline"><div><div class="eyebrow">Your aquatic health station</div><h1>See beneath the surface.</h1><p>A clearer view of fish health, one observation at a time.</p></div><div class="date-chip">◷ &nbsp; Your monitoring space</div></section>
+  <section class="hero">
+   <div class="hero-copy"><div class="eyebrow">Welcome to FishCare</div><h2>Healthy fish begin with an early look.</h2><p>Explore visible signs, learn about common conditions, and use the scan workspace to organise your observations.</p><button class="primary-btn" data-go="scanner">Open health scanner &nbsp; →</button></div>
+   <div class="hero-art"><img class="hero-fish" src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1000&q=85" alt="Tropical fish swimming through clear blue water"><div class="hero-stamp">FIELD GUIDE&nbsp; • &nbsp;FISH HEALTH</div></div>
+  </section>
+  <section class="photo-intel" aria-label="Aquatic field imagery">
+   <article class="photo-feature"><img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1400&q=90" alt="A school of tropical fish moving through clear blue water" loading="lazy"><div class="photo-feature-copy"><div class="eyebrow">Field intelligence · visual learning</div><h2>Look closer. Notice earlier. Care better.</h2><p>FishCare brings image-based observation, structured learning and a guided scanning workflow into one aquatic health workspace. Explore the visual signs, record what you notice and keep expert review part of the process.</p></div></article>
+   <div class="photo-stack"><article class="photo-mini"><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=900&q=85" alt="Colourful freshwater fish in an aquarium" loading="lazy"><div><strong>Observe the whole fish</strong><p>Body condition, fins, gills and behaviour all matter.</p></div></article><article class="photo-mini"><img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=900&q=85" alt="Underwater aquatic life in a blue environment" loading="lazy"><div><strong>Context matters</strong><p>Lighting, water quality and image clarity affect observation.</p></div></article></div>
+  </section>
+  <section class="status-board" aria-label="Project status">
+   <div class="status-board-head"><div><h2>Project status</h2><p>What has been built so far and how well it works. The numbers come from this project's own evaluation reports.</p></div><span class="live-pill">Student prototype</span></div>
+   <div class="status-grid">
+    <div class="status-tile"><div class="status-tile-top"><span>Dataset preparation</span><span class="status-chip ready">Done</span></div><div class="status-track"><div class="status-fill" style="width:100%"></div></div><small>{{ "{:,}".format(summary.images) }} images from {{ summary.n_sources }} public sources, about {{ "{:,}".format(summary.groups) }} different photos once copies and duplicates are counted once.</small></div>
+    <div class="status-tile"><div class="status-tile-top"><span>Traditional ML model</span><span class="status-chip ready">Evaluated</span></div><div class="status-track"><div class="status-fill" style="width:{{ (summary.test.macro_f1*100)|round|int }}%"></div></div><small>Gradient Boosting. Macro-F1 {{ summary.test.macro_f1 }} (likely range {{ summary.test.f1_lo }}–{{ summary.test.f1_hi }}) on new photos from the same datasets.</small></div>
+    <div class="status-tile"><div class="status-tile-top"><span>Photos from other sources</span><span class="status-chip pending">Known limitation</span></div><div class="status-track"><div class="status-fill" style="width:{{ (((summary.cross_dataset.a_to_b+summary.cross_dataset.b_to_a)/2)*100)|round|int }}%"></div></div><small>Trained on one dataset and tested on another, the model scored {{ summary.cross_dataset.a_to_b }} and {{ summary.cross_dataset.b_to_a }} (chance is {{ summary.cross_dataset.chance }}). Treat results as a prototype.</small></div>
+   </div>
+  </section>
+  <section class="metrics" aria-label="Workspace summary">
+   <div class="metric"><div class="metric-top">Conditions in guide <span class="metric-icon" aria-hidden="true">✧</span></div><div class="metric-value">{{ "%02d"|format(n_classes) }}</div><div class="metric-foot">Conditions the model knows</div></div>
+   <div class="metric"><div class="metric-top">Scan workspace <span class="metric-icon" aria-hidden="true">◎</span></div><div class="metric-value">Ready</div><div class="metric-foot">Upload a fish image to begin</div></div>
+   <div class="metric"><div class="metric-top">Visual reference <span class="metric-icon" aria-hidden="true">◉</span></div><div class="metric-value">5 zones</div><div class="metric-foot">Explore the anatomy map</div></div>
+   <div class="metric"><div class="metric-top">Care approach <span class="metric-icon" aria-hidden="true">♡</span></div><div class="metric-value">Early</div><div class="metric-foot"><span>Observe</span> • document • consult</div></div>
+  </section>
+  <section class="content-grid">
+   <article class="panel"><div class="panel-head"><div><h2 class="panel-title">Explore fish anatomy</h2><div class="panel-desc">Select a point to learn what to observe.</div></div><span class="small-tag">Interactive guide</span></div>
+    <div class="anatomy-wrap"><svg class="anatomy-svg" viewBox="0 0 520 245" role="group" aria-label="Fish illustration with five selectable body regions">
+     <defs><linearGradient id="fishg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#75d9f4"/><stop offset=".48" stop-color="#168fc4"/><stop offset="1" stop-color="#07517e"/></linearGradient><linearGradient id="fin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9deaff"/><stop offset="1" stop-color="#1685b5"/></linearGradient></defs>
+     <path d="M120 122 C156 48 333 43 406 119 C344 199 166 199 120 122Z" fill="url(#fishg)" stroke="#07517e" stroke-width="3"/><path d="M399 120 L493 57 L480 122 L493 184Z" fill="url(#fin)" stroke="#07517e" stroke-width="3"/><path d="M240 62 Q286 7 333 58 Q291 75 240 62Z" fill="url(#fin)" stroke="#07517e" stroke-width="2"/><path d="M247 180 Q292 229 342 178 Q291 164 247 180Z" fill="url(#fin)" stroke="#07517e" stroke-width="2"/><path d="M183 82 Q203 121 181 161" fill="none" stroke="#d6f8ff" stroke-width="4" opacity=".8"/><path d="M196 86 Q215 121 195 158 M207 88 Q226 121 207 154" fill="none" stroke="#07517e" stroke-width="2" opacity=".55"/><circle cx="145" cy="104" r="7" fill="#062b50"/><circle cx="147" cy="102" r="2" fill="white"/><path d="M158 142 Q177 150 190 143" fill="none" stroke="#06456b" stroke-width="2"/>
+     <g class="hotspot" tabindex="0" role="button" aria-label="Head" onclick="showRegion('Head','Check the eyes, mouth, symmetry and unusual swelling.')" onkeydown="hotKey(event,'Head','Check the eyes, mouth, symmetry and unusual swelling.')"><circle cx="148" cy="88" r="8"/><text x="132" y="74">1</text></g>
+     <g class="hotspot" tabindex="0" role="button" aria-label="Gills" onclick="showRegion('Gills','Observe breathing rate, gill colour and whether the gill covers move evenly.')" onkeydown="hotKey(event,'Gills','Observe breathing rate, gill colour and whether the gill covers move evenly.')"><circle cx="193" cy="121" r="8"/><text x="177" y="108">2</text></g>
+     <g class="hotspot" tabindex="0" role="button" aria-label="Body and scales" onclick="showRegion('Body & scales','Look for spots, ulcers, discolouration, raised scales or changes in body shape.')" onkeydown="hotKey(event,'Body & scales','Look for spots, ulcers, discolouration, raised scales or changes in body shape.')"><circle cx="285" cy="117" r="8"/><text x="269" y="103">3</text></g>
+     <g class="hotspot" tabindex="0" role="button" aria-label="Fins" onclick="showRegion('Fins','Check for fraying, clamping, tears, unusual spots or reduced movement.')" onkeydown="hotKey(event,'Fins','Check for fraying, clamping, tears, unusual spots or reduced movement.')"><circle cx="302" cy="187" r="8"/><text x="286" y="207">4</text></g>
+     <g class="hotspot" tabindex="0" role="button" aria-label="Tail" onclick="showRegion('Tail','Notice tail damage, fin erosion and whether swimming is balanced.')" onkeydown="hotKey(event,'Tail','Notice tail damage, fin erosion and whether swimming is balanced.')"><circle cx="447" cy="121" r="8"/><text x="431" y="106">5</text></g>
+    </svg></div>
+    <div class="anatomy-note"><span class="pulse-dot" aria-hidden="true"></span> Select any numbered point on the fish illustration.</div>
+    <div class="region-info"><div><strong id="regionTitle">Start with the head</strong><br><span id="regionText">Choose a numbered point to explore visible signs.</span></div><span>01—05</span></div>
+   </article>
+   <article class="panel"><div class="panel-head"><div><h2 class="panel-title">Quick scan</h2><div class="panel-desc">Start a new fish image assessment.</div></div><span class="small-tag">Scan studio</span></div>
+    <div class="quick-action"><div class="quick-symbol" aria-hidden="true">◎</div><div><strong>Have a fish photo?</strong><p>Open the scanner to upload an image and explore the demo workflow.</p></div><button class="primary-btn" data-go="scanner">Start scan →</button></div>
+    <div class="mini-guide"><strong>For a useful photo</strong><div>☼ &nbsp; Use natural light</div><div>◉ &nbsp; Keep the fish in focus</div><div>↗ &nbsp; Capture the affected area clearly</div></div>
+   </article>
+  </section>
+  <section class="lower-grid">
+   <article class="panel"><div class="panel-head"><div><h2 class="panel-title">Condition field guide</h2><div class="panel-desc">Conditions the model was trained to recognise.</div></div><button class="text-link" data-go="conditions">View all →</button></div><div class="condition-list compact-conditions">
+    {% for c in conditions if c.featured %}<button type="button" class="condition" data-go="conditions"><div class="condition-thumb" aria-hidden="true">{{ c.symbol }}</div><div><strong>{{ c.title }}</strong><small>{{ c.tags|join(' · ') }}</small></div><span class="arrow" aria-hidden="true">↗</span></button>
+    {% endfor %}
+   </div></article>
+   <article class="panel"><div class="panel-head"><div><h2 class="panel-title">Care reminders</h2><div class="panel-desc">Good habits for responsible observation.</div></div><button class="text-link" data-go="care">Care guide →</button></div><div class="activity">
+    <div class="activity-row"><div class="activity-icon" aria-hidden="true">☼</div><div class="activity-text"><strong>Photograph in natural light</strong><small>Avoid glare and colour filters.</small></div><span class="status">Tip</span></div>
+    <div class="activity-row"><div class="activity-icon" aria-hidden="true">♡</div><div class="activity-text"><strong>Watch behaviour too</strong><small>Appetite, swimming and breathing matter.</small></div><span class="status review">Important</span></div>
+   </div></article>
+  </section>
+ </section>
+
+ <section class="screen" id="screen-scanner" data-title="AI Health Scanner">
+  <div class="page-heading"><div><div class="eyebrow">Image assessment workspace</div><h1>AI health scanner</h1><p>Upload a clear fish photo to see the model’s closest match.</p></div><span class="small-tag">Student prototype</span></div>
+  {% if not model_ready %}<div class="notice-card model-banner"><strong>Prediction model not found</strong><p>The scanner needs the trained model. Run <code>src/stage6a_finalize_model.py</code> in PyCharm, then restart this app.</p></div>{% endif %}
+  <div class="scanner-layout">
+   <article class="panel scan-panel full-scan"><div class="panel-head"><div><h2 class="panel-title">Upload fish image</h2><div class="panel-desc">Supported formats: JPG, PNG and WEBP.</div></div><span class="small-tag">Step 01 / 03</span></div>
+    <div class="upload-zone large-upload" id="dropZone" role="group" aria-label="Image upload area. Drop a file here or use the Browse files button."><div id="uploadContent"><div class="upload-icon" aria-hidden="true">↥</div><strong>Drop your fish photo here</strong><p>For best results, use a well-lit, focused image with the fish clearly visible.</p><button class="secondary-btn" id="chooseBtn" type="button">Browse files</button></div><div id="previewContent" style="display:none"><img class="file-preview" id="previewImage" alt="Selected fish image preview"><strong id="fileName">Image selected</strong><p>Review the photo, then start the scan.</p><button class="secondary-btn" id="changeBtn" type="button">Choose another image</button></div><input class="file-input" type="file" id="fishFile" accept="image/png,image/jpeg,image/webp" tabindex="-1" aria-hidden="true"></div>
+    <p class="error-text" id="uploadError" role="alert" hidden></p><div class="scan-controls"><button class="primary-btn" id="scanBtn" type="button" aria-disabled="true" aria-describedby="scanHelp">Begin visual scan &nbsp; →</button><span class="helper-text" id="scanHelp">Choose an image to enable the scan. The picture is sent to the FishCare server on this computer.</span></div>
+    <div class="scan-progress" id="progressBox"><div class="progress-top"><span id="progressLabel">Preparing image…</span><span id="progressPct">0%</span></div><div class="progress-track" role="progressbar" aria-label="Scan progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="progress-bar" id="progressBar"></div></div></div>
+    <div class="scan-result" id="scanResult" aria-live="polite" tabindex="-1"></div>
+   </article>
+   <aside class="panel"><h2 class="panel-title">Before you scan</h2><p class="panel-desc">A few simple checks can improve image quality.</p><div class="check-list"><div>✓ &nbsp; Fish is clearly visible</div><div>✓ &nbsp; Image is not blurry</div><div>✓ &nbsp; Lighting shows natural colours</div><div>✓ &nbsp; Affected area is not hidden</div></div><div class="notice-card"><strong>Important</strong><p>A visual scan cannot confirm a disease by itself. Use expert advice for diagnosis and treatment decisions.</p></div></aside>
+  </div>
+ </section>
+
+ <section class="screen" id="screen-anatomy" data-title="Fish Anatomy">
+  <div class="page-heading"><div><div class="eyebrow">Learn what to observe</div><h1>Fish anatomy explorer</h1><p>Select a body region to see what visible changes may be worth noting.</p></div><span class="small-tag">Interactive learning</span></div>
+  <div class="anatomy-page-grid">
+   <article class="panel">
+    <div class="panel-head"><div><h2 class="panel-title">Photographic anatomy explorer</h2><div class="panel-desc">Select a numbered marker on the fish to explore that body region.</div></div><span class="small-tag">5 interactive zones</span></div>
+    <div class="anatomy-photo-stage">
+     <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1500&q=90" alt="Colourful tropical fish photographed underwater, showing head, gill area, body, fins and tail" loading="lazy">
+     <span class="anatomy-photo-badge">Visual anatomy map</span>
+     <button class="photo-hotspot" style="left:26%;top:43%" type="button" data-region-index="0" aria-label="Explore head" aria-pressed="true">1</button>
+     <button class="photo-hotspot" style="left:38%;top:52%" type="button" data-region-index="1" aria-label="Explore gills" aria-pressed="false">2</button>
+     <button class="photo-hotspot" style="left:57%;top:49%" type="button" data-region-index="2" aria-label="Explore body and scales" aria-pressed="false">3</button>
+     <button class="photo-hotspot" style="left:69%;top:72%" type="button" data-region-index="3" aria-label="Explore fins" aria-pressed="false">4</button>
+     <button class="photo-hotspot" style="left:84%;top:48%" type="button" data-region-index="4" aria-label="Explore tail" aria-pressed="false">5</button>
+     <div class="anatomy-photo-caption">Tap a marker to inspect the region and see what changes may be worth documenting.</div>
+    </div>
+    <div class="region-detail-layout"><img class="region-detail-photo" id="regionDetailPhoto" src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=500&q=80" alt="Fish head and eye reference"><div class="region-detail-copy"><span class="eyebrow">Selected observation zone</span><h3 id="regionTitlePage">01 · Head</h3><p id="regionTextPage">Check the eyes, mouth, symmetry and unusual swelling. Look for changes compared with the fish's usual appearance.</p></div></div>
+    <div class="anatomy-region-cards" aria-label="Fish body region photo references">
+     <button class="anatomy-region-card" type="button" data-region-index="0" aria-pressed="true"><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=360&q=80" alt="Fish head and eye"><b>01 · Head</b></button>
+     <button class="anatomy-region-card" type="button" data-region-index="1" aria-pressed="false"><img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=360&q=80" alt="Fish body near gill area"><b>02 · Gills</b></button>
+     <button class="anatomy-region-card" type="button" data-region-index="2" aria-pressed="false"><img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=360&q=80" alt="Fish body and scales"><b>03 · Body</b></button>
+     <button class="anatomy-region-card" type="button" data-region-index="3" aria-pressed="false"><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=360&q=80" alt="Fish fin reference"><b>04 · Fins</b></button>
+     <button class="anatomy-region-card" type="button" data-region-index="4" aria-pressed="false"><img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=360&q=80" alt="Fish tail reference"><b>05 · Tail</b></button>
+    </div>
+    <div class="notice-card"><strong>How to use this explorer</strong><p>Photographs are visual orientation references. Hotspots are illustrative, not precise anatomical measurements or diagnostic tools.</p></div>
+   </article>
+   <article class="panel"><div class="panel-head"><div><h2 class="panel-title">Observation checklist</h2><div class="panel-desc">What to look for in each region.</div></div><span class="small-tag">Field notes</span></div>
+    <div class="anatomy-observations"><div><b>01 · Head</b><p>Eyes, mouth, symmetry, swelling or unusual surface changes.</p></div><div><b>02 · Gills</b><p>Breathing movement, gill-cover motion and visible colour changes.</p></div><div><b>03 · Body & scales</b><p>Spots, ulcers, discolouration, raised scales and body shape.</p></div><div><b>04 · Fins</b><p>Fraying, tears, clamping, unusual marks and movement.</p></div><div><b>05 · Tail</b><p>Damage, fin erosion and changes in swimming balance.</p></div></div>
+    <div class="notice-card"><strong>Record more than the photograph</strong><p>Note appetite, swimming, breathing and water conditions too. Similar visible signs can have different causes, so seek qualified advice when a fish appears unwell.</p></div>
+   </article>
+  </div>
+ </section>
+
+ <section class="screen" id="screen-conditions" data-title="Condition Library">
+  <div class="library-hero">
+   <div class="library-hero-copy">
+    <div class="eyebrow">FISHCARE FIELD ATLAS · {{ n_classes }} CONDITIONS</div>
+    <h1>Know the signs.<br><span>Protect the life.</span></h1>
+    <p>A visual field guide to the {{ n_classes }} conditions FishCare was trained to recognise, plus three classes that are planned but not yet in the model. Compare visible features and learn what to document before a fish-health assessment.</p>
+    <div class="library-hero-actions"><span class="library-live"><i></i> Reference library</span><span class="library-mini-note">Educational use · not a diagnosis</span></div>
+   </div>
+   <div class="library-hero-art"><img src="{{ url_for('static', filename='img/library_hero.jpg') }}" alt="Illustrative fish with visible pale spots across its body"><div class="hero-art-label"><b>FIELD NOTE 01</b><span>Look beyond one symptom</span></div></div>
+  </div>
+  <div class="library-toolbar">
+   <div><div class="eyebrow">EXPLORE THE COLLECTION</div><h2>Condition reference gallery</h2><p>{{ n_classes }} trained classes · 3 planned classes · one consistent observation method</p></div>
+   <label class="library-search"><span aria-hidden="true">⌕</span><input id="conditionSearch" type="search" placeholder="Search signs, classes or observations…" aria-label="Search condition library"></label>
+  </div>
+  <div class="library-filters" role="group" aria-label="Filter condition cards">
+   <button class="library-filter active" data-library-filter="all" aria-pressed="true">All <b>{{ conditions|length }}</b></button>
+   <button class="library-filter" data-library-filter="healthy" aria-pressed="false">Healthy</button>
+   <button class="library-filter" data-library-filter="bacterial" aria-pressed="false">Bacterial</button>
+   <button class="library-filter" data-library-filter="fungal" aria-pressed="false">Fungal &amp; parasitic</button>
+   <button class="library-filter" data-library-filter="viral" aria-pressed="false">Viral</button>
+   <button class="library-filter" data-library-filter="other" aria-pressed="false">Other</button>
+   <button class="library-filter" data-library-filter="planned" aria-pressed="false">Planned</button>
+  </div>
+  <div class="library-feature-grid" id="conditionGrid">
+   {% for c in conditions %}
+   <article class="library-card {{ c.style }}" data-class="{{ c.category }}" data-search="{{ c.search }}">
+    <div class="library-image-wrap{% if not c.image %} noimg{% endif %}">{% if c.image %}<img src="{{ url_for('static', filename='img/' + c.image) }}" alt="{{ c.image_alt }}" loading="lazy"><button class="image-expand" type="button" data-image="{{ c.key }}" aria-label="Enlarge {{ c.title }} reference image">⤢</button>{% else %}<span class="noimg-symbol" aria-hidden="true">{{ c.symbol }}</span>{% endif %}<span class="library-image-index">{{ "%02d"|format(loop.index) }} / {{ "%02d"|format(conditions|length) }}</span><span class="image-ribbon">{{ c.ribbon }}</span></div>
+    <div class="library-card-content"><div class="library-card-kicker"><span>{{ c.kicker }}</span><span class="risk-dot {{ c.dot }}"></span></div><h3>{{ c.title }}</h3><p class="library-lead">{{ c.lead }}</p><div class="feature-tags">{% for t in c.tags %}<span>{{ t }}</span>{% endfor %}</div>
+     <div class="library-detail"><h4>What to inspect</h4><ul>{% for t in c.inspect %}<li>{{ t }}</li>{% endfor %}</ul>
+      <h4>How FishCare performed</h4>
+      {% if c.stats %}<p class="library-stat">Trained on <b>{{ "{:,}".format(c.stats.images) }}</b> images (<b>{{ c.stats.groups }}</b> different photos). On new photos from the same datasets its F1 score was <b>{{ c.stats.f1 }}</b> (likely range {{ c.stats.f1_lo }}–{{ c.stats.f1_hi }}, from {{ c.stats.test_groups }} test photos).</p>{% else %}<p class="library-stat">Planned class. The current model has <b>no training data</b> for it and cannot recognise it.</p>{% endif %}
+      {% if c.stats and c.stats.groups < 100 %}<p class="library-caution warn">Few independent photos: treat results for this class with extra caution.</p>{% endif %}
+      {% if c.caution %}<p class="library-caution">{{ c.caution }}</p>{% endif %}
+     </div><button class="library-more" type="button" aria-expanded="false">Open field notes <span>＋</span></button></div>
+   </article>
+   {% endfor %}
+  </div>
+  <div id="libraryNoResults" class="library-empty" hidden><b>No matching class found</b><span>Try another search term or select “All”.</span></div>
+  <section class="dataset-class-panel">
+   <div class="dataset-class-heading"><div><div class="eyebrow">TRAINING DATA</div><h2>What the model learned from</h2><p>Bars show different photos per class (copies counted once). Images include augmented copies from the source datasets.</p></div><span class="target-total">{{ "{:,}".format(summary.images) }} <small>images · {{ "{:,}".format(summary.groups) }} photos</small></span></div>
+   {% for c in conditions if c.stats %}
+   <div class="class-target-row"><div><span class="target-swatch {{ 'sw-' + c.dot[4:] }}"></span><b>{{ c.title }}</b></div><div class="target-track"><span style="width:{{ (c.stats.groups / max_groups * 100)|round|int }}%"></span></div><strong>{{ c.stats.groups }}</strong></div>
+   {% endfor %}
+   <div class="target-footnote"><span>●</span> {{ summary.note }}</div>
+  </section>
+  <div class="library-disclaimer"><b>Important research note</b><p>The four photographs in this library (pale spots, dark spots, red patches and a healthy fish) are AI-generated illustrations for interface demonstration, not clinical photographs or training images. The written notes are general orientation only and have not been reviewed by a fish-health specialist. Similar-looking signs can have different causes; this guide is not a diagnosis or treatment instruction.</p></div>
+  <div class="image-lightbox" id="conditionLightbox" role="dialog" aria-modal="true" aria-label="Enlarged condition reference image" hidden><button type="button" class="lightbox-close" id="closeConditionImage" aria-label="Close enlarged image">×</button><img id="conditionLightboxImage" alt="Enlarged illustrative condition reference"><p id="conditionLightboxCaption">Illustrative reference</p></div>
+ </section>
+ <section class="screen" id="screen-history" data-title="Scan History">
+  <div class="page-heading"><div><div class="eyebrow">Your recent activity</div><h1>Scan history</h1><p>Every scan made in this app, with the model’s closest match.</p></div><button class="primary-btn" data-go="scanner">New scan +</button></div>
+  <article class="panel">
+    <div class="panel-head"><div><h2 class="panel-title">Visual scan archive</h2><div class="panel-desc">Reduced-size copies of the pictures you scanned, with their results.</div></div><span class="small-tag" id="historyCount">0 records</span></div>
+    <div class="history-visual-grid" id="historyGrid"></div>
+    <div class="history-disclaimer"><span aria-hidden="true">ⓘ</span><div><b>Stored on this computer</b><p>Scans are saved by the FishCare server in the webapp/instance folder. A result is the model’s closest match, not a diagnosis. Delete a record to remove its picture.</p></div></div>
+  </article>
+ </section>
+
+ <section class="screen" id="screen-care" data-title="Care Guide">
+  <div class="page-heading"><div><div class="eyebrow">Responsible fish care</div><h1>Care guide</h1><p>Simple observation habits that help you notice changes early.</p></div><span class="small-tag">Field notes</span></div>
+  <section class="gallery-strip" aria-label="Fish care visual gallery"><article class="gallery-card"><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=1000&q=85" alt="Colourful freshwater fish" loading="lazy"><div class="gallery-caption"><b>Observe appearance</b><p>Look for changes in scales, body shape, colour and fin condition.</p></div></article><article class="gallery-card"><img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=1000&q=85" alt="Fish swimming in a natural aquatic environment" loading="lazy"><div class="gallery-caption"><b>Watch behaviour</b><p>Swimming, breathing and feeding patterns add important context.</p></div></article><article class="gallery-card"><img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=1000&q=85" alt="Aquatic habitat" loading="lazy"><div class="gallery-caption"><b>Consider the habitat</b><p>Water conditions and environmental stress can affect fish health.</p></div></article></section>
+  <div class="care-grid">
+   <article class="panel care-feature"><div class="care-feature-icon" aria-hidden="true">♡</div><h2>Observe the whole fish, not just one mark.</h2><p>Visible signs are only one part of understanding fish health. Behaviour, water conditions and changes over time all provide useful context.</p></article>
+   <article class="panel"><h2 class="panel-title">Daily observation routine</h2><p class="helper-text" id="routineProgress" role="status">0 of 5 observations completed</p><div class="routine-progress-track"><div class="routine-progress-fill" id="routineProgressBar" style="width:0%"></div></div><div class="routine-list" role="group" aria-label="Daily observation routine"><label><input type="checkbox"> Check swimming and balance</label><label><input type="checkbox"> Notice appetite and feeding response</label><label><input type="checkbox"> Look at fins, scales and gills</label><label><input type="checkbox"> Observe breathing and activity</label><label><input type="checkbox"> Check water clarity and conditions</label></div></article>
+   <article class="panel"><h2 class="panel-title">Taking a useful fish photo</h2><div class="photo-tips"><div><span>01</span><p><b>Good lighting</b><br>Use soft, natural light and avoid glare.</p></div><div><span>02</span><p><b>Clear focus</b><br>Keep the fish and affected area sharp.</p></div><div><span>03</span><p><b>Useful angle</b><br>Capture the side of the fish when possible.</p></div><div><span>04</span><p><b>Unedited image</b><br>Avoid filters that change natural colours.</p></div></div></article>
+   <article class="panel"><h2 class="panel-title">When to seek expert help</h2><p class="panel-desc">Contact a qualified fish-health professional if you notice:</p><ul class="expert-list"><li>Rapid changes or spreading lesions</li><li>Difficulty breathing or loss of balance</li><li>Sudden loss of appetite or unusual inactivity</li><li>Multiple fish becoming unwell</li></ul><div class="notice-card"><strong>Do not rely on an image alone.</strong><p>Do not start medication based only on a prototype scan or a visual guess.</p></div></article>
+  </div>
+ </section>
+
+ <section class="screen" id="screen-settings" data-title="Settings">
+  <div class="page-heading"><div><div class="eyebrow">Make FishCare work for you</div><h1>Settings & preferences</h1><p>Personalise the interface and accessibility experience.</p></div><span class="small-tag">Your experience</span></div>
+  <div class="settings-grid">
+   <article class="panel"><h2 class="panel-title">Appearance</h2><p class="panel-desc">Choose the ocean mood that feels right.</p><div class="theme-choices"><button class="theme-choice light-choice" data-theme-choice="light"><span class="theme-swatch"></span><b>Ocean light</b><small>Sky blue · aqua · white</small></button><button class="theme-choice dark-choice" data-theme-choice="dark"><span class="theme-swatch"></span><b>Deep ocean</b><small>Navy · ocean blue · glow</small></button></div></article>
+   <article class="panel"><h2 class="panel-title">Accessibility preferences</h2><p class="panel-desc">Changes apply everywhere and are remembered on this device. Press Alt + A on any page to open the Accessibility studio.</p><div id="settingsAccess"></div></article>
+   <article class="panel"><h2 class="panel-title">About this app</h2><p class="panel-desc">FishCare · AI-Powered Fish Disease Prediction System</p><div class="about-list"><div><span>Project focus</span><b>Fish health education &amp; visual screening</b></div><div><span>Known conditions</span><b>{{ n_classes }} classes</b></div><div><span>Model</span><b>{% if model_ready %}Gradient Boosting · connected{% else %}Not found{% endif %}</b></div><div><span>Data storage</span><b>Scans stored on this computer</b></div></div></div></article>
+   <article class="panel"><h2 class="panel-title">Privacy & responsible use</h2><p class="panel-desc">How your pictures are handled.</p><p class="body-copy">Pictures you scan are sent to the FishCare server running on this computer. A reduced-size copy (longest side 640 px) and the result are saved in the webapp/instance folder so they appear in Scan history. Nothing is sent anywhere else. Delete a record in Scan history to remove its picture.</p><p class="body-copy">Before any real deployment, add user accounts, consent, secure storage and a review process for uncertain predictions. The model was only tested on photos from its own training datasets.</p></article>
+  </div>
+ </section>
+
+ <footer class="footer">FISHCARE · AQUATIC HEALTH INTELLIGENCE &nbsp;•&nbsp; Educational prototype — not a veterinary diagnostic tool.</footer>
+</main>
+
+</div>
+<button class="access-fab" id="accessFab" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="accessPanel" aria-label="Accessibility studio"><span aria-hidden="true">◉</span></button>
+<section class="access-panel" id="accessPanel" role="dialog" aria-modal="false" aria-labelledby="accessTitle">
+ <div class="access-head"><h2 id="accessTitle">Accessibility studio</h2><button class="close-btn" id="closeAccess" type="button" aria-label="Close accessibility studio"><span aria-hidden="true">✕</span></button></div>
+ <div id="accessList"></div>
+ <h3 class="kbd-title">Keyboard shortcuts</h3>
+ <dl class="kbd-help"><dt><kbd>Tab</kbd></dt><dd>Next control (Shift + Tab goes back)</dd><dt><kbd>Enter</kbd> / <kbd>Space</kbd></dt><dd>Activate a button or point</dd><dt><kbd>Esc</kbd></dt><dd>Close this panel</dd><dt><kbd>Alt</kbd>+<kbd>A</kbd></dt><dd>Open or close this panel</dd><dt><kbd>Alt</kbd>+<kbd>1</kbd>–<kbd>7</kbd></dt><dd>Go to a page in the menu</dd></dl>
+</section>
+<div id="readingGuide" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button type="button" id="toastClose" aria-label="Dismiss message">Dismiss</button></div>
+
+
+
+<script>window.FC_CONFIG = {{ {"modelReady": model_ready, "nClasses": n_classes}|tojson }};</script>
+<script src="{{ url_for('static', filename='js/fishcare.js') }}"></script>
+</body>
+</html>

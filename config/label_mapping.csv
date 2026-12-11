@@ -1,0 +1,27 @@
+﻿source,original_label,image_count,fishcare_class,note
+archive5_south_asia,Bacterial diseases - Aeromoniasis,350,Aeromoniasis,same name
+archive5_south_asia,Bacterial gill disease,350,Bacterial Gill Disease,same name
+archive5_south_asia,Bacterial Red disease,350,Bacterial Red Disease,same name
+archive5_south_asia,Fungal diseases Saprolegniasis,350,Fungal Disease (Saprolegniasis),same name
+archive5_south_asia,Healthy Fish,350,Healthy,same name
+archive5_south_asia,Parasitic diseases,350,Parasitic Disease,same name
+archive5_south_asia,Viral diseases White tail disease,350,Viral White Tail Disease,same name
+matsyadx_bd,Bacterial Gill Diseases,275,Bacterial Gill Disease,same name
+matsyadx_bd,Bacterial Red Diseases,653,Bacterial Red Disease,same name
+matsyadx_bd,Epizootic Ulcerative Syndrome (EUS),332,EUS (Epizootic Ulcerative Syndrome),same name
+matsyadx_bd,Healthy Fish,877,Healthy,same name
+multiclass_v1i,cloudy-eye,336,EXCLUDE,photos overlap other datasets
+multiclass_v1i,hemorrhage-skin,200,EXCLUDE,photos overlap other datasets
+multiclass_v1i,pop-eye,224,EXCLUDE,photos overlap other datasets
+multiclass_v1i,skin-ulcer,307,EXCLUDE,photos overlap other datasets
+yolov8_fish_disease_v1i,1,1,EXCLUDE,junk label
+yolov8_fish_disease_v1i,Aeromoniasis,2662,Aeromoniasis,same name
+yolov8_fish_disease_v1i,branchitis,1293,Branchitis,own class
+yolov8_fish_disease_v1i,healthy,101,Healthy,same name
+yolov8_fish_disease_v1i,ichthyophthiriasis,13,Parasitic Disease,file names say parasitic diseases
+yolov8_fish_disease_v1i,keratitis,906,Keratitis,own class
+yolov8_fish_disease_v1i,lymphocystis,975,Lymphocystis,own class
+yolov8_fish_disease_v1i,MULTI,1657,EXCLUDE,several classes in one image
+yolov8_fish_disease_v1i,NONE,269,EXCLUDE,no label
+yolov8_fish_disease_v1i,object,1133,EXCLUDE,generic label and video frames
+yolov8_fish_disease_v1i,saprolegniasis,1,Fungal Disease (Saprolegniasis),same name

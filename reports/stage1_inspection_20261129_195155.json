@@ -1,0 +1,145 @@
+{
+  "scanned_folder": "C:\\Users\\My Device\\Downloads\\fishcare_data",
+  "created": "2026-11-29T19:51:55.790270",
+  "sources": [
+    {
+      "kind": "folder",
+      "name": "archive (5)",
+      "images": 2450,
+      "total_files": 2451,
+      "splits": [
+        "test",
+        "train"
+      ],
+      "split_images": {
+        "test": 700,
+        "train": 1750
+      },
+      "yolo_label_files": 0,
+      "metadata_files": [
+        "Freshwater Fish Disease Aquaculture in south asia/Train.csv"
+      ],
+      "incomplete_files": [],
+      "folders_with_images": {
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial diseases - Aeromoniasis": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial gill disease": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Bacterial Red disease": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Fungal diseases Saprolegniasis": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Healthy Fish": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Parasitic diseases": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Test/Viral diseases White tail disease": 100,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial diseases - Aeromoniasis": 250,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial gill disease": 250,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Bacterial Red disease": 250,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Fungal diseases Saprolegniasis": 250,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Healthy Fish": 250,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Parasitic diseases": 250,
+        "Freshwater Fish Disease Aquaculture in south asia/Train/Viral diseases White tail disease": 250
+      },
+      "note": ""
+    },
+    {
+      "kind": "folder",
+      "name": "archive (6)",
+      "images": 1675,
+      "total_files": 2203,
+      "splits": [],
+      "split_images": {},
+      "yolo_label_files": 526,
+      "metadata_files": [],
+      "incomplete_files": [],
+      "folders_with_images": {
+        "ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/1. BG/images": 198,
+        "ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Annotated Diseased Shrimp Images/Annotated Diseased Shrimp Images/2. WSSV/images": 328,
+        "ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/1. Healthy": 403,
+        "ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/2. BG": 198,
+        "ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/3. WSSV": 328,
+        "ShrimpDiseaseImageBD An Image Dataset for Computer Vision-Based Detection of Shrimp Diseases in Bangladesh/Root/Raw Images/Raw Images/4. WSSV_BG": 220
+      },
+      "note": ""
+    },
+    {
+      "kind": "folder",
+      "name": "Fish disease 9911.v1i.yolov8",
+      "images": 634,
+      "total_files": 636,
+      "splits": [
+        "test"
+      ],
+      "split_images": {
+        "test": 634
+      },
+      "yolo_label_files": 0,
+      "metadata_files": [
+        "data.yaml",
+        "README.roboflow.txt"
+      ],
+      "incomplete_files": [],
+      "folders_with_images": {
+        "test/images": 634
+      },
+      "note": ""
+    },
+    {
+      "kind": "folder",
+      "name": "fish disease.v1i.yolov8",
+      "images": 9011,
+      "total_files": 18024,
+      "splits": [
+        "train"
+      ],
+      "split_images": {
+        "train": 9011
+      },
+      "yolo_label_files": 9011,
+      "metadata_files": [
+        "data.yaml",
+        "README.roboflow.txt"
+      ],
+      "incomplete_files": [],
+      "folders_with_images": {
+        "train/images": 9011
+      },
+      "note": ""
+    },
+    {
+      "kind": "folder",
+      "name": "fishdisease.v1i.multiclass",
+      "images": 1067,
+      "total_files": 1070,
+      "splits": [
+        "train",
+        "validation"
+      ],
+      "split_images": {
+        "train": 801,
+        "validation": 266
+      },
+      "yolo_label_files": 0,
+      "metadata_files": [
+        "README.roboflow.txt",
+        "train/_classes.csv",
+        "valid/_classes.csv"
+      ],
+      "incomplete_files": [],
+      "folders_with_images": {
+        "train": 801,
+        "valid": 266
+      },
+      "note": ""
+    },
+    {
+      "kind": "folder",
+      "name": "MatsyaDx-BD An image dataset of freshwater fish di",
+      "images": 0,
+      "total_files": 4,
+      "splits": [],
+      "split_images": {},
+      "yolo_label_files": 0,
+      "metadata_files": [],
+      "incomplete_files": [],
+      "folders_with_images": {},
+      "note": ""
+    }
+  ]
+}

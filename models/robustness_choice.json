@@ -1,0 +1,67 @@
+{
+  "created": "2026-12-06T10:00:53.190541",
+  "pair": [
+    "archive5_south_asia",
+    "matsyadx_bd"
+  ],
+  "shared_classes": [
+    "Bacterial Gill Disease",
+    "Bacterial Red Disease",
+    "Healthy"
+  ],
+  "results": [
+    {
+      "label": "v1  all features",
+      "cv": 0.6990166002336073,
+      "a2b": 0.3437745867735725,
+      "b2a": 0.17396165015055284,
+      "cross": 0.25886811846206265,
+      "minutes": 2.698479111989339
+    },
+    {
+      "label": "v1  without brightness-type colour",
+      "cv": 0.6801302626841131,
+      "a2b": 0.2810073827752397,
+      "b2a": 0.16814124377995823,
+      "cross": 0.22457431327759897,
+      "minutes": 2.9502312699953714
+    },
+    {
+      "label": "v1  texture + HOG only (no colour)",
+      "cv": 0.4996222248145868,
+      "a2b": 0.2713672571463746,
+      "b2a": 0.18862537892334896,
+      "cross": 0.22999631803486179,
+      "minutes": 3.0929959853490194
+    },
+    {
+      "label": "v2  all features",
+      "cv": 0.6998152146057904,
+      "a2b": 0.28152783350302224,
+      "b2a": 0.18129900973343518,
+      "cross": 0.2314134216182287,
+      "minutes": 2.5127376000086468
+    },
+    {
+      "label": "v2  without brightness-type colour",
+      "cv": 0.6721170015705255,
+      "a2b": 0.24749720244997686,
+      "b2a": 0.16414559676554458,
+      "cross": 0.20582139960776072,
+      "minutes": 2.7605255126953123
+    },
+    {
+      "label": "v2  texture + HOG only (no colour)",
+      "cv": 0.4870048343477961,
+      "a2b": 0.23752178120348275,
+      "b2a": 0.15595545568720473,
+      "cross": 0.19673861844534374,
+      "minutes": 2.6234655658404034
+    }
+  ],
+  "winner": null,
+  "rule": {
+    "min_gain": 0.05,
+    "max_cv_loss": 0.05
+  }
+}

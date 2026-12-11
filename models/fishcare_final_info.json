@@ -1,0 +1,38 @@
+{
+  "created": "2026-12-06T10:25:09.483720",
+  "scikit_learn": "1.8.0",
+  "model": "Gradient Boosting (HistGradientBoosting) with standardisation and PCA on HOG",
+  "classes": [
+    "Aeromoniasis",
+    "Bacterial Gill Disease",
+    "Bacterial Red Disease",
+    "Branchitis",
+    "EUS (Epizootic Ulcerative Syndrome)",
+    "Fungal Disease (Saprolegniasis)",
+    "Healthy",
+    "Keratitis",
+    "Lymphocystis",
+    "Parasitic Disease",
+    "Viral White Tail Disease"
+  ],
+  "image_size": 128,
+  "confidence_threshold": 0.6,
+  "trained_on": "all 9707 labelled images (train + test parts)",
+  "evaluation_of_train_only_version": {
+    "test_accuracy_photo_weighted": 0.823,
+    "test_macro_f1_photo_weighted": 0.782,
+    "test_groups": 551
+  },
+  "known_limitations": [
+    "Accuracy was measured only on new photos from the SAME datasets used for training.",
+    "Trained on one dataset and tested on another, the model scored near or below chance (macro-F1 0.34 and 0.18 against a chance level of 0.33).",
+    "Keratitis and Branchitis are the weakest classes (few independent photos).",
+    "The model cannot tell whether a picture shows a fish, and only knows the listed classes."
+  ],
+  "unusual_check": {
+    "method": "Mahalanobis distance (Ledoit-Wolf covariance) on the model's preprocessed features",
+    "threshold_percentile": 99.0,
+    "false_alarm_rate_on_new_same_source_pictures": 0.005,
+    "note": "'Unusual' means unlike the training pictures, not necessarily 'not a fish'."
+  }
+}
