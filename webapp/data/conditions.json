@@ -23,16 +23,51 @@
   "caution": "Looks similar to other bacterial conditions, so a photo alone cannot separate them.",
   "kicker": "CLASS 01",
   "trained": true,
+  "image": "classes/aeromoniasis.jpg",
+  "image_alt": "Training photograph labelled Aeromoniasis",
   "stats": {
-   "images": 2811,
-   "groups": 380,
-   "f1": 0.77,
-   "f1_lo": 0.71,
-   "f1_hi": 0.83,
-   "test_groups": 79
-  },
-  "image": null,
-  "image_alt": ""
+   "images": 3837,
+   "groups": 3733,
+   "f1": 0.959,
+   "f1_lo": 0.959,
+   "f1_hi": 0.959,
+   "test_groups": 747
+  }
+ },
+ {
+  "key": "Argulus",
+  "title": "Argulus",
+  "category": "parasitic",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◌",
+  "featured": false,
+  "ribbon": "PARASITE · FISH LOUSE",
+  "search": "argulus fish louse parasite disc spots skin",
+  "lead": "A named parasite class. Flat, disc-like lice may be visible on the skin.",
+  "tags": [
+   "Visible lice",
+   "Skin",
+   "Parasite"
+  ],
+  "inspect": [
+   "Disc-shaped parasites on the body",
+   "Scratching or flashing",
+   "Skin irritation around attachment points"
+  ],
+  "caution": "Few independent photos were available for this class.",
+  "kicker": "CLASS 02",
+  "trained": true,
+  "image": "classes/argulus.jpg",
+  "image_alt": "Training photograph labelled Argulus",
+  "stats": {
+   "images": 9,
+   "groups": 9,
+   "f1": 0.0,
+   "f1_lo": 0.0,
+   "f1_hi": 0.0,
+   "test_groups": 2
+  }
  },
  {
   "key": "Bacterial Gill Disease",
@@ -56,18 +91,53 @@
    "Fish gathering at the surface"
   ],
   "caution": "Gills are often hidden in a normal side photo, so this class is hard to judge from a picture.",
-  "kicker": "CLASS 02",
+  "kicker": "CLASS 03",
   "trained": true,
+  "image": "classes/bacterial-gill-disease.jpg",
+  "image_alt": "Training photograph labelled Bacterial Gill Disease",
   "stats": {
-   "images": 523,
-   "groups": 323,
-   "f1": 0.86,
-   "f1_lo": 0.79,
-   "f1_hi": 0.92,
-   "test_groups": 64
-  },
-  "image": null,
-  "image_alt": ""
+   "images": 3898,
+   "groups": 3429,
+   "f1": 0.959,
+   "f1_lo": 0.959,
+   "f1_hi": 0.959,
+   "test_groups": 686
+  }
+ },
+ {
+  "key": "Bacterial Infection",
+  "title": "Bacterial Infection",
+  "category": "bacterial",
+  "style": "disease-red",
+  "dot": "dot-red",
+  "symbol": "⌁",
+  "featured": false,
+  "ribbon": "BACTERIAL · GENERIC LABEL",
+  "search": "bacterial infection climbing perch generic bacterial signs",
+  "lead": "A generic bacterial-infection folder label, kept separate from named bacterial diseases.",
+  "tags": [
+   "Bacterial signs",
+   "Generic label",
+   "Skin"
+  ],
+  "inspect": [
+   "Redness, ulcers or fin damage",
+   "Whether a more specific disease name is known",
+   "Other fish in the same water"
+  ],
+  "caution": "This label is broader than Aeromoniasis or Bacterial Red Disease.",
+  "kicker": "CLASS 04",
+  "trained": true,
+  "image": "classes/bacterial-infection.jpg",
+  "image_alt": "Training photograph labelled Bacterial Infection",
+  "stats": {
+   "images": 289,
+   "groups": 124,
+   "f1": 0.832,
+   "f1_lo": 0.832,
+   "f1_hi": 0.832,
+   "test_groups": 25
+  }
  },
  {
   "key": "Bacterial Red Disease",
@@ -76,6 +146,7 @@
   "style": "disease-red",
   "dot": "dot-red",
   "symbol": "⌁",
+  "featured": false,
   "ribbon": "BACTERIAL · REDNESS",
   "search": "bacterial red disease redness red patches skin fins lesions haemorrhagic",
   "lead": "Red or bleeding-looking areas on the skin and around the fins, attributed to bacterial infection.",
@@ -90,19 +161,88 @@
    "Whether other fish in the same water show signs"
   ],
   "caution": "Can look like Aeromoniasis or EUS in a photo.",
-  "kicker": "CLASS 03",
+  "kicker": "CLASS 05",
   "trained": true,
+  "image": "classes/bacterial-red-disease.jpg",
+  "image_alt": "Training photograph labelled Bacterial Red Disease",
   "stats": {
-   "images": 891,
-   "groups": 508,
-   "f1": 0.85,
-   "f1_lo": 0.8,
-   "f1_hi": 0.9,
-   "test_groups": 101
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
+   "images": 4259,
+   "groups": 3443,
+   "f1": 0.923,
+   "f1_lo": 0.923,
+   "f1_hi": 0.923,
+   "test_groups": 689
+  }
+ },
+ {
+  "key": "Broken Antennae and Rostrum",
+  "title": "Broken Antennae and Rostrum",
+  "category": "other",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◉",
+  "featured": false,
+  "ribbon": "PHYSICAL DAMAGE",
+  "search": "broken antennae rostrum damage physical injury",
+  "lead": "Physical damage to antennae or the snout area, recorded as its own condition class.",
+  "tags": [
+   "Antennae",
+   "Snout",
+   "Damage"
+  ],
+  "inspect": [
+   "Missing or broken antennae",
+   "Damage to the snout",
+   "Whether infection is also visible"
+  ],
+  "caution": "Only one unique photo was available, so this class is not reliable.",
+  "kicker": "CLASS 06",
+  "trained": true,
+  "image": "classes/broken-antennae-and-rostrum.jpg",
+  "image_alt": "Training photograph labelled Broken Antennae and Rostrum",
+  "stats": {
+   "images": 1,
+   "groups": 1,
+   "f1": null,
+   "f1_lo": null,
+   "f1_hi": null,
+   "test_groups": 0
+  }
+ },
+ {
+  "key": "Columnaris Disease",
+  "title": "Columnaris Disease",
+  "category": "bacterial",
+  "style": "disease-white",
+  "dot": "dot-white",
+  "symbol": "◐",
+  "featured": false,
+  "ribbon": "BACTERIAL · COLUMNARIS",
+  "search": "columnaris saddleback mouth fungus cotton pale patches gills",
+  "lead": "A bacterial disease that can show pale or eroded patches on the skin, mouth or gills.",
+  "tags": [
+   "Pale patches",
+   "Mouth / gills",
+   "Skin erosion"
+  ],
+  "inspect": [
+   "Pale saddle-like patches",
+   "Mouth or gill damage",
+   "How quickly the area is spreading"
+  ],
+  "caution": "Can look like fungal growth in a photo.",
+  "kicker": "CLASS 07",
+  "trained": true,
+  "image": "classes/columnaris-disease.jpg",
+  "image_alt": "Training photograph labelled Columnaris Disease",
+  "stats": {
+   "images": 842,
+   "groups": 457,
+   "f1": 0.97,
+   "f1_lo": 0.97,
+   "f1_hi": 0.97,
+   "test_groups": 91
+  }
  },
  {
   "key": "EUS (Epizootic Ulcerative Syndrome)",
@@ -111,6 +251,7 @@
   "style": "disease-red",
   "dot": "dot-red",
   "symbol": "◉",
+  "featured": false,
   "ribbon": "RED SPOTS → ULCERS",
   "search": "eus epizootic ulcerative syndrome red spot ulcers skin lesions freshwater",
   "lead": "A disease that can start as small red spots and progress to deep skin ulcers. Reported in freshwater fish.",
@@ -125,19 +266,123 @@
    "Whether the damage is spreading over time"
   ],
   "caution": "Early stages can resemble other red-spot conditions.",
-  "kicker": "CLASS 04",
+  "kicker": "CLASS 08",
   "trained": true,
+  "image": "classes/eus-epizootic-ulcerative-syndrome.jpg",
+  "image_alt": "Training photograph labelled EUS · Epizootic Ulcerative Syndrome",
   "stats": {
-   "images": 332,
-   "groups": 113,
-   "f1": 0.84,
-   "f1_lo": 0.73,
-   "f1_hi": 0.93,
-   "test_groups": 23
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
+   "images": 1267,
+   "groups": 654,
+   "f1": 0.556,
+   "f1_lo": 0.556,
+   "f1_hi": 0.556,
+   "test_groups": 131
+  }
+ },
+ {
+  "key": "Eye Disease",
+  "title": "Eye Disease",
+  "category": "other",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◉",
+  "featured": false,
+  "ribbon": "EYE SIGNS",
+  "search": "eye disease cloudy swollen pop eye",
+  "lead": "A dataset label for visible eye problems such as cloudiness or swelling.",
+  "tags": [
+   "Cloudy eye",
+   "Swelling",
+   "One or both eyes"
+  ],
+  "inspect": [
+   "Cloudiness of the eye",
+   "Swelling or protrusion",
+   "Damage around the eye"
+  ],
+  "caution": "This is not the same label as Keratitis.",
+  "kicker": "CLASS 09",
+  "trained": true,
+  "image": "classes/eye-disease.jpg",
+  "image_alt": "Training photograph labelled Eye Disease",
+  "stats": {
+   "images": 741,
+   "groups": 71,
+   "f1": 0.628,
+   "f1_lo": 0.628,
+   "f1_hi": 0.628,
+   "test_groups": 14
+  }
+ },
+ {
+  "key": "Fin Lesions",
+  "title": "Fin Lesions",
+  "category": "other",
+  "style": "disease-red",
+  "dot": "dot-red",
+  "symbol": "⌁",
+  "featured": false,
+  "ribbon": "FIN DAMAGE",
+  "search": "fin lesions torn fins erosion damage",
+  "lead": "Visible damage or sores on the fins, kept as its own class.",
+  "tags": [
+   "Torn fins",
+   "Fin edges",
+   "Sores"
+  ],
+  "inspect": [
+   "Frayed or missing fin tissue",
+   "Redness at the fin base",
+   "Whether the tail is also damaged"
+  ],
+  "caution": "This is not the same label as Fin Rot.",
+  "kicker": "CLASS 10",
+  "trained": true,
+  "image": "classes/fin-lesions.jpg",
+  "image_alt": "Training photograph labelled Fin Lesions",
+  "stats": {
+   "images": 836,
+   "groups": 69,
+   "f1": 0.911,
+   "f1_lo": 0.911,
+   "f1_hi": 0.911,
+   "test_groups": 14
+  }
+ },
+ {
+  "key": "Fin Rot",
+  "title": "Fin Rot",
+  "category": "bacterial",
+  "style": "disease-red",
+  "dot": "dot-red",
+  "symbol": "⌁",
+  "featured": false,
+  "ribbon": "FIN ROT",
+  "search": "fin rot tail rot frayed fins bacterial",
+  "lead": "Frayed, shortened or decaying fins or tail, often linked to bacterial infection.",
+  "tags": [
+   "Frayed fins",
+   "Tail",
+   "Tissue loss"
+  ],
+  "inspect": [
+   "Fin edges and length",
+   "White or red margins",
+   "Whether the body skin is also affected"
+  ],
+  "caution": "Few independent photos were available for this class.",
+  "kicker": "CLASS 11",
+  "trained": true,
+  "image": "classes/fin-rot.jpg",
+  "image_alt": "Training photograph labelled Fin Rot",
+  "stats": {
+   "images": 60,
+   "groups": 60,
+   "f1": 0.909,
+   "f1_lo": 0.909,
+   "f1_hi": 0.909,
+   "test_groups": 12
+  }
  },
  {
   "key": "Fungal Disease (Saprolegniasis)",
@@ -146,6 +391,7 @@
   "style": "disease-white",
   "dot": "dot-white",
   "symbol": "✧",
+  "featured": true,
   "ribbon": "COTTON-LIKE GROWTH",
   "search": "fungal saprolegniasis fungus cotton white grey growth skin fins gills",
   "lead": "Cotton-like white or grey growth on the skin, fins or gills, often starting on damaged areas.",
@@ -160,194 +406,53 @@
    "How far it has spread"
   ],
   "caution": "Pale patches can have other causes.",
-  "kicker": "CLASS 05",
+  "kicker": "CLASS 12",
   "trained": true,
+  "image": "classes/fungal-disease-saprolegniasis.jpg",
+  "image_alt": "Training photograph labelled Fungal Disease · Saprolegniasis",
   "stats": {
-   "images": 248,
-   "groups": 227,
-   "f1": 0.84,
-   "f1_lo": 0.75,
-   "f1_hi": 0.92,
-   "test_groups": 48
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
+   "images": 3838,
+   "groups": 3375,
+   "f1": 0.986,
+   "f1_lo": 0.986,
+   "f1_hi": 0.986,
+   "test_groups": 675
+  }
  },
  {
-  "key": "Parasitic Disease",
-  "title": "Parasitic Disease",
+  "key": "Fungal Infection",
+  "title": "Fungal Infection",
   "category": "fungal",
-  "style": "disease-black",
-  "dot": "dot-black",
-  "symbol": "◌",
-  "ribbon": "PARASITE-RELATED SIGNS",
-  "search": "parasitic parasite spots mucus scratching rubbing flashing clamped fins skin",
-  "lead": "A group label for parasite-related problems. Signs vary: small spots, extra mucus, scratching against objects or clamped fins.",
-  "tags": [
-   "Spots",
-   "Extra mucus",
-   "Scratching"
-  ],
-  "inspect": [
-   "Small spots on the body or fins",
-   "A dull, mucus-covered look",
-   "Rubbing against objects or clamped fins"
-  ],
-  "caution": "This dataset class bundles several different parasite diseases together.",
-  "kicker": "CLASS 06",
-  "trained": true,
-  "stats": {
-   "images": 260,
-   "groups": 231,
-   "f1": 0.77,
-   "f1_lo": 0.66,
-   "f1_hi": 0.86,
-   "test_groups": 46
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
- },
- {
-  "key": "Viral White Tail Disease",
-  "title": "Viral White Tail Disease",
-  "category": "viral",
   "style": "disease-white",
   "dot": "dot-white",
   "symbol": "✧",
-  "ribbon": "VIRAL · PALE AREAS",
-  "search": "viral white tail disease pale whitish tail virus",
-  "lead": "The dataset's label for a viral condition with whitish discolouration, often described near the tail.",
+  "featured": false,
+  "ribbon": "FUNGAL · GENERIC LABEL",
+  "search": "fungal infection generic fungus cotton",
+  "lead": "A generic fungal-infection folder label, kept separate from Saprolegniasis.",
   "tags": [
-   "Pale areas",
-   "Tail region",
-   "Viral (dataset label)"
+   "Fungal signs",
+   "Generic label",
+   "Skin / fins"
   ],
   "inspect": [
-   "Whitish or pale areas, especially near the tail",
-   "Whether the colour change is even or patchy",
-   "Other fish in the same water showing signs"
+   "Cotton-like growth",
+   "Whether the growth sits on a wound",
+   "How far it has spread"
   ],
-  "caution": "Class names differ between sources, so check the dataset documentation before relying on this label.",
-  "kicker": "CLASS 07",
+  "caution": "Near-copy grouping left very few independent photo groups.",
+  "kicker": "CLASS 13",
   "trained": true,
+  "image": "classes/fungal-infection.jpg",
+  "image_alt": "Training photograph labelled Fungal Infection",
   "stats": {
-   "images": 250,
-   "groups": 221,
-   "f1": 0.85,
-   "f1_lo": 0.76,
-   "f1_hi": 0.91,
-   "test_groups": 46
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
- },
- {
-  "key": "Lymphocystis",
-  "title": "Lymphocystis",
-  "category": "viral",
-  "style": "disease-white",
-  "dot": "dot-white",
-  "symbol": "◍",
-  "ribbon": "VIRAL · NODULES",
-  "search": "lymphocystis viral nodules wart cauliflower growths skin fins pale",
-  "lead": "A viral disease that can produce pale, wart-like or cauliflower-like growths on the skin and fins.",
-  "tags": [
-   "Wart-like nodules",
-   "Skin / fins",
-   "Pale growths"
-  ],
-  "inspect": [
-   "Raised nodules compared with flat marks",
-   "Clusters on the fins and body",
-   "Whether the growths change over weeks"
-  ],
-  "caution": "Few independent photos were available for this class.",
-  "kicker": "CLASS 08",
-  "trained": true,
-  "stats": {
-   "images": 975,
-   "groups": 57,
-   "f1": 0.84,
-   "f1_lo": 0.64,
-   "f1_hi": 0.97,
-   "test_groups": 12
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
- },
- {
-  "key": "Branchitis",
-  "title": "Branchitis",
-  "category": "other",
-  "style": "disease-black",
-  "dot": "dot-black",
-  "symbol": "◐",
-  "ribbon": "GILL INFLAMMATION",
-  "search": "branchitis gill inflammation gills breathing swollen discoloured",
-  "lead": "Inflammation of the gills. Fish may breathe harder, and the gills can look swollen or discoloured.",
-  "tags": [
-   "Gill inflammation",
-   "Breathing effort",
-   "Swelling"
-  ],
-  "inspect": [
-   "Breathing speed and gill-cover movement",
-   "Swelling or colour change of the gills",
-   "Fish gasping near the surface"
-  ],
-  "caution": "Related to Bacterial Gill Disease. FishCare learned them as separate labels from different datasets, and few independent photos were available.",
-  "kicker": "CLASS 09",
-  "trained": true,
-  "stats": {
-   "images": 1290,
-   "groups": 70,
-   "f1": 0.66,
-   "f1_lo": 0.46,
-   "f1_hi": 0.82,
-   "test_groups": 14
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
- },
- {
-  "key": "Keratitis",
-  "title": "Keratitis",
-  "category": "other",
-  "style": "disease-black",
-  "dot": "dot-black",
-  "symbol": "◉",
-  "ribbon": "EYE INFLAMMATION",
-  "search": "keratitis eye cornea cloudy swollen inflammation",
-  "lead": "Inflammation of the cornea, the clear front of the eye. The eye may look cloudy or swollen.",
-  "tags": [
-   "Cloudy eye",
-   "Eye surface",
-   "One or both eyes"
-  ],
-  "inspect": [
-   "Cloudiness or a milky film on the eye",
-   "Swelling of one or both eyes",
-   "Damage around the eye"
-  ],
-  "caution": "This is the model's weakest class: few independent photos, and eye problems cover a small part of a picture.",
-  "kicker": "CLASS 10",
-  "trained": true,
-  "stats": {
-   "images": 899,
-   "groups": 59,
-   "f1": 0.44,
-   "f1_lo": 0.22,
-   "f1_hi": 0.65,
-   "test_groups": 12
-  },
-  "image": null,
-  "image_alt": "",
-  "featured": false
+   "images": 50,
+   "groups": 3,
+   "f1": 0.316,
+   "f1_lo": 0.316,
+   "f1_hi": 0.316,
+   "test_groups": 1
+  }
  },
  {
   "key": "Healthy",
@@ -356,7 +461,7 @@
   "style": "disease-healthy",
   "dot": "dot-healthy",
   "symbol": "♡",
-  "featured": false,
+  "featured": true,
   "ribbon": "HEALTHY REFERENCE",
   "search": "healthy fresh fish clear scales intact fins normal swimming reference",
   "lead": "Clear eyes, intact fins, even colour and normal swimming. A photo shows appearance only, not whether a fish is truly well.",
@@ -371,45 +476,417 @@
    "Normal swimming, appetite and breathing"
   ],
   "caution": "A healthy-looking photo does not rule out illness.",
-  "image": "library_healthy.jpg",
-  "image_alt": "Illustrative fish with clear scales and intact fins",
-  "kicker": "CLASS 11",
+  "kicker": "CLASS 14",
   "trained": true,
+  "image": "classes/healthy.jpg",
+  "image_alt": "Training photograph labelled Healthy",
   "stats": {
-   "images": 1228,
-   "groups": 585,
-   "f1": 0.88,
-   "f1_lo": 0.83,
-   "f1_hi": 0.92,
-   "test_groups": 106
+   "images": 9992,
+   "groups": 7382,
+   "f1": 0.926,
+   "f1_lo": 0.926,
+   "f1_hi": 0.926,
+   "test_groups": 1476
   }
  },
  {
-  "key": "White Spot",
-  "title": "White Spot",
-  "category": "planned",
+  "key": "Motile Aeromonad Septicemia",
+  "title": "Motile Aeromonad Septicemia",
+  "category": "bacterial",
+  "style": "disease-red",
+  "dot": "dot-red",
+  "symbol": "⌁",
+  "featured": false,
+  "ribbon": "BACTERIAL · MAS",
+  "search": "motile aeromonad septicemia mas aeromonas ulcers dropsy",
+  "lead": "A named bacterial disease that can show ulcers, redness and swelling.",
+  "tags": [
+   "Ulcers",
+   "Redness",
+   "Swelling"
+  ],
+  "inspect": [
+   "Open sores",
+   "Swollen belly",
+   "Fin and skin damage"
+  ],
+  "caution": "Kept separate from Aeromoniasis and Bacterial Red Disease.",
+  "kicker": "CLASS 15",
+  "trained": true,
+  "image": "classes/motile-aeromonad-septicemia.jpg",
+  "image_alt": "Training photograph labelled Motile Aeromonad Septicemia",
+  "stats": {
+   "images": 874,
+   "groups": 214,
+   "f1": 0.876,
+   "f1_lo": 0.876,
+   "f1_hi": 0.876,
+   "test_groups": 43
+  }
+ },
+ {
+  "key": "Parasitic Disease",
+  "title": "Parasitic Disease",
+  "category": "parasitic",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◌",
+  "featured": true,
+  "ribbon": "PARASITE-RELATED SIGNS",
+  "search": "parasitic parasite spots mucus scratching rubbing flashing clamped fins skin",
+  "lead": "A group label for parasite-related problems. Signs vary: small spots, extra mucus, scratching against objects or clamped fins.",
+  "tags": [
+   "Spots",
+   "Extra mucus",
+   "Scratching"
+  ],
+  "inspect": [
+   "Small spots on the body or fins",
+   "A dull, mucus-covered look",
+   "Rubbing against objects or clamped fins"
+  ],
+  "caution": "This dataset class bundles several different parasite diseases together.",
+  "kicker": "CLASS 16",
+  "trained": true,
+  "image": "classes/parasitic-disease.jpg",
+  "image_alt": "Training photograph labelled Parasitic Disease",
+  "stats": {
+   "images": 4768,
+   "groups": 3640,
+   "f1": 0.967,
+   "f1_lo": 0.967,
+   "f1_hi": 0.967,
+   "test_groups": 728
+  }
+ },
+ {
+  "key": "Red Spot",
+  "title": "Red Spot",
+  "category": "other",
+  "style": "disease-red",
+  "dot": "dot-red",
+  "symbol": "⌁",
+  "featured": false,
+  "ribbon": "RED SPOT",
+  "search": "red spot redness patches sores",
+  "lead": "Red areas or sore-like marks on the skin or around fins.",
+  "tags": [
+   "Red areas",
+   "Skin changes",
+   "Possible sores"
+  ],
+  "inspect": [
+   "Flat redness compared with open sores",
+   "Location and size",
+   "Other behaviour changes"
+  ],
+  "caution": "Very few unique photos; the held-out F1 score was 0.",
+  "kicker": "CLASS 17",
+  "trained": true,
+  "image": "classes/red-spot.jpg",
+  "image_alt": "Training photograph labelled Red Spot",
+  "stats": {
+   "images": 15,
+   "groups": 15,
+   "f1": 0.0,
+   "f1_lo": 0.0,
+   "f1_hi": 0.0,
+   "test_groups": 3
+  }
+ },
+ {
+  "key": "Rotten Gills",
+  "title": "Rotten Gills",
+  "category": "bacterial",
+  "style": "disease-white",
+  "dot": "dot-white",
+  "symbol": "◐",
+  "featured": false,
+  "ribbon": "GILL DAMAGE",
+  "search": "rotten gills gill decay breathing mucus",
+  "lead": "A dataset label for damaged or decaying gills.",
+  "tags": [
+   "Gill damage",
+   "Breathing",
+   "Mucus"
+  ],
+  "inspect": [
+   "Gill colour and tissue",
+   "Breathing effort",
+   "Gill-cover movement"
+  ],
+  "caution": "Kept separate from Bacterial Gill Disease.",
+  "kicker": "CLASS 18",
+  "trained": true,
+  "image": "classes/rotten-gills.jpg",
+  "image_alt": "Training photograph labelled Rotten Gills",
+  "stats": {
+   "images": 1097,
+   "groups": 82,
+   "f1": 0.863,
+   "f1_lo": 0.863,
+   "f1_hi": 0.863,
+   "test_groups": 16
+  }
+ },
+ {
+  "key": "Streptococcosis",
+  "title": "Streptococcosis",
+  "category": "bacterial",
+  "style": "disease-red",
+  "dot": "dot-red",
+  "symbol": "⌁",
+  "featured": false,
+  "ribbon": "BACTERIAL · STREPTOCOCCOSIS",
+  "search": "streptococcosis tilapia bacterial eye swelling erratic swimming",
+  "lead": "A bacterial disease reported in tilapia, with possible eye, skin or swimming changes.",
+  "tags": [
+   "Tilapia",
+   "Eye / skin",
+   "Swimming"
+  ],
+  "inspect": [
+   "Eye changes",
+   "Skin redness or ulcers",
+   "Erratic swimming"
+  ],
+  "caution": "A photo alone cannot confirm the bacterium.",
+  "kicker": "CLASS 19",
+  "trained": true,
+  "image": "classes/streptococcosis.jpg",
+  "image_alt": "Training photograph labelled Streptococcosis",
+  "stats": {
+   "images": 903,
+   "groups": 596,
+   "f1": 0.925,
+   "f1_lo": 0.925,
+   "f1_hi": 0.925,
+   "test_groups": 119
+  }
+ },
+ {
+  "key": "Swim Bladder Disease",
+  "title": "Swim Bladder Disease",
+  "category": "other",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◉",
+  "featured": false,
+  "ribbon": "BUOYANCY",
+  "search": "swim bladder buoyancy floating sinking tilted swimming",
+  "lead": "A buoyancy problem: the fish may float, sink or swim tilted.",
+  "tags": [
+   "Buoyancy",
+   "Tilted swimming",
+   "Belly"
+  ],
+  "inspect": [
+   "Whether the fish can stay level",
+   "Floating or sinking",
+   "Belly shape"
+  ],
+  "caution": "All unique photos fell into one near-copy group, so this class has no held-out test photos.",
+  "kicker": "CLASS 20",
+  "trained": true,
+  "image": "classes/swim-bladder-disease.jpg",
+  "image_alt": "Training photograph labelled Swim Bladder Disease",
+  "stats": {
+   "images": 50,
+   "groups": 1,
+   "f1": null,
+   "f1_lo": null,
+   "f1_hi": null,
+   "test_groups": 0
+  }
+ },
+ {
+  "key": "Tilapia Lake Virus",
+  "title": "Tilapia Lake Virus",
+  "category": "viral",
   "style": "disease-white",
   "dot": "dot-white",
   "symbol": "✧",
-  "ribbon": "PLANNED · NOT TRAINED",
-  "image": "library_white.jpg",
-  "image_alt": "Illustrative fish with many small pale spots across the body",
-  "search": "white spot pale white dots speckles body fins gills ich planned",
-  "lead": "Small, pale dots or raised-looking specks may be visible on the skin, fins or gill area.",
+  "featured": true,
+  "ribbon": "VIRAL · TILV",
+  "search": "tilapia lake virus tilv viral tilapia",
+  "lead": "A viral disease of tilapia. Visible signs can include lethargy and skin or eye changes.",
+  "tags": [
+   "Tilapia",
+   "Viral",
+   "Skin / eyes"
+  ],
+  "inspect": [
+   "Skin darkening or reddening",
+   "Eye changes",
+   "Reduced activity"
+  ],
+  "caution": "Kept separate from Viral White Tail Disease.",
+  "kicker": "CLASS 21",
+  "trained": true,
+  "image": "classes/tilapia-lake-virus.jpg",
+  "image_alt": "Training photograph labelled Tilapia Lake Virus",
+  "stats": {
+   "images": 805,
+   "groups": 339,
+   "f1": 0.985,
+   "f1_lo": 0.985,
+   "f1_hi": 0.985,
+   "test_groups": 68
+  }
+ },
+ {
+  "key": "Viral White Tail Disease",
+  "title": "Viral White Tail Disease",
+  "category": "viral",
+  "style": "disease-white",
+  "dot": "dot-white",
+  "symbol": "✧",
+  "featured": false,
+  "ribbon": "VIRAL · PALE AREAS",
+  "search": "viral white tail disease pale whitish tail virus",
+  "lead": "The dataset's label for a viral condition with whitish discolouration, often described near the tail.",
+  "tags": [
+   "Pale areas",
+   "Tail region",
+   "Viral (dataset label)"
+  ],
+  "inspect": [
+   "Whitish or pale areas, especially near the tail",
+   "Whether the colour change is even or patchy",
+   "Other fish in the same water showing signs"
+  ],
+  "caution": "Class names differ between sources, so check the dataset documentation before relying on this label.",
+  "kicker": "CLASS 22",
+  "trained": true,
+  "image": "classes/viral-white-tail-disease.jpg",
+  "image_alt": "Training photograph labelled Viral White Tail Disease",
+  "stats": {
+   "images": 3852,
+   "groups": 3375,
+   "f1": 0.984,
+   "f1_lo": 0.984,
+   "f1_hi": 0.984,
+   "test_groups": 675
+  }
+ },
+ {
+  "key": "White Spot Disease",
+  "title": "White Spot Disease",
+  "category": "parasitic",
+  "style": "disease-white",
+  "dot": "dot-white",
+  "symbol": "✧",
+  "featured": false,
+  "ribbon": "WHITE SPOT",
+  "search": "white spot ich pale dots speckles body fins gills",
+  "lead": "Small, pale dots or specks on the skin, fins or gill area.",
   "tags": [
    "Fine pale dots",
    "Repeated pattern",
    "Skin / fins"
   ],
   "inspect": [
-   "Whether marks are distinct and similarly sized",
-   "How widely they are spread over the fish",
-   "Any rubbing, reduced appetite or breathing changes"
+   "Whether marks are distinct and similar in size",
+   "How widely they are spread",
+   "Rubbing or breathing changes"
   ],
-  "kicker": "PLANNED 01",
+  "caution": "All unique photos fell into one near-copy group, so this class has no held-out test photos.",
+  "kicker": "CLASS 23",
+  "trained": true,
+  "image": "classes/white-spot-disease.jpg",
+  "image_alt": "Training photograph labelled White Spot",
+  "stats": {
+   "images": 50,
+   "groups": 1,
+   "f1": null,
+   "f1_lo": null,
+   "f1_hi": null,
+   "test_groups": 0
+  }
+ },
+ {
+  "key": "Lymphocystis",
+  "title": "Lymphocystis",
+  "category": "planned",
+  "style": "disease-white",
+  "dot": "dot-white",
+  "symbol": "◍",
+  "ribbon": "NOT IN CURRENT MODEL",
+  "search": "lymphocystis viral nodules wart cauliflower growths skin fins pale",
+  "lead": "A viral disease that can produce pale, wart-like or cauliflower-like growths on the skin and fins.",
+  "tags": [
+   "Wart-like nodules",
+   "Skin / fins",
+   "Pale growths"
+  ],
+  "inspect": [
+   "Raised nodules compared with flat marks",
+   "Clusters on the fins and body",
+   "Whether the growths change over weeks"
+  ],
+  "caution": "Few independent photos were available for this class. This class is not in the retrained model because the new collection had no kept folders for it.",
+  "kicker": "NOT TRAINED",
   "trained": false,
   "stats": null,
-  "caution": ""
+  "image": null,
+  "image_alt": "",
+  "featured": false
+ },
+ {
+  "key": "Branchitis",
+  "title": "Branchitis",
+  "category": "planned",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◐",
+  "ribbon": "NOT IN CURRENT MODEL",
+  "search": "branchitis gill inflammation gills breathing swollen discoloured",
+  "lead": "Inflammation of the gills. Fish may breathe harder, and the gills can look swollen or discoloured.",
+  "tags": [
+   "Gill inflammation",
+   "Breathing effort",
+   "Swelling"
+  ],
+  "inspect": [
+   "Breathing speed and gill-cover movement",
+   "Swelling or colour change of the gills",
+   "Fish gasping near the surface"
+  ],
+  "caution": "Related to Bacterial Gill Disease. FishCare learned them as separate labels from different datasets, and few independent photos were available. This class is not in the retrained model because the new collection had no kept folders for it.",
+  "kicker": "NOT TRAINED",
+  "trained": false,
+  "stats": null,
+  "image": null,
+  "image_alt": "",
+  "featured": false
+ },
+ {
+  "key": "Keratitis",
+  "title": "Keratitis",
+  "category": "planned",
+  "style": "disease-black",
+  "dot": "dot-black",
+  "symbol": "◉",
+  "ribbon": "NOT IN CURRENT MODEL",
+  "search": "keratitis eye cornea cloudy swollen inflammation",
+  "lead": "Inflammation of the cornea, the clear front of the eye. The eye may look cloudy or swollen.",
+  "tags": [
+   "Cloudy eye",
+   "Eye surface",
+   "One or both eyes"
+  ],
+  "inspect": [
+   "Cloudiness or a milky film on the eye",
+   "Swelling of one or both eyes",
+   "Damage around the eye"
+  ],
+  "caution": "This is the model's weakest class: few independent photos, and eye problems cover a small part of a picture. This class is not in the retrained model because the new collection had no kept folders for it.",
+  "kicker": "NOT TRAINED",
+  "trained": false,
+  "stats": null,
+  "image": null,
+  "image_alt": "",
+  "featured": false
  },
  {
   "key": "Black Spot",
@@ -418,9 +895,9 @@
   "style": "disease-black",
   "dot": "dot-black",
   "symbol": "◌",
-  "ribbon": "PLANNED · NOT TRAINED",
-  "image": "library_black.jpg",
-  "image_alt": "Illustrative fish with dark spots and patches across its skin",
+  "ribbon": "NOT IN CURRENT MODEL",
+  "image": null,
+  "image_alt": "",
   "search": "black spot dark marks patches pigmentation parasite spots skin fins planned",
   "lead": "Dark pinpoints or irregular patches can appear against lighter scales; their cause cannot be identified from colour alone.",
   "tags": [
@@ -433,36 +910,10 @@
    "Location on the body, fins and tail",
    "Changes in size or number over time"
   ],
-  "kicker": "PLANNED 02",
+  "kicker": "NOT TRAINED",
   "trained": false,
   "stats": null,
-  "caution": ""
- },
- {
-  "key": "Red Spot",
-  "title": "Red Spot",
-  "category": "planned",
-  "style": "disease-red",
-  "dot": "dot-red",
-  "symbol": "⌁",
-  "ribbon": "PLANNED · NOT TRAINED",
-  "image": "library_red.jpg",
-  "image_alt": "Illustrative fish with red patches on its skin",
-  "search": "red spot redness red patches sores lesions inflamed skin planned",
-  "lead": "Red areas, discoloured patches or sore-like marks may be visible on the skin or around fins.",
-  "tags": [
-   "Red areas",
-   "Skin changes",
-   "Possible sores"
-  ],
-  "inspect": [
-   "Whether redness is flat, patchy or visibly damaged",
-   "Its location and approximate area",
-   "Other changes such as lethargy or unusual swimming"
-  ],
-  "caution": "Some sources use 'red spot' for EUS, which the model does know.",
-  "kicker": "PLANNED 03",
-  "trained": false,
-  "stats": null
+  "caution": " This class is not in the retrained model because the new collection had no kept folders for it.",
+  "featured": false
  }
 ]

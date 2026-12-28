@@ -1,0 +1,377 @@
+FishCare step 2: inventory every folder and label
+Created: 2026-12-28T18:27:43
+
+Saved table: data/inventory/image_inventory_step2.csv
+Saved summary: data/inventory/image_inventory_step2_summary.json
+
+Image files inventoried: 83977
+Every extracted image under data/downloads is in the table, once.
+The incomplete RMS videos zip was not extracted and is not counted.
+Files were not hashed. This is a folder-and-label inventory, not a unique-photo count.
+Step 3 was not started.
+
+Columns: source_folder, original_class_name, file_path, licence, label_kind, copy_kind, split_in_source, notes
+
+Label kinds
+   49076  disease_label
+   13711  healthy_label
+    8543  species_name
+    7858  binary_sick_healthy
+    2285  mixed_labels
+    1088  unknown_label
+     725  unlabeled
+     491  symptom_label
+     200  nutritional_deficiency
+
+Copy kinds
+   36131  augmented_copy
+   30872  original_like
+   16643  re_upload
+     331  unknown
+
+Licences
+   45572  MIT
+   14653  Unknown
+   11624  CC0
+    3327  CC BY-SA 4.0
+    2869  Apache 2.0
+    2815  CC BY 4.0
+    1795  CC BY-NC-SA 4.0
+    1322  CC BY 4.0 (Zenodo); paper CC BY-NC 4.0
+
+Per source
+kaggle_alaamahmoud  305  licence=Unknown
+  label_kind: healthy_label 163, binary_sick_healthy 142
+  copy_kind: augmented_copy 305
+       163  FreshFish
+       142  InfectedFish
+
+kaggle_atunnah  2145  licence=CC0
+  label_kind: disease_label 1802, healthy_label 343
+  copy_kind: original_like 2145
+      1001  bacterial_infection
+       353  fungal_infection
+       343  healthy
+       289  parasitic_infection
+        59  fin_rot
+        50  swim_bladder_disease
+        50  white_spot_disease
+
+kaggle_belangeri  652  licence=CC BY-SA 4.0
+  label_kind: healthy_label 329, binary_sick_healthy 323
+  copy_kind: original_like 652
+       329  healthy
+       323  sick
+
+kaggle_chanachai_tilapia  1795  licence=CC BY-NC-SA 4.0
+  label_kind: disease_label 1400, healthy_label 395
+  copy_kind: original_like 1795
+       395  6.Normal Nile Tilapia(NN)
+       383  5.Motile Aeromonad Septicemia (MAS)
+       353  4.Tilapia Lake virus (TiLV)
+       339  2.Parasitic Diseases (Prd)
+       325  1.Streptococcosis (STr)
+
+kaggle_climbing_perch  620  licence=CC BY-SA 4.0
+  label_kind: healthy_label 220, disease_label 200, nutritional_deficiency 200
+  copy_kind: original_like 620
+       220  NCP normal climbing perch
+       200  BI bacterial infection
+       200  ND nutritional deficiency
+
+kaggle_djragadio_tilapia  2474  licence=CC0
+  label_kind: disease_label 2066, healthy_label 408
+  copy_kind: original_like 2474
+       559  Streptococcosis
+       418  Tilapia Lake Virus
+       414  Parasitic Diseases
+       408  Normal Tilapia
+       357  Columnaris Disease
+       318  Motile Aeromonad Septicemia
+
+kaggle_ghosthimura  6114  licence=MIT
+  label_kind: disease_label 5094, healthy_label 1020
+  copy_kind: re_upload 6114
+      1122  MAS
+      1064  Prd
+      1040  TiLV
+      1020  NN
+       962  Col
+       906  STr
+
+kaggle_irfanulhuda  3503  licence=MIT
+  label_kind: disease_label 3056, healthy_label 447
+  copy_kind: augmented_copy 1936, re_upload 1567
+       456  EUS
+       449  Bacterial diseases - Aeromoniasis
+       447  Healthy Fish
+       445  Bacterial gill disease
+       437  Parasitic diseases
+       428  Bacterial Red disease
+       422  Viral diseases White tail disease
+       419  Fungal diseases Saprolegniasis
+
+kaggle_jihad080  2400  licence=Unknown
+  label_kind: disease_label 2100, healthy_label 300
+  copy_kind: re_upload 2375, augmented_copy 25
+       300  Bacterial Red disease
+       300  Bacterial diseases - Aeromoniasis
+       300  Bacterial gill disease
+       300  EUS Disease
+       300  Fungal diseases Saprolegniasis
+       300  Healthy Fish
+       300  Parasitic diseases
+       300  Viral diseases White tail disease
+
+kaggle_moonburntcat  2055  licence=CC BY-SA 4.0
+  label_kind: disease_label 634, unknown_label 550, healthy_label 525, binary_sick_healthy 322, species_name 24
+  copy_kind: original_like 1783, augmented_copy 272
+       323  healthy
+       322  sick
+       217  Bacterial diseases - Aeromoniasis
+       202  Healthy Fish
+       132  Parasitic diseases
+       126  Bacterial gill disease
+        84  Bacterial Red disease
+        79  1
+        76  3
+        75  2
+        75  4
+        72  5
+        41  Fungal diseases Saprolegniasis
+        36  tbcx
+        34  Viral diseases White tail disease
+        30  yg
+        24  carp
+        18  cx
+        15  local fish
+         9  tbwqcx
+         8  cxcx
+         7  tbkl
+         5  tb
+         5  tbqy
+         5  zz
+         4  cxkl
+         3  kl
+         3  tbcxcx
+         3  tbfb
+         2  ccc
+         2  cxcxcx
+         2  t
+         2  tbcxkl
+         2  wqcx
+         2  wt
+         2  zzcx
+         1  ccx
+         1  cxcxc
+         1  cxcxcxcx
+         1  jl
+         1  kcx
+         1  klcx
+         1  wxkl
+         1  yb
+
+kaggle_niniflo  11027  licence=Unknown
+  label_kind: species_name 5848, disease_label 3159, mixed_labels 2020
+  copy_kind: augmented_copy 11027
+      1378  Carp
+      1319  Bighead
+      1181  Tilapia
+      1158  Grass Carp
+      1100  Rotten Gills
+       838  Fin Lesions
+       812  Snakehead
+       747  Eye Disease
+       474  EUS
+       403  EUS|Fin Lesions
+       294  EUS|Eye Disease
+       275  Eye Disease|EUS
+       186  Rotten Gills|Eye Disease
+       136  Fin Lesions|EUS
+       115  Rotten Gills|Fin Lesions
+       107  Carp|EUS
+        64  Rotten Gills|EUS
+        56  Eye Disease|Rotten Gills
+        55  Bighead|Carp
+        55  Tilapia|Eye Disease
+        44  Tilapia|EUS
+        30  Fin Lesions|Rotten Gills
+        29  Eye Disease|Fin Lesions
+        28  Fin Lesions|Eye Disease
+        21  EUS|Tilapia
+        15  EUS|Rotten Gills|Eye Disease
+        15  EUS|Rotten Gills|Fin Lesions
+        14  EUS|Eye Disease|Fin Lesions
+        14  EUS|Snakehead
+        13  Bighead|EUS
+        13  EUS|Fin Lesions|Eye Disease
+        11  EUS|Rotten Gills
+         8  Eye Disease|Tilapia
+         5  EUS|Grass Carp
+         4  Snakehead|EUS
+         3  EUS|Bighead
+         2  Grass Carp|Carp
+         1  Carp|Bighead
+         1  Carp|Eye Disease
+         1  Carp|Grass Carp
+         1  EUS|Eye Disease|Tilapia
+         1  Tilapia|EUS|Eye Disease
+
+kaggle_ntd  3053  licence=CC0
+  label_kind: disease_label 2543, healthy_label 510
+  copy_kind: original_like 3053
+       561  5.Motile Aeromonad Septicemia (MAS)
+       532  2.Parasitic Diseases (Prd)
+       520  4.Tilapia Lake virus (TiLV)
+       510  6.Normal Nile Tilapia(NN)
+       481  3.Columnaris Disease(Col)
+       327  1.Streptococcosis (STr)
+       122  1.Streptococcosis  (STr)
+
+kaggle_rukesh17  23808  licence=MIT
+  label_kind: disease_label 20458, healthy_label 3350
+  copy_kind: augmented_copy 21358, re_upload 2450
+      3708  Bacterial diseases - Aeromoniasis
+      3350  Bacterial Red disease
+      3350  Bacterial gill disease
+      3350  Fungal diseases Saprolegniasis
+      3350  Healthy Fish
+      3350  Parasitic diseases
+      3350  Viral diseases White tail disease
+
+kaggle_samuanders  696  licence=Unknown
+  label_kind: disease_label 530, healthy_label 166
+  copy_kind: re_upload 696
+       281  streptococcosis
+       249  saprolegnia
+       166  normal_nile_tilapia
+
+kaggle_shuvoalok  2869  licence=Apache 2.0
+  label_kind: disease_label 2506, healthy_label 363
+  copy_kind: re_upload 2869
+       560  MAS
+       529  Prd
+       497  TiLV
+       475  Col
+       445  STr
+       363  NN
+
+kaggle_utpoldas  92  licence=Unknown
+  label_kind: unknown_label 59, disease_label 33
+  copy_kind: unknown 92
+        59  Local Fish
+        14  EUS
+         7  Broken antennae and rostrum
+         6  Red Spot
+         3  Argulus
+         2  Tail And Fin Rot
+         1  THE BACTERIAL GILL ROT
+
+kaggle_utpolkantidas  133  licence=Unknown
+  label_kind: disease_label 102, healthy_label 31
+  copy_kind: unknown 133
+        31  Healthy Fish
+        31  Redspot
+        26  EUS
+        23  Argulus
+         9  Tail And Fin Rot
+         7  Broken antennae and rostrum
+         6  THE BACTERIAL GILL ROT
+
+kaggle_wisnusatrio_class  5785  licence=MIT
+  label_kind: binary_sick_healthy 3114, species_name 2671
+  copy_kind: original_like 5785
+      3114  sakit
+       564  Oreochromis Niloticus
+       544  Rastrelliger Faughni
+       500  Chanos Chanos
+       331  Oreochromis Mossambicus
+       252  Nibea Albiflora
+       240  Eleutheronema Tetradactylum
+       240  Johnius Trachycephalus
+
+kaggle_wisnusatrio_fist  6362  licence=MIT
+  label_kind: healthy_label 3248, binary_sick_healthy 3114
+  copy_kind: original_like 6362
+      3248  sehat
+      3114  sakit
+
+matsyadx_bd  2137  licence=CC BY 4.0
+  label_kind: disease_label 1260, healthy_label 877
+  copy_kind: original_like 2137
+       877  Healthy Fish
+       653  Bacterial Red Diseases
+       332  Epizootic Ulcerative Syndrome (EUS)
+       275  Bacterial Gill Diseases
+
+mendeley_salmonscan  1322  licence=CC BY 4.0 (Zenodo); paper CC BY-NC 4.0
+  label_kind: binary_sick_healthy 843, healthy_label 479
+  copy_kind: augmented_copy 1208, original_like 114
+       843  InfectedFish
+       479  FreshFish
+
+mendeley_tilapia  678  licence=CC BY 4.0
+  label_kind: symptom_label 491, healthy_label 187
+  copy_kind: re_upload 572, unknown 106
+       272  Eye
+       187  Healthy
+       170  Skin
+        49  Fin
+
+south_asia_hf  2450  licence=CC0
+  label_kind: disease_label 2100, healthy_label 350
+  copy_kind: original_like 2450
+       350  Bacterial Red disease
+       350  Bacterial diseases - Aeromoniasis
+       350  Bacterial gill disease
+       350  Fungal diseases Saprolegniasis
+       350  Healthy Fish
+       350  Parasitic diseases
+       350  Viral diseases White tail disease
+
+zenodo_rms  1502  licence=CC0
+  label_kind: unlabeled 725, unknown_label 479, mixed_labels 265, disease_label 33
+  copy_kind: original_like 1502
+       725  unlabeled_rms_photograph
+       471  Fins
+        71  Fins|Healing
+        49  Fins|Late RMS
+        43  Fins|Snout/lower jaw
+        28  Fins|Other
+        21  Healing
+        15  Early RMS|Fins
+        12  Fins|Healing|Late RMS
+        11  Late RMS
+         7  Fins|Healing|Snout/lower jaw
+         5  Other
+         4  Early RMS|Fins|Snout/lower jaw
+         4  Fins|Late RMS|Other
+         4  Fins|Late RMS|Snout/lower jaw
+         3  Early RMS|Fins|Other
+         3  Early RMS|Late RMS
+         3  Fins|Healing|Late RMS|Other
+         3  Fins|Healing|Other
+         3  Fins|Other|Snout/lower jaw
+         3  Healing|Late RMS
+         3  Snout/lower jaw
+         2  Early RMS|Fins|Late RMS
+         2  Fins|Healing|Late RMS|Snout/lower jaw
+         2  Healing|Late RMS|Other
+         2  Late RMS|Other
+         1  Early RMS
+         1  Fins|Late RMS|Other|Snout/lower jaw
+         1  Healing|Late RMS|Snout/lower jaw
+
+Notes
+- This is a file inventory, not a unique-photo count. Hashing is a later step.
+- RMS Annotations videos.zip was not extracted and is not in this table.
+- Filenames containing .rf.: 11027 marked augmented_copy, 6228 marked original_like.
+- kaggle_wisnusatrio_class sakit and kaggle_wisnusatrio_fist sakit share 3114 filenames; not hashed.
+- 725 zenodo_rms photographs have no usable YOLO class.
+- belangeri and moonburntcat numbered folders were labelled from filenames where possible.
+- kaggle_chanachai_tilapia has no Columnaris folder.
+- kaggle_irfanulhuda test_split labels came from test.csv.
+- kaggle_niniflo: 2020 images have mixed YOLO classes; 5848 are species-only.
+- kaggle_alaamahmoud filenames are all aug_ copies.
+- mendeley_tilapia metadata lists 111 test images that are not extracted.
+- Partial CSVs from the six inventory passes remain in data/inventory/partials/.

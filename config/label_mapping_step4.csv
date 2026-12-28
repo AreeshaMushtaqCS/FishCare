@@ -1,0 +1,98 @@
+source,original_label,image_count,fishcare_class,note
+kaggle_alaamahmoud,FreshFish,163,Healthy,healthy / fresh fish folder
+kaggle_atunnah,bacterial_infection,1001,Bacterial Infection,"new class; generic bacterial folder, not merged into Aeromoniasis"
+kaggle_atunnah,fin_rot,59,Fin Rot,new class
+kaggle_atunnah,fungal_infection,353,Fungal Infection,new class; not merged into Saprolegniasis
+kaggle_atunnah,healthy,343,Healthy,same name
+kaggle_atunnah,parasitic_infection,289,Parasitic Disease,same parasitic-disease folder name
+kaggle_atunnah,swim_bladder_disease,50,Swim Bladder Disease,new class
+kaggle_atunnah,white_spot_disease,50,White Spot Disease,planned website class; new named disease
+kaggle_chanachai_tilapia,1.Streptococcosis (STr),325,Streptococcosis,new class
+kaggle_chanachai_tilapia,2.Parasitic Diseases (Prd),339,Parasitic Disease,Parasitic Diseases abbreviation
+kaggle_chanachai_tilapia,4.Tilapia Lake virus (TiLV),353,Tilapia Lake Virus,new class; not merged into Viral White Tail Disease
+kaggle_chanachai_tilapia,5.Motile Aeromonad Septicemia (MAS),383,Motile Aeromonad Septicemia,new class; not merged into Aeromoniasis or Bacterial Red Disease
+kaggle_chanachai_tilapia,6.Normal Nile Tilapia(NN),395,Healthy,Normal Nile Tilapia
+kaggle_climbing_perch,BI bacterial infection,200,Bacterial Infection,"new class; generic bacterial folder, not merged into Aeromoniasis"
+kaggle_climbing_perch,NCP normal climbing perch,220,Healthy,normal climbing perch
+kaggle_djragadio_tilapia,Columnaris Disease,357,Columnaris Disease,new class; not merged into Bacterial Gill Disease
+kaggle_djragadio_tilapia,Motile Aeromonad Septicemia,318,Motile Aeromonad Septicemia,new class; not merged into Aeromoniasis or Bacterial Red Disease
+kaggle_djragadio_tilapia,Normal Tilapia,408,Healthy,healthy tilapia folder
+kaggle_djragadio_tilapia,Parasitic Diseases,414,Parasitic Disease,same name
+kaggle_djragadio_tilapia,Streptococcosis,559,Streptococcosis,new class
+kaggle_djragadio_tilapia,Tilapia Lake Virus,418,Tilapia Lake Virus,new class; not merged into Viral White Tail Disease
+kaggle_ghosthimura,Col,962,Columnaris Disease,new class; not merged into Bacterial Gill Disease
+kaggle_ghosthimura,MAS,1122,Motile Aeromonad Septicemia,new class; not merged into Aeromoniasis or Bacterial Red Disease
+kaggle_ghosthimura,NN,1020,Healthy,Normal Nile Tilapia
+kaggle_ghosthimura,Prd,1064,Parasitic Disease,Parasitic Diseases abbreviation
+kaggle_ghosthimura,STr,906,Streptococcosis,new class
+kaggle_ghosthimura,TiLV,1040,Tilapia Lake Virus,new class; not merged into Viral White Tail Disease
+kaggle_irfanulhuda,Bacterial Red disease,428,Bacterial Red Disease,same name
+kaggle_irfanulhuda,Bacterial diseases - Aeromoniasis,449,Aeromoniasis,same name
+kaggle_irfanulhuda,Bacterial gill disease,445,Bacterial Gill Disease,same name
+kaggle_irfanulhuda,EUS,456,EUS (Epizootic Ulcerative Syndrome),same name
+kaggle_irfanulhuda,Fungal diseases Saprolegniasis,419,Fungal Disease (Saprolegniasis),same name
+kaggle_irfanulhuda,Healthy Fish,447,Healthy,same name
+kaggle_irfanulhuda,Parasitic diseases,437,Parasitic Disease,same name
+kaggle_irfanulhuda,Viral diseases White tail disease,422,Viral White Tail Disease,same name
+kaggle_jihad080,Bacterial Red disease,300,Bacterial Red Disease,same name
+kaggle_jihad080,Bacterial diseases - Aeromoniasis,300,Aeromoniasis,same name
+kaggle_jihad080,Bacterial gill disease,300,Bacterial Gill Disease,same name
+kaggle_jihad080,EUS Disease,300,EUS (Epizootic Ulcerative Syndrome),same name
+kaggle_jihad080,Fungal diseases Saprolegniasis,300,Fungal Disease (Saprolegniasis),same name
+kaggle_jihad080,Healthy Fish,300,Healthy,same name
+kaggle_jihad080,Parasitic diseases,300,Parasitic Disease,same name
+kaggle_jihad080,Viral diseases White tail disease,300,Viral White Tail Disease,same name
+kaggle_niniflo,EUS,474,EUS (Epizootic Ulcerative Syndrome),same name
+kaggle_niniflo,Eye Disease,747,Eye Disease,new class; not merged into Keratitis
+kaggle_niniflo,Fin Lesions,838,Fin Lesions,new class; not merged into Fin Rot
+kaggle_niniflo,Rotten Gills,1100,Rotten Gills,new class; not merged into Bacterial Gill Disease
+kaggle_ntd,1.Streptococcosis  (STr),122,Streptococcosis,new class; NTD-2 folder spelling
+kaggle_ntd,1.Streptococcosis (STr),327,Streptococcosis,new class
+kaggle_ntd,2.Parasitic Diseases (Prd),532,Parasitic Disease,Parasitic Diseases abbreviation
+kaggle_ntd,3.Columnaris Disease(Col),481,Columnaris Disease,new class; not merged into Bacterial Gill Disease
+kaggle_ntd,4.Tilapia Lake virus (TiLV),520,Tilapia Lake Virus,new class; not merged into Viral White Tail Disease
+kaggle_ntd,5.Motile Aeromonad Septicemia (MAS),561,Motile Aeromonad Septicemia,new class; not merged into Aeromoniasis or Bacterial Red Disease
+kaggle_ntd,6.Normal Nile Tilapia(NN),510,Healthy,Normal Nile Tilapia
+kaggle_rukesh17,Bacterial Red disease,3350,Bacterial Red Disease,same name
+kaggle_rukesh17,Bacterial diseases - Aeromoniasis,3708,Aeromoniasis,same name
+kaggle_rukesh17,Bacterial gill disease,3350,Bacterial Gill Disease,same name
+kaggle_rukesh17,Fungal diseases Saprolegniasis,3350,Fungal Disease (Saprolegniasis),same name
+kaggle_rukesh17,Healthy Fish,3350,Healthy,same name
+kaggle_rukesh17,Parasitic diseases,3350,Parasitic Disease,same name
+kaggle_rukesh17,Viral diseases White tail disease,3350,Viral White Tail Disease,same name
+kaggle_samuanders,normal_nile_tilapia,166,Healthy,healthy tilapia folder
+kaggle_samuanders,saprolegnia,249,Fungal Disease (Saprolegniasis),same name
+kaggle_samuanders,streptococcosis,281,Streptococcosis,new class
+kaggle_shuvoalok,Col,475,Columnaris Disease,new class; not merged into Bacterial Gill Disease
+kaggle_shuvoalok,MAS,560,Motile Aeromonad Septicemia,new class; not merged into Aeromoniasis or Bacterial Red Disease
+kaggle_shuvoalok,NN,363,Healthy,Normal Nile Tilapia
+kaggle_shuvoalok,Prd,529,Parasitic Disease,Parasitic Diseases abbreviation
+kaggle_shuvoalok,STr,445,Streptococcosis,new class
+kaggle_shuvoalok,TiLV,497,Tilapia Lake Virus,new class; not merged into Viral White Tail Disease
+kaggle_utpoldas,Argulus,3,Argulus,"new class; named parasite, not merged into Parasitic Disease"
+kaggle_utpoldas,Broken antennae and rostrum,7,Broken Antennae and Rostrum,new named condition class
+kaggle_utpoldas,EUS,14,EUS (Epizootic Ulcerative Syndrome),same name
+kaggle_utpoldas,Red Spot,6,Red Spot,planned website class; new named disease
+kaggle_utpoldas,THE BACTERIAL GILL ROT,1,Bacterial Gill Disease,"same gill bacterial disease, Kaptai folder name"
+kaggle_utpoldas,Tail And Fin Rot,2,Fin Rot,"same fin-rot condition, Kaptai folder name"
+kaggle_utpolkantidas,Argulus,23,Argulus,"new class; named parasite, not merged into Parasitic Disease"
+kaggle_utpolkantidas,Broken antennae and rostrum,7,Broken Antennae and Rostrum,new named condition class
+kaggle_utpolkantidas,EUS,26,EUS (Epizootic Ulcerative Syndrome),same name
+kaggle_utpolkantidas,Healthy Fish,31,Healthy,same name
+kaggle_utpolkantidas,Redspot,31,Red Spot,planned website class; folder spelling
+kaggle_utpolkantidas,THE BACTERIAL GILL ROT,6,Bacterial Gill Disease,"same gill bacterial disease, Kaptai folder name"
+kaggle_utpolkantidas,Tail And Fin Rot,9,Fin Rot,"same fin-rot condition, Kaptai folder name"
+kaggle_wisnusatrio_fist,sehat,3248,Healthy,"healthy folder, Indonesian name"
+matsyadx_bd,Bacterial Gill Diseases,275,Bacterial Gill Disease,same name
+matsyadx_bd,Bacterial Red Diseases,653,Bacterial Red Disease,same name
+matsyadx_bd,Epizootic Ulcerative Syndrome (EUS),332,EUS (Epizootic Ulcerative Syndrome),same name
+matsyadx_bd,Healthy Fish,877,Healthy,same name
+mendeley_salmonscan,FreshFish,479,Healthy,healthy / fresh fish folder
+mendeley_tilapia,Healthy,187,Healthy,same name
+south_asia_hf,Bacterial Red disease,350,Bacterial Red Disease,same name
+south_asia_hf,Bacterial diseases - Aeromoniasis,350,Aeromoniasis,same name
+south_asia_hf,Bacterial gill disease,350,Bacterial Gill Disease,same name
+south_asia_hf,Fungal diseases Saprolegniasis,350,Fungal Disease (Saprolegniasis),same name
+south_asia_hf,Healthy Fish,350,Healthy,same name
+south_asia_hf,Parasitic diseases,350,Parasitic Disease,same name
+south_asia_hf,Viral diseases White tail disease,350,Viral White Tail Disease,same name

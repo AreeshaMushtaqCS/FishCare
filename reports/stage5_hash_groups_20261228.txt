@@ -1,0 +1,41 @@
+FishCare step 5: hash, drop exact copies, group near-copies
+Created: 2026-12-28T18:37:40
+
+Input kept mapped files: 61266
+Unreadable: 0
+Label-conflict files: 4351 (1040 hashes)
+Exact duplicate files removed: 14582
+Unique photographs kept: 42333
+Photo groups after near-copy merge: 31073
+Near-copy pairs merged: 26957
+
+Unique photos and groups by class
+    9992 unique    7382 groups  Healthy
+    4768 unique    3640 groups  Parasitic Disease
+    4259 unique    3443 groups  Bacterial Red Disease
+    3898 unique    3429 groups  Bacterial Gill Disease
+    3852 unique    3375 groups  Viral White Tail Disease
+    3838 unique    3375 groups  Fungal Disease (Saprolegniasis)
+    3837 unique    3733 groups  Aeromoniasis
+    1267 unique     654 groups  EUS (Epizootic Ulcerative Syndrome)
+    1097 unique      82 groups  Rotten Gills
+     903 unique     596 groups  Streptococcosis
+     874 unique     214 groups  Motile Aeromonad Septicemia
+     842 unique     457 groups  Columnaris Disease
+     836 unique      69 groups  Fin Lesions
+     805 unique     339 groups  Tilapia Lake Virus
+     741 unique      71 groups  Eye Disease
+     289 unique     124 groups  Bacterial Infection
+      60 unique      60 groups  Fin Rot
+      50 unique       3 groups  Fungal Infection
+      50 unique       1 groups  Swim Bladder Disease
+      50 unique       1 groups  White Spot Disease
+      15 unique      15 groups  Red Spot
+       9 unique       9 groups  Argulus
+       1 unique       1 groups  Broken Antennae and Rostrum
+
+Saved:
+  /home/dev/WorkSpace/FishDProj/data/inventory/step5_hashed.csv
+  /home/dev/WorkSpace/FishDProj/data/inventory/step5_unique_photos.csv
+  /home/dev/WorkSpace/FishDProj/data/inventory/step5_hash_summary.json
+Step 6 was not started by this script.

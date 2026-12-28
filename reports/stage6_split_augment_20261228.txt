@@ -1,0 +1,43 @@
+FishCare step 6: split by photo group, augment train only
+Created: 2026-12-28T18:59:08
+
+Unique photos: 42333
+Train unique photos: 34009 in 24858 groups
+Test unique photos: 8324 in 6215 groups
+Augmented train files written: 45991
+Train files total: 80000 (target 80000)
+Test files: 8324 original photos, 0 augmented
+Augment failures: 0
+
+Class split (unique photos / groups)
+  Aeromoniasis: train 3063 photos / 2986 groups; test 774 photos / 747 groups
+  Argulus: train 7 photos / 7 groups; test 2 photos / 2 groups
+  Bacterial Gill Disease: train 3146 photos / 2743 groups; test 752 photos / 686 groups
+  Bacterial Infection: train 242 photos / 99 groups; test 47 photos / 25 groups
+  Bacterial Red Disease: train 3497 photos / 2754 groups; test 762 photos / 689 groups
+  Broken Antennae and Rostrum: train 1 photos / 1 groups; test 0 photos / 0 groups
+  Columnaris Disease: train 674 photos / 366 groups; test 168 photos / 91 groups
+  EUS (Epizootic Ulcerative Syndrome): train 997 photos / 523 groups; test 270 photos / 131 groups
+  Eye Disease: train 580 photos / 57 groups; test 161 photos / 14 groups
+  Fin Lesions: train 644 photos / 55 groups; test 192 photos / 14 groups
+  Fin Rot: train 48 photos / 48 groups; test 12 photos / 12 groups
+  Fungal Disease (Saprolegniasis): train 3076 photos / 2700 groups; test 762 photos / 675 groups
+  Fungal Infection: train 2 photos / 2 groups; test 48 photos / 1 groups
+  Healthy: train 8028 photos / 5906 groups; test 1964 photos / 1476 groups
+  Motile Aeromonad Septicemia: train 743 photos / 171 groups; test 131 photos / 43 groups
+  Parasitic Disease: train 3826 photos / 2912 groups; test 942 photos / 728 groups
+  Red Spot: train 12 photos / 12 groups; test 3 photos / 3 groups
+  Rotten Gills: train 872 photos / 66 groups; test 225 photos / 16 groups
+  Streptococcosis: train 709 photos / 477 groups; test 194 photos / 119 groups
+  Swim Bladder Disease: train 50 photos / 1 groups; test 0 photos / 0 groups
+  Tilapia Lake Virus: train 638 photos / 271 groups; test 167 photos / 68 groups
+  Viral White Tail Disease: train 3104 photos / 2700 groups; test 748 photos / 675 groups
+  White Spot Disease: train 50 photos / 1 groups; test 0 photos / 0 groups
+
+Notes
+- Broken Antennae and Rostrum: only 1 photo group, kept in train, no test photos
+- Fungal Infection: only 3 photo groups, 1 group held out for test
+- Swim Bladder Disease: only 1 photo group, kept in train, no test photos
+- White Spot Disease: only 1 photo group, kept in train, no test photos
+- No photo group is on both sides of the split.
+- Test photos were not augmented.

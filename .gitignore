@@ -18,3 +18,12 @@ webapp/instance/
 
 # your own test pictures (may be copyrighted photos from the web)
 /fish*.jpg
+# local dataset and training artifacts
+data/downloads/
+data/train_aug_v2/
+data/features_v2/
+data/evaluation_v2/
+data/inventory/
+data/splits/split_v2.csv
+models/backup_before_retrain_20261228/
+models/candidates_v2_gradient_boosting_train_only.joblib

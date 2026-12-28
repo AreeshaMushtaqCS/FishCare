@@ -1,0 +1,50 @@
+FishCare steps 7-9: features, train, evaluate, save model
+Created: 2026-12-28 20:07:23
+Finished: 2026-12-28 20:45:30
+
+Train feature rows: 80000
+Test feature rows: 8324
+Unique train photos used in CV: 34009
+
+Cross-validation on unique train photos (macro-F1)
+  0.011  Dummy most frequent
+  0.455  Logistic Regression
+  0.720  Random Forest
+  0.748  Gradient Boosting
+  0.143  Brightness and sharpness only
+
+Best compared model: Gradient Boosting
+Deployed model: Gradient Boosting, matching the existing website predictor.
+
+Held-out test photo-weighted accuracy: 0.967
+Held-out test photo-weighted macro-F1: 0.715
+Test groups: 6215  test images: 8324
+
+Per-class test F1
+  0.959  Aeromoniasis  test images 774  groups 747
+  0.000  Argulus  test images 2  groups 2
+  0.959  Bacterial Gill Disease  test images 752  groups 686
+  0.832  Bacterial Infection  test images 47  groups 25
+  0.923  Bacterial Red Disease  test images 762  groups 689
+  0.970  Columnaris Disease  test images 168  groups 91
+  0.556  EUS (Epizootic Ulcerative Syndrome)  test images 270  groups 131
+  0.628  Eye Disease  test images 161  groups 14
+  0.911  Fin Lesions  test images 192  groups 14
+  0.909  Fin Rot  test images 12  groups 12
+  0.986  Fungal Disease (Saprolegniasis)  test images 762  groups 675
+  0.316  Fungal Infection  test images 48  groups 1
+  0.926  Healthy  test images 1964  groups 1476
+  0.876  Motile Aeromonad Septicemia  test images 131  groups 43
+  0.967  Parasitic Disease  test images 942  groups 728
+  0.000  Red Spot  test images 3  groups 3
+  0.863  Rotten Gills  test images 225  groups 16
+  0.925  Streptococcosis  test images 194  groups 119
+  0.985  Tilapia Lake Virus  test images 167  groups 68
+  0.984  Viral White Tail Disease  test images 748  groups 675
+
+Cross-source test
+  south_asia_to_matsyadx: macro-F1 0.344  accuracy 0.395  chance 0.333
+  matsyadx_to_south_asia: macro-F1 0.180  accuracy 0.323  chance 0.333
+
+Confidence threshold: 0.5
+Saved models/fishcare_final.joblib, fishcare_final_info.json, fishcare_ood.joblib

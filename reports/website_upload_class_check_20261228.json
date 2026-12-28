@@ -1,0 +1,600 @@
+[
+  {
+    "true": "Aeromoniasis",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/test_split/Bacterial diseases - Aeromoniasis_Bacterial diseases - Aeromoniasis_246.jpg",
+    "pred": "Aeromoniasis",
+    "confidence": 0.9703481714683487,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Aeromoniasis",
+        "score": 0.9703481714683487
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.010190271536218544
+      },
+      {
+        "label": "Healthy",
+        "score": 0.007745762100992403
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Argulus",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Argulus/24.jpg",
+    "pred": "Argulus",
+    "confidence": 0.9999656984486962,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Argulus",
+        "score": 0.9999656984486962
+      },
+      {
+        "label": "Healthy",
+        "score": 2.191487222955744e-05
+      },
+      {
+        "label": "Parasitic Disease",
+        "score": 6.834412679835078e-06
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Bacterial Gill Disease",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Bacterial Gill Diseases/Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_2/IMG20260207073007.jpg",
+    "pred": "Bacterial Gill Disease",
+    "confidence": 0.9443319141336672,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Bacterial Gill Disease",
+        "score": 0.9443319141336672
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.02574861448795862
+      },
+      {
+        "label": "Bacterial Red Disease",
+        "score": 0.014008875476089543
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Bacterial Infection",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_climbing_perch/CP-1/Training/BI 112/BI (102).jpg",
+    "pred": "Bacterial Infection",
+    "confidence": 0.9999998419953525,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Bacterial Infection",
+        "score": 0.9999998419953525
+      },
+      {
+        "label": "Healthy",
+        "score": 1.5617944408517677e-07
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 4.699031101295419e-10
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Bacterial Red Disease",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Bacterial Red Diseases/Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_59/IMG20260212145203.jpg",
+    "pred": "Bacterial Red Disease",
+    "confidence": 0.9162193620665581,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Bacterial Red Disease",
+        "score": 0.9162193620665581
+      },
+      {
+        "label": "Healthy",
+        "score": 0.0832153819165786
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.0004133995183577991
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Broken Antennae and Rostrum",
+    "source_split": "train",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Broken antennae and rostrum/Broken antennae and rostrum  (1).jpg",
+    "pred": "Broken Antennae and Rostrum",
+    "confidence": 0.9999998631301442,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Broken Antennae and Rostrum",
+        "score": 0.9999998631301442
+      },
+      {
+        "label": "Healthy",
+        "score": 6.849298607834518e-08
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 1.739822333358032e-08
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Columnaris Disease",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_ntd/extracted/archive/Dataset/NTD-1/3.Columnaris Disease(Col)/3rt  1 (2).png",
+    "pred": "Columnaris Disease",
+    "confidence": 0.9996940169755151,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Columnaris Disease",
+        "score": 0.9996940169755151
+      },
+      {
+        "label": "Healthy",
+        "score": 0.00023423104052573083
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 5.440648050722867e-05
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "EUS (Epizootic Ulcerative Syndrome)",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Epizootic Ulcerative Syndrome (EUS)/Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_76/IMG20260212145609.jpg",
+    "pred": "EUS (Epizootic Ulcerative Syndrome)",
+    "confidence": 0.9151054239190439,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.9151054239190439
+      },
+      {
+        "label": "Healthy",
+        "score": 0.05806571108277151
+      },
+      {
+        "label": "Bacterial Red Disease",
+        "score": 0.014996037693516328
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Eye Disease",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_box_xflip_437_jpg.rf.80ab123ee243630bb118798be2cede1d.jpg",
+    "pred": "Eye Disease",
+    "confidence": 0.9998392339230818,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Eye Disease",
+        "score": 0.9998392339230818
+      },
+      {
+        "label": "Parasitic Disease",
+        "score": 8.829568703109228e-05
+      },
+      {
+        "label": "Bacterial Red Disease",
+        "score": 2.2233985813474193e-05
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Fin Lesions",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_box_yflip_325_jpg.rf.956ad8412c23a3fdfe8959c5c5f55ed8.jpg",
+    "pred": "Fin Lesions",
+    "confidence": 0.9999843602138703,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Fin Lesions",
+        "score": 0.9999843602138703
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 1.1336293391066419e-05
+      },
+      {
+        "label": "Healthy",
+        "score": 2.5186594734866975e-06
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Fin Rot",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fin_rot/fin_rot_039.jpg",
+    "pred": "Fin Rot",
+    "confidence": 0.9999999571903652,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Fin Rot",
+        "score": 0.9999999571903652
+      },
+      {
+        "label": "White Spot Disease",
+        "score": 2.2697426503679266e-08
+      },
+      {
+        "label": "Healthy",
+        "score": 1.7993695821113846e-08
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Fungal Disease (Saprolegniasis)",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_samuanders/Dataset_Nila/NTD-1/saprolegnia/Fungal diseases Saprolegniasis (196).jpg",
+    "pred": "Fungal Disease (Saprolegniasis)",
+    "confidence": 0.9997363351923854,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Fungal Disease (Saprolegniasis)",
+        "score": 0.9997363351923854
+      },
+      {
+        "label": "Healthy",
+        "score": 0.0001880232900614463
+      },
+      {
+        "label": "Bacterial Red Disease",
+        "score": 3.0877374015608946e-05
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Fungal Infection",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fungal_infection/fungal_infection_014.jpg",
+    "pred": "Fungal Infection",
+    "confidence": 0.9999998346439711,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Fungal Infection",
+        "score": 0.9999998346439711
+      },
+      {
+        "label": "Healthy",
+        "score": 1.5141110854463316e-07
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 3.2045455461533503e-09
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Healthy",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Healthy Fish/Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_77/IMG20260213130125.jpg",
+    "pred": "Healthy",
+    "confidence": 0.940117834692237,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Healthy",
+        "score": 0.940117834692237
+      },
+      {
+        "label": "Bacterial Red Disease",
+        "score": 0.058456452909271636
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.000829449684416282
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Motile Aeromonad Septicemia",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/5.Motile Aeromonad Septicemia (MAS)/5q (77).jpg",
+    "pred": "Motile Aeromonad Septicemia",
+    "confidence": 0.9998620315098549,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Motile Aeromonad Septicemia",
+        "score": 0.9998620315098549
+      },
+      {
+        "label": "Healthy",
+        "score": 0.0001282030527156098
+      },
+      {
+        "label": "Parasitic Disease",
+        "score": 5.7623600651458036e-06
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Parasitic Disease",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_ntd/extracted/archive/Dataset/NTD-2/2.Parasitic Diseases (Prd)/re (152).jpg",
+    "pred": "Parasitic Disease",
+    "confidence": 0.9989905391338421,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Parasitic Disease",
+        "score": 0.9989905391338421
+      },
+      {
+        "label": "Healthy",
+        "score": 0.0004757299702299481
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.0002209972626741288
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Red Spot",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Redspot/13372.jpg",
+    "pred": "Red Spot",
+    "confidence": 0.9999993345673754,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Red Spot",
+        "score": 0.9999993345673754
+      },
+      {
+        "label": "Healthy",
+        "score": 3.319862106684876e-07
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 3.1115050870148777e-07
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Rotten Gills",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_box_xflip_554_jpg.rf.44583d5444a71ab17dd3ad7909eaa29f.jpg",
+    "pred": "Rotten Gills",
+    "confidence": 0.9999925875541216,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Rotten Gills",
+        "score": 0.9999925875541216
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 4.470828473337488e-06
+      },
+      {
+        "label": "Eye Disease",
+        "score": 1.913508558910578e-06
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Streptococcosis",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_ntd/extracted/archive/Dataset/NTD-2/1.Streptococcosis  (STr)/qa (3).jpg",
+    "pred": "Streptococcosis",
+    "confidence": 0.9997938471049204,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Streptococcosis",
+        "score": 0.9997938471049204
+      },
+      {
+        "label": "Parasitic Disease",
+        "score": 8.944787953814379e-05
+      },
+      {
+        "label": "Healthy",
+        "score": 6.506149587476282e-05
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Swim Bladder Disease",
+    "source_split": "train",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/validation/swim_bladder_disease/swim_bladder_disease_001.jpg",
+    "pred": "Swim Bladder Disease",
+    "confidence": 0.9999998839947958,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Swim Bladder Disease",
+        "score": 0.9999998839947958
+      },
+      {
+        "label": "Healthy",
+        "score": 1.068311333684418e-07
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 3.5187491391034694e-09
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Tilapia Lake Virus",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/4.Tilapia Lake virus (TiLV)/TL (346).jpg",
+    "pred": "Tilapia Lake Virus",
+    "confidence": 0.9997303477444596,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Tilapia Lake Virus",
+        "score": 0.9997303477444596
+      },
+      {
+        "label": "Healthy",
+        "score": 0.00022758200524099402
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 3.163218249899125e-05
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "Viral White Tail Disease",
+    "source_split": "test",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/train_split/Viral diseases White tail disease/Viral diseases White tail disease_aug_240.jpg",
+    "pred": "Viral White Tail Disease",
+    "confidence": 0.9956527321495863,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "Viral White Tail Disease",
+        "score": 0.9956527321495863
+      },
+      {
+        "label": "Bacterial Gill Disease",
+        "score": 0.002347905787316992
+      },
+      {
+        "label": "EUS (Epizootic Ulcerative Syndrome)",
+        "score": 0.0010200119096355539
+      }
+    ],
+    "error": null,
+    "warnings": []
+  },
+  {
+    "true": "White Spot Disease",
+    "source_split": "train",
+    "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/test/white_spot_disease/white_spot_disease_045.jpg",
+    "pred": "White Spot Disease",
+    "confidence": 0.9999993702394685,
+    "status": "confident",
+    "match": true,
+    "http": 200,
+    "top": [
+      {
+        "label": "White Spot Disease",
+        "score": 0.9999993702394685
+      },
+      {
+        "label": "Healthy",
+        "score": 3.623967680146859e-07
+      },
+      {
+        "label": "Bacterial Infection",
+        "score": 2.3680405776199966e-07
+      }
+    ],
+    "error": null,
+    "warnings": []
+  }
+]

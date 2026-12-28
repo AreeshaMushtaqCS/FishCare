@@ -55,7 +55,7 @@ function speech(a){
  else stopSpeech();
 }
 /* screens */
-const SCREENS=['dashboard','scanner','anatomy','conditions','history','care','settings'];
+const SCREENS=['dashboard','scanner','results','anatomy','conditions','history','care','settings'];
 function showScreen(name,silent){
  const target=document.getElementById('screen-'+name);if(!target)return;
  stopSpeech();
@@ -78,21 +78,21 @@ const REGIONS=[['Head','Check the eyes, mouth, symmetry and unusual swelling.'],
 $$('svg.anatomy-svg').forEach(svg=>$$('.hotspot',svg).forEach((g,i)=>{g.setAttribute('aria-label',(i+1)+'. '+REGIONS[i][0]);g.setAttribute('aria-pressed','false')}));
 $$('.region-info').forEach(ri=>{const d=document.createElement('div');d.className='region-picker';d.setAttribute('role','group');d.setAttribute('aria-label','Fish body regions');d.innerHTML=REGIONS.map((r,i)=>`<button type="button" aria-pressed="false" data-i="${i}">${i+1}. ${r[0]}</button>`).join('');ri.before(d);ri.setAttribute('aria-live','polite');ri.setAttribute('aria-atomic','true')});
 const REGION_PHOTOS=[
- 'https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=650&q=85',
- 'https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=650&q=85',
- 'https://images.unsplash.com/photo-1535591273668-578e31182c4f?auto=format&fit=crop&w=650&q=85',
- 'https://images.unsplash.com/photo-1524704654690-b56c05c78a00?auto=format&fit=crop&w=650&q=85',
- 'https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&w=650&q=85'
+ '/static/img/anatomy_head.jpg',
+ '/static/img/anatomy_gills.jpg',
+ '/static/img/anatomy_body.jpg',
+ '/static/img/anatomy_fins.jpg',
+ '/static/img/anatomy_tail.jpg'
 ];
 function showRegion(name,description){
- ['regionTitle','regionTitlePage'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=name});
- ['regionText','regionTextPage'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=description});
  const idx=REGIONS.findIndex(r=>r[0]===name);
+ ['regionTitle','regionTitlePage'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=(idx>=0?String(idx+1).padStart(2,'0')+' · ':'')+name});
+ ['regionText','regionTextPage'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=description});
  $$('svg.anatomy-svg').forEach(svg=>$$('.hotspot',svg).forEach((g,i)=>{g.classList.toggle('selected',i===idx);g.setAttribute('aria-pressed',i===idx)}));
  $$('.region-picker button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.i===idx));
  $$('.photo-hotspot,.anatomy-region-card').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.regionIndex===idx));
  const detail=document.getElementById('regionDetailPhoto');
- if(detail&&idx>=0){detail.src=REGION_PHOTOS[idx];detail.alt='Illustrative photographic reference for '+name.toLowerCase();}
+ if(detail&&idx>=0){detail.src=REGION_PHOTOS[idx];detail.alt='Photographic reference for '+name.toLowerCase();}
 }
 function hotKey(e,n,d){if(e.key==='Enter'||e.key===' '){e.preventDefault();showRegion(n,d)}}
 $$('.photo-hotspot,.anatomy-region-card').forEach(btn=>btn.addEventListener('click',()=>{
@@ -167,11 +167,23 @@ scanBtn.addEventListener('click',async()=>{
 
 /* scan history (stored by the server) */
 function recId(id){return 'FC-'+String(id).padStart(4,'0')}
+let HISTORY_CACHE=[];
+function historyFilters(){
+ const q=($('#historySearch')?.value||'').trim().toLowerCase();
+ const st=$('#historyStatus')?.value||'all';
+ return HISTORY_CACHE.filter(s=>{
+  const hay=((s.label||'')+' '+(s.original_name||'')+' '+recId(s.id)).toLowerCase();
+  return (!q||hay.includes(q)) && (st==='all'||s.status===st);
+ });
+}
 function renderHistory(scans){
  const grid=$('#historyGrid');if(!grid)return;grid.replaceChildren();
- $('#historyCount').textContent=scans.length+(scans.length===1?' record':' records');
- if(!scans.length){const e=el('div','history-empty');e.append(el('strong',null,'No scans yet'),el('span',null,'Scan a fish picture and it will appear here.'));grid.append(e);return}
- scans.forEach(s=>{
+ HISTORY_CACHE=scans||[];
+ const shown=historyFilters();
+ $('#historyCount').textContent=shown.length+(shown.length===1?' record':' records');
+ if(!HISTORY_CACHE.length){const e=el('div','history-empty');e.append(el('strong',null,'No scans yet'),el('span',null,'Scan a fish picture and it will appear here.'));grid.append(e);return}
+ if(!shown.length){const e=el('div','history-empty');e.append(el('strong',null,'No matching scans'),el('span',null,'Try another search or status filter.'));grid.append(e);return}
+ shown.forEach(s=>{
   const card=el('article','history-visual-card');
   const iw=el('div','history-visual-image');const img=document.createElement('img');img.src='/scan-image/'+s.id;img.alt='Scanned picture '+recId(s.id);img.loading='lazy';
   iw.append(img,el('span','history-record-id',recId(s.id)),el('span','history-photo-label',STATUS_TEXT[s.status]||s.status));
@@ -191,6 +203,8 @@ async function loadHistory(){
  catch(e){grid.replaceChildren(el('div','history-empty','Could not load the scan history.'))}
 }
 window.fcLoadHistory=loadHistory;loadHistory();
+$('#historySearch')?.addEventListener('input',()=>renderHistory(HISTORY_CACHE));
+$('#historyStatus')?.addEventListener('change',()=>renderHistory(HISTORY_CACHE));
 
 /* care routine progress */
 const checks=$$('.routine-list input');
@@ -220,7 +234,7 @@ document.addEventListener('keydown',e=>{
  if(e.key==='Escape'&&dlg.classList.contains('open'))closeDlg();
  if(e.altKey&&!e.ctrlKey&&!e.metaKey){
   if(e.code==='KeyA'){e.preventDefault();dlg.classList.contains('open')?closeDlg():openDlg()}
-  const m=/^Digit([1-7])$/.exec(e.code);if(m){e.preventDefault();showScreen(SCREENS[m[1]-1])}
+  const m=/^Digit([1-8])$/.exec(e.code);if(m){e.preventDefault();showScreen(SCREENS[m[1]-1])}
  }
 });
 
@@ -250,7 +264,7 @@ document.addEventListener('keydown',e=>{
  filters.forEach(btn=>btn.addEventListener('click',()=>{active=btn.dataset.libraryFilter;filters.forEach(f=>{const on=f===btn;f.classList.toggle('active',on);f.setAttribute('aria-pressed',String(on))});update()}));
  search?.addEventListener('input',update);
  grid.addEventListener('click',e=>{const more=e.target.closest('.library-more');if(more){const card=more.closest('.library-card');const expanded=card.classList.toggle('expanded');more.setAttribute('aria-expanded',String(expanded));more.querySelector('span').textContent=expanded?'−':'＋';more.firstChild.textContent=expanded?'Close field notes ':'Open field notes ';return;}
-  const zoom=e.target.closest('.image-expand');if(zoom){const card=zoom.closest('.library-card');const img=card.querySelector('.library-image-wrap img');const box=document.getElementById('conditionLightbox');const big=document.getElementById('conditionLightboxImage');big.src=img.src;big.alt=img.alt;document.getElementById('conditionLightboxCaption').textContent=card.querySelector('h3').innerText+' · illustrative reference image';box.hidden=false;document.getElementById('closeConditionImage').focus();}
+  const zoom=e.target.closest('.image-expand');if(zoom){const card=zoom.closest('.library-card');const img=card.querySelector('.library-image-wrap img');const box=document.getElementById('conditionLightbox');const big=document.getElementById('conditionLightboxImage');big.src=img.src;big.alt=img.alt;document.getElementById('conditionLightboxCaption').textContent=card.querySelector('h3').innerText+' · training photograph';box.hidden=false;document.getElementById('closeConditionImage').focus();}
  });
  const lightbox=document.getElementById('conditionLightbox');const close=document.getElementById('closeConditionImage');
  function closeBox(){lightbox.hidden=true;const last=document.querySelector('.image-expand:focus');if(last)last.focus()}

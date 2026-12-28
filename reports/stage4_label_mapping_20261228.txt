@@ -1,0 +1,125 @@
+FishCare step 4: map every original label to one class list
+Created: 2026-12-28T18:30:22
+
+Input: data/inventory/step3_kept_usable.csv
+Mapping file: config/label_mapping_step4.csv
+Mapped table: data/inventory/step4_kept_mapped.csv
+The original config/label_mapping.csv was left unchanged.
+
+Kept photos mapped: 61266
+Unmapped labels: 0
+Classes with kept files: 23
+Files were not hashed. Unique-photo counts are still unknown.
+Step 5 was not started.
+
+Rules used
+- Same disease names stay in the original 11 classes.
+- New named diseases become extra classes.
+- Two different diseases were not merged just to raise a count.
+- MAS was not merged into Aeromoniasis or Bacterial Red Disease.
+- TiLV was not merged into Viral White Tail Disease.
+- Columnaris and Rotten Gills were not merged into Bacterial Gill Disease.
+- Eye Disease was not merged into Keratitis.
+- Fin Lesions was not merged into Fin Rot.
+- Argulus was not merged into Parasitic Disease.
+- fungal_infection was not merged into Saprolegniasis.
+- bacterial_infection was not merged into Aeromoniasis.
+
+Original 11 classes
+    4807 files     350 original_like  Aeromoniasis
+    4727 files     625 original_like  Bacterial Gill Disease
+    5081 files    1003 original_like  Bacterial Red Disease
+       0 files       0 original_like  Branchitis
+    1602 files     332 original_like  EUS (Epizootic Ulcerative Syndrome)
+    4668 files     350 original_like  Fungal Disease (Saprolegniasis)
+   12857 files    6374 original_like  Healthy
+       0 files       0 original_like  Keratitis
+       0 files       0 original_like  Lymphocystis
+    7604 files    1924 original_like  Parasitic Disease
+    4422 files     350 original_like  Viral White Tail Disease
+
+New classes
+      26 files       0 original_like  Argulus
+    1201 files    1201 original_like  Bacterial Infection
+      14 files       0 original_like  Broken Antennae and Rostrum
+    2275 files     838 original_like  Columnaris Disease
+     747 files       0 original_like  Eye Disease
+     838 files       0 original_like  Fin Lesions
+      70 files      59 original_like  Fin Rot
+     353 files     353 original_like  Fungal Infection
+    2944 files    1262 original_like  Motile Aeromonad Septicemia
+      37 files       0 original_like  Red Spot
+    1100 files       0 original_like  Rotten Gills
+    2965 files    1333 original_like  Streptococcosis
+      50 files      50 original_like  Swim Bladder Disease
+    2828 files    1291 original_like  Tilapia Lake Virus
+      50 files      50 original_like  White Spot Disease
+
+Original classes with no kept files in this collection
+  Branchitis
+  Keratitis
+  Lymphocystis
+
+Rare classes under 100 kept files, pending unique-photo count
+      26 files       0 original_like  Argulus
+      14 files       0 original_like  Broken Antennae and Rostrum
+      70 files      59 original_like  Fin Rot
+      37 files       0 original_like  Red Spot
+      50 files      50 original_like  Swim Bladder Disease
+      50 files      50 original_like  White Spot Disease
+
+Class sources
+Healthy: 12857
+  kaggle_rukesh17 3350, kaggle_wisnusatrio_fist 3248, kaggle_ghosthimura 1020, matsyadx_bd 877, kaggle_ntd 510, mendeley_salmonscan 479, kaggle_irfanulhuda 447, kaggle_djragadio_tilapia 408, kaggle_chanachai_tilapia 395, kaggle_shuvoalok 363, south_asia_hf 350, kaggle_atunnah 343, kaggle_jihad080 300, kaggle_climbing_perch 220, mendeley_tilapia 187, kaggle_samuanders 166, kaggle_alaamahmoud 163, kaggle_utpolkantidas 31
+Parasitic Disease: 7604
+  kaggle_rukesh17 3350, kaggle_ghosthimura 1064, kaggle_ntd 532, kaggle_shuvoalok 529, kaggle_irfanulhuda 437, kaggle_djragadio_tilapia 414, south_asia_hf 350, kaggle_chanachai_tilapia 339, kaggle_jihad080 300, kaggle_atunnah 289
+Bacterial Red Disease: 5081
+  kaggle_rukesh17 3350, matsyadx_bd 653, kaggle_irfanulhuda 428, south_asia_hf 350, kaggle_jihad080 300
+Aeromoniasis: 4807
+  kaggle_rukesh17 3708, kaggle_irfanulhuda 449, south_asia_hf 350, kaggle_jihad080 300
+Bacterial Gill Disease: 4727
+  kaggle_rukesh17 3350, kaggle_irfanulhuda 445, south_asia_hf 350, kaggle_jihad080 300, matsyadx_bd 275, kaggle_utpolkantidas 6, kaggle_utpoldas 1
+Fungal Disease (Saprolegniasis): 4668
+  kaggle_rukesh17 3350, kaggle_irfanulhuda 419, south_asia_hf 350, kaggle_jihad080 300, kaggle_samuanders 249
+Viral White Tail Disease: 4422
+  kaggle_rukesh17 3350, kaggle_irfanulhuda 422, south_asia_hf 350, kaggle_jihad080 300
+Streptococcosis: 2965
+  kaggle_ghosthimura 906, kaggle_djragadio_tilapia 559, kaggle_ntd 449, kaggle_shuvoalok 445, kaggle_chanachai_tilapia 325, kaggle_samuanders 281
+Motile Aeromonad Septicemia: 2944
+  kaggle_ghosthimura 1122, kaggle_ntd 561, kaggle_shuvoalok 560, kaggle_chanachai_tilapia 383, kaggle_djragadio_tilapia 318
+Tilapia Lake Virus: 2828
+  kaggle_ghosthimura 1040, kaggle_ntd 520, kaggle_shuvoalok 497, kaggle_djragadio_tilapia 418, kaggle_chanachai_tilapia 353
+Columnaris Disease: 2275
+  kaggle_ghosthimura 962, kaggle_ntd 481, kaggle_shuvoalok 475, kaggle_djragadio_tilapia 357
+EUS (Epizootic Ulcerative Syndrome): 1602
+  kaggle_niniflo 474, kaggle_irfanulhuda 456, matsyadx_bd 332, kaggle_jihad080 300, kaggle_utpolkantidas 26, kaggle_utpoldas 14
+Bacterial Infection: 1201
+  kaggle_atunnah 1001, kaggle_climbing_perch 200
+Rotten Gills: 1100
+  kaggle_niniflo 1100
+Fin Lesions: 838
+  kaggle_niniflo 838
+Eye Disease: 747
+  kaggle_niniflo 747
+Fungal Infection: 353
+  kaggle_atunnah 353
+Fin Rot: 70
+  kaggle_atunnah 59, kaggle_utpolkantidas 9, kaggle_utpoldas 2
+Swim Bladder Disease: 50
+  kaggle_atunnah 50
+White Spot Disease: 50
+  kaggle_atunnah 50
+Red Spot: 37
+  kaggle_utpolkantidas 31, kaggle_utpoldas 6
+Argulus: 26
+  kaggle_utpolkantidas 23, kaggle_utpoldas 3
+Broken Antennae and Rostrum: 14
+  kaggle_utpoldas 7, kaggle_utpolkantidas 7
+
+Notes
+- sehat, FreshFish, NN, Normal Tilapia and NCP were mapped to Healthy.
+- THE BACTERIAL GILL ROT was mapped to Bacterial Gill Disease.
+- Tail And Fin Rot was mapped to Fin Rot.
+- Redspot was mapped to Red Spot.
+- Branchitis, Keratitis and Lymphocystis stay on the class list, but this kept collection has no folders with those names.
+- White Spot, Black Spot and Red Spot: White Spot and Red Spot now have kept files. Black Spot still has none.

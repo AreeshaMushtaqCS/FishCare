@@ -1,0 +1,18 @@
+FishCare step 10: load the new model into the website
+Created: 2026-12-28 20:47
+
+Website: http://127.0.0.1:5000
+Model loaded: yes
+Classes in the scanner: 23
+
+Held-out website scans
+- Healthy -> Healthy
+- Tilapia Lake Virus -> Tilapia Lake Virus
+- Columnaris Disease -> Columnaris Disease
+- Aeromoniasis -> Aeromoniasis
+- Bacterial Gill Disease -> Bacterial Gill Disease
+- EUS -> EUS
+
+The condition library lists 23 trained classes. Branchitis, Keratitis, Lymphocystis and Black Spot are marked as not in the current model.
+Scan history stored the held-out scans.
+The page still says the result is a closest match, not a diagnosis.

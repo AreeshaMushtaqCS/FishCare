@@ -1,0 +1,861 @@
+{
+  "matched": 95,
+  "n": 95,
+  "results": [
+    {
+      "true": "Aeromoniasis",
+      "pred": "Aeromoniasis",
+      "match": true,
+      "confidence": 0.9975254114590519,
+      "status": "confident",
+      "group_id": "g010213",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial diseases - Aeromoniasis/aug_0_5095.jpeg"
+    },
+    {
+      "true": "Aeromoniasis",
+      "pred": "Aeromoniasis",
+      "match": true,
+      "confidence": 0.9990396734405965,
+      "status": "confident",
+      "group_id": "g008885",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial diseases - Aeromoniasis/aug_0_1599.jpeg"
+    },
+    {
+      "true": "Aeromoniasis",
+      "pred": "Aeromoniasis",
+      "match": true,
+      "confidence": 0.9997226978971077,
+      "status": "confident",
+      "group_id": "g009950",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial diseases - Aeromoniasis/aug_0_4439.jpeg"
+    },
+    {
+      "true": "Aeromoniasis",
+      "pred": "Aeromoniasis",
+      "match": true,
+      "confidence": 0.9989079261666839,
+      "status": "confident",
+      "group_id": "g011597",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial diseases - Aeromoniasis/aug_0_885.jpeg"
+    },
+    {
+      "true": "Aeromoniasis",
+      "pred": "Aeromoniasis",
+      "match": true,
+      "confidence": 0.9987318929307298,
+      "status": "confident",
+      "group_id": "g009334",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial diseases - Aeromoniasis/aug_0_2822.jpeg"
+    },
+    {
+      "true": "Argulus",
+      "pred": "Argulus",
+      "match": true,
+      "confidence": 0.9999993819099876,
+      "status": "confident",
+      "group_id": "g027125",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Argulus/argulus (3).jpg"
+    },
+    {
+      "true": "Argulus",
+      "pred": "Argulus",
+      "match": true,
+      "confidence": 0.9999656984486962,
+      "status": "confident",
+      "group_id": "g027118",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Argulus/24.jpg"
+    },
+    {
+      "true": "Bacterial Gill Disease",
+      "pred": "Bacterial Gill Disease",
+      "match": true,
+      "confidence": 0.9948023105417564,
+      "status": "confident",
+      "group_id": "g012144",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial gill disease/aug_0_1359.jpeg"
+    },
+    {
+      "true": "Bacterial Gill Disease",
+      "pred": "Bacterial Gill Disease",
+      "match": true,
+      "confidence": 0.9998080000698333,
+      "status": "confident",
+      "group_id": "g013646",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial gill disease/aug_0_5848.jpeg"
+    },
+    {
+      "true": "Bacterial Gill Disease",
+      "pred": "Bacterial Gill Disease",
+      "match": true,
+      "confidence": 0.9990579192311753,
+      "status": "confident",
+      "group_id": "g014601",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial gill disease/aug_0_8740.jpeg"
+    },
+    {
+      "true": "Bacterial Gill Disease",
+      "pred": "Bacterial Gill Disease",
+      "match": true,
+      "confidence": 0.9873402998881557,
+      "status": "confident",
+      "group_id": "g003535",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/train_split/Bacterial gill disease/Bacterial gill disease_aug_156.jpg"
+    },
+    {
+      "true": "Bacterial Gill Disease",
+      "pred": "Bacterial Gill Disease",
+      "match": true,
+      "confidence": 0.9993849432720495,
+      "status": "confident",
+      "group_id": "g014600",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial gill disease/aug_0_874.jpeg"
+    },
+    {
+      "true": "Bacterial Infection",
+      "pred": "Bacterial Infection",
+      "match": true,
+      "confidence": 0.9999995310896859,
+      "status": "confident",
+      "group_id": "g001519",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_climbing_perch/CP-1/Training/BI 112/BI (15).jpg"
+    },
+    {
+      "true": "Bacterial Infection",
+      "pred": "Bacterial Infection",
+      "match": true,
+      "confidence": 0.9999998989473122,
+      "status": "confident",
+      "group_id": "g001551",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_climbing_perch/CP-1/Training/BI 112/BI (63).jpg"
+    },
+    {
+      "true": "Bacterial Infection",
+      "pred": "Bacterial Infection",
+      "match": true,
+      "confidence": 0.9999998795377568,
+      "status": "confident",
+      "group_id": "g001537",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_climbing_perch/CP-2/Testing/BI 60/BI (42).jpg"
+    },
+    {
+      "true": "Bacterial Infection",
+      "pred": "Bacterial Infection",
+      "match": true,
+      "confidence": 0.9999964481711411,
+      "status": "confident",
+      "group_id": "g001520",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_climbing_perch/CP-1/Training/BI 112/BI (18).jpg"
+    },
+    {
+      "true": "Bacterial Infection",
+      "pred": "Bacterial Infection",
+      "match": true,
+      "confidence": 0.9999997346784211,
+      "status": "confident",
+      "group_id": "g001546",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_climbing_perch/CP-2/Testing/BI 60/BI (58).jpg"
+    },
+    {
+      "true": "Bacterial Red Disease",
+      "pred": "Bacterial Red Disease",
+      "match": true,
+      "confidence": 0.9994849339617383,
+      "status": "confident",
+      "group_id": "g008078",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial Red disease/aug_0_8173.jpeg"
+    },
+    {
+      "true": "Bacterial Red Disease",
+      "pred": "Bacterial Red Disease",
+      "match": true,
+      "confidence": 0.9977490035772473,
+      "status": "confident",
+      "group_id": "g006404",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial Red disease/aug_0_319.jpeg"
+    },
+    {
+      "true": "Bacterial Red Disease",
+      "pred": "Bacterial Red Disease",
+      "match": true,
+      "confidence": 0.9583173329520273,
+      "status": "confident",
+      "group_id": "g030771",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/south_asia_hf/images/train/Bacterial Red disease/train_1196.jpg"
+    },
+    {
+      "true": "Bacterial Red Disease",
+      "pred": "Bacterial Red Disease",
+      "match": true,
+      "confidence": 0.9929289540394554,
+      "status": "confident",
+      "group_id": "g008349",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial Red disease/aug_0_8997.jpeg"
+    },
+    {
+      "true": "Bacterial Red Disease",
+      "pred": "Bacterial Red Disease",
+      "match": true,
+      "confidence": 0.9998388540772489,
+      "status": "confident",
+      "group_id": "g006905",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Bacterial Red disease/aug_0_470.jpeg"
+    },
+    {
+      "true": "Columnaris Disease",
+      "pred": "Columnaris Disease",
+      "match": true,
+      "confidence": 0.9998896804402115,
+      "status": "confident",
+      "group_id": "g001726",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Columnaris Disease/CoL (175).jpg"
+    },
+    {
+      "true": "Columnaris Disease",
+      "pred": "Columnaris Disease",
+      "match": true,
+      "confidence": 0.9995442954048237,
+      "status": "confident",
+      "group_id": "g001909",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Columnaris Disease/CoL (340).jpg"
+    },
+    {
+      "true": "Columnaris Disease",
+      "pred": "Columnaris Disease",
+      "match": true,
+      "confidence": 0.9996177106499983,
+      "status": "confident",
+      "group_id": "g001968",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Columnaris Disease/CoL (78).jpg"
+    },
+    {
+      "true": "Columnaris Disease",
+      "pred": "Columnaris Disease",
+      "match": true,
+      "confidence": 0.9998342840514145,
+      "status": "confident",
+      "group_id": "g001914",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_shuvoalok/Col/3rt  1 (2).png"
+    },
+    {
+      "true": "Columnaris Disease",
+      "pred": "Columnaris Disease",
+      "match": true,
+      "confidence": 0.9999531179596194,
+      "status": "confident",
+      "group_id": "g001973",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Columnaris Disease/CoL (83).jpg"
+    },
+    {
+      "true": "EUS (Epizootic Ulcerative Syndrome)",
+      "pred": "EUS (Epizootic Ulcerative Syndrome)",
+      "match": true,
+      "confidence": 0.9774962523772556,
+      "status": "confident",
+      "group_id": "g030220",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Epizootic Ulcerative Syndrome (EUS)/Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_64/IMG20260212065238.jpg"
+    },
+    {
+      "true": "EUS (Epizootic Ulcerative Syndrome)",
+      "pred": "EUS (Epizootic Ulcerative Syndrome)",
+      "match": true,
+      "confidence": 0.9635367842471311,
+      "status": "confident",
+      "group_id": "g030220",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Epizootic Ulcerative Syndrome (EUS)/Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_64/IMG20260212065348.jpg"
+    },
+    {
+      "true": "EUS (Epizootic Ulcerative Syndrome)",
+      "pred": "EUS (Epizootic Ulcerative Syndrome)",
+      "match": true,
+      "confidence": 0.994474200891953,
+      "status": "confident",
+      "group_id": "g004011",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/train_split/EUS/EUS_65.jpg"
+    },
+    {
+      "true": "EUS (Epizootic Ulcerative Syndrome)",
+      "pred": "EUS (Epizootic Ulcerative Syndrome)",
+      "match": true,
+      "confidence": 0.9974195484636598,
+      "status": "confident",
+      "group_id": "g005401",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/fish_disease_250_jpeg.rf.694d771fff0ce92c8f4ac41a1214b5af.jpg"
+    },
+    {
+      "true": "EUS (Epizootic Ulcerative Syndrome)",
+      "pred": "EUS (Epizootic Ulcerative Syndrome)",
+      "match": true,
+      "confidence": 0.9942838472181775,
+      "status": "confident",
+      "group_id": "g003967",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/train_split/EUS/EUS_302.jpg"
+    },
+    {
+      "true": "Eye Disease",
+      "pred": "Eye Disease",
+      "match": true,
+      "confidence": 0.9998583953890416,
+      "status": "confident",
+      "group_id": "g005500",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_xflip_428_jpg.rf.549b5ba84b33d620e365727849c41809.jpg"
+    },
+    {
+      "true": "Eye Disease",
+      "pred": "Eye Disease",
+      "match": true,
+      "confidence": 0.9999308866765123,
+      "status": "confident",
+      "group_id": "g005515",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/valid/images/aug_xflip_437_jpg.rf.23f3c26777f85227ec4ac08a10a3fcc1.jpg"
+    },
+    {
+      "true": "Eye Disease",
+      "pred": "Eye Disease",
+      "match": true,
+      "confidence": 0.9999086359507998,
+      "status": "confident",
+      "group_id": "g005481",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_origin_285_jpg.rf.ac2ce18ea0140c8aff2b8258ecc2ef01.jpg"
+    },
+    {
+      "true": "Eye Disease",
+      "pred": "Eye Disease",
+      "match": true,
+      "confidence": 0.9998837902874179,
+      "status": "confident",
+      "group_id": "g005478",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_yflip_266_jpg.rf.49c6cecef4cc614958b11ae021c54932.jpg"
+    },
+    {
+      "true": "Eye Disease",
+      "pred": "Eye Disease",
+      "match": true,
+      "confidence": 0.9999911716463958,
+      "status": "confident",
+      "group_id": "g005493",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_origin_41_jpg.rf.cd897fcdd1e5d9e40dbc62d09d576810.jpg"
+    },
+    {
+      "true": "Fin Lesions",
+      "pred": "Fin Lesions",
+      "match": true,
+      "confidence": 0.9999931965160599,
+      "status": "confident",
+      "group_id": "g005577",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/valid/images/aug_xflip_320_jpg.rf.e9256dac76eb1a2804c0e839042c4826.jpg"
+    },
+    {
+      "true": "Fin Lesions",
+      "pred": "Fin Lesions",
+      "match": true,
+      "confidence": 0.9999767442692422,
+      "status": "confident",
+      "group_id": "g005578",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_yflip_325_jpg.rf.6c09c233d0c07341f709391591601248.jpg"
+    },
+    {
+      "true": "Fin Lesions",
+      "pred": "Fin Lesions",
+      "match": true,
+      "confidence": 0.999994548546587,
+      "status": "confident",
+      "group_id": "g005535",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_yflip_327_jpg.rf.ad4fb036d967778e67ee2de5c6cbcd3e.jpg"
+    },
+    {
+      "true": "Fin Lesions",
+      "pred": "Fin Lesions",
+      "match": true,
+      "confidence": 0.9999868316688455,
+      "status": "confident",
+      "group_id": "g005536",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_xflip_337_jpg.rf.9dd75abaff15d83c695204a4be903749.jpg"
+    },
+    {
+      "true": "Fin Lesions",
+      "pred": "Fin Lesions",
+      "match": true,
+      "confidence": 0.9999941793533017,
+      "status": "confident",
+      "group_id": "g005576",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_xflip_304_jpg.rf.3d24e5b70e90234df289732455b22256.jpg"
+    },
+    {
+      "true": "Fin Rot",
+      "pred": "Fin Rot",
+      "match": true,
+      "confidence": 0.9999998944880644,
+      "status": "confident",
+      "group_id": "g000226",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fin_rot/fin_rot_000.jpg"
+    },
+    {
+      "true": "Fin Rot",
+      "pred": "Fin Rot",
+      "match": true,
+      "confidence": 0.9999999547134708,
+      "status": "confident",
+      "group_id": "g000259",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fin_rot/fin_rot_047.jpg"
+    },
+    {
+      "true": "Fin Rot",
+      "pred": "Fin Rot",
+      "match": true,
+      "confidence": 0.9999998831048179,
+      "status": "confident",
+      "group_id": "g000232",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fin_rot/fin_rot_007.jpg"
+    },
+    {
+      "true": "Fin Rot",
+      "pred": "Fin Rot",
+      "match": true,
+      "confidence": 0.9999999774423814,
+      "status": "confident",
+      "group_id": "g000249",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fin_rot/fin_rot_034.jpg"
+    },
+    {
+      "true": "Fin Rot",
+      "pred": "Fin Rot",
+      "match": true,
+      "confidence": 0.9999999354583986,
+      "status": "confident",
+      "group_id": "g000228",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fin_rot/fin_rot_002.jpg"
+    },
+    {
+      "true": "Fungal Disease (Saprolegniasis)",
+      "pred": "Fungal Disease (Saprolegniasis)",
+      "match": true,
+      "confidence": 0.9999311083553053,
+      "status": "confident",
+      "group_id": "g027036",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_samuanders/Dataset_Nila/NTD-1/saprolegnia/Fungal diseases Saprolegniasis (19).jpg"
+    },
+    {
+      "true": "Fungal Disease (Saprolegniasis)",
+      "pred": "Fungal Disease (Saprolegniasis)",
+      "match": true,
+      "confidence": 0.9991952822635695,
+      "status": "confident",
+      "group_id": "g017719",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Fungal diseases Saprolegniasis/aug_0_9147.jpeg"
+    },
+    {
+      "true": "Fungal Disease (Saprolegniasis)",
+      "pred": "Fungal Disease (Saprolegniasis)",
+      "match": true,
+      "confidence": 0.9989345302507395,
+      "status": "confident",
+      "group_id": "g016001",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Fungal diseases Saprolegniasis/aug_0_3910.jpeg"
+    },
+    {
+      "true": "Fungal Disease (Saprolegniasis)",
+      "pred": "Fungal Disease (Saprolegniasis)",
+      "match": true,
+      "confidence": 0.9866498846718861,
+      "status": "confident",
+      "group_id": "g027006",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/south_asia_hf/images/test/Fungal diseases Saprolegniasis/test_0055.jpg"
+    },
+    {
+      "true": "Fungal Disease (Saprolegniasis)",
+      "pred": "Fungal Disease (Saprolegniasis)",
+      "match": true,
+      "confidence": 0.9977675810214148,
+      "status": "confident",
+      "group_id": "g016076",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Fungal diseases Saprolegniasis/aug_0_415.jpeg"
+    },
+    {
+      "true": "Fungal Infection",
+      "pred": "Fungal Infection",
+      "match": true,
+      "confidence": 0.9999997759521275,
+      "status": "confident",
+      "group_id": "g000272",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fungal_infection/fungal_infection_010.jpg"
+    },
+    {
+      "true": "Fungal Infection",
+      "pred": "Fungal Infection",
+      "match": true,
+      "confidence": 0.9999997998610181,
+      "status": "confident",
+      "group_id": "g000272",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fungal_infection/fungal_infection_006.jpg"
+    },
+    {
+      "true": "Fungal Infection",
+      "pred": "Fungal Infection",
+      "match": true,
+      "confidence": 0.999999361170665,
+      "status": "confident",
+      "group_id": "g000272",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/test/fungal_infection/fungal_infection_009.jpg"
+    },
+    {
+      "true": "Fungal Infection",
+      "pred": "Fungal Infection",
+      "match": true,
+      "confidence": 0.9999997999288296,
+      "status": "confident",
+      "group_id": "g000272",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/test/fungal_infection/fungal_infection_016.jpg"
+    },
+    {
+      "true": "Fungal Infection",
+      "pred": "Fungal Infection",
+      "match": true,
+      "confidence": 0.9999935921120734,
+      "status": "confident",
+      "group_id": "g000272",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/fungal_infection/fungal_infection_026.jpg"
+    },
+    {
+      "true": "Healthy",
+      "pred": "Healthy",
+      "match": true,
+      "confidence": 0.8550496184128189,
+      "status": "confident",
+      "group_id": "g030233",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/matsyadx_bd/images/Healthy Fish/Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_79/IMG20260213130319.jpg"
+    },
+    {
+      "true": "Healthy",
+      "pred": "Healthy",
+      "match": true,
+      "confidence": 0.9882944739490597,
+      "status": "confident",
+      "group_id": "g018141",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Healthy Fish/aug_0_1411.jpeg"
+    },
+    {
+      "true": "Healthy",
+      "pred": "Healthy",
+      "match": true,
+      "confidence": 0.9996477858933022,
+      "status": "confident",
+      "group_id": "g019790",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Healthy Fish/aug_0_648.jpeg"
+    },
+    {
+      "true": "Healthy",
+      "pred": "Healthy",
+      "match": true,
+      "confidence": 0.996336053193782,
+      "status": "confident",
+      "group_id": "g019856",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Healthy Fish/aug_0_6673.jpeg"
+    },
+    {
+      "true": "Healthy",
+      "pred": "Healthy",
+      "match": true,
+      "confidence": 0.9957953661883819,
+      "status": "confident",
+      "group_id": "g001449",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/6.Normal Nile Tilapia(NN)/6n (302).jpg"
+    },
+    {
+      "true": "Motile Aeromonad Septicemia",
+      "pred": "Motile Aeromonad Septicemia",
+      "match": true,
+      "confidence": 0.9999846710999035,
+      "status": "confident",
+      "group_id": "g002017",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Motile Aeromonad Septicemia/MAS (245).jpg"
+    },
+    {
+      "true": "Motile Aeromonad Septicemia",
+      "pred": "Motile Aeromonad Septicemia",
+      "match": true,
+      "confidence": 0.9999609671697617,
+      "status": "confident",
+      "group_id": "g001305",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Motile Aeromonad Septicemia/MAS (177).jpg"
+    },
+    {
+      "true": "Motile Aeromonad Septicemia",
+      "pred": "Motile Aeromonad Septicemia",
+      "match": true,
+      "confidence": 0.9999524981260066,
+      "status": "confident",
+      "group_id": "g001305",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/5.Motile Aeromonad Septicemia (MAS)/5q (383).jpg"
+    },
+    {
+      "true": "Motile Aeromonad Septicemia",
+      "pred": "Motile Aeromonad Septicemia",
+      "match": true,
+      "confidence": 0.9999932132501699,
+      "status": "confident",
+      "group_id": "g002840",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_ntd/extracted/archive/Dataset/NTD-2/5.Motile Aeromonad Septicemia (MAS)/q5 (171).jpg"
+    },
+    {
+      "true": "Motile Aeromonad Septicemia",
+      "pred": "Motile Aeromonad Septicemia",
+      "match": true,
+      "confidence": 0.9999946272445008,
+      "status": "confident",
+      "group_id": "g001198",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/5.Motile Aeromonad Septicemia (MAS)/5q (114).jpg"
+    },
+    {
+      "true": "Parasitic Disease",
+      "pred": "Parasitic Disease",
+      "match": true,
+      "confidence": 0.983093075865452,
+      "status": "confident",
+      "group_id": "g022480",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Parasitic diseases/aug_0_5610.jpeg"
+    },
+    {
+      "true": "Parasitic Disease",
+      "pred": "Parasitic Disease",
+      "match": true,
+      "confidence": 0.9507427375666603,
+      "status": "confident",
+      "group_id": "g004633",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/train_split/Parasitic diseases/Parasitic diseases_aug_101.jpg"
+    },
+    {
+      "true": "Parasitic Disease",
+      "pred": "Parasitic Disease",
+      "match": true,
+      "confidence": 0.9977255751099949,
+      "status": "confident",
+      "group_id": "g023558",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Parasitic diseases/aug_0_8799.jpeg"
+    },
+    {
+      "true": "Parasitic Disease",
+      "pred": "Parasitic Disease",
+      "match": true,
+      "confidence": 0.9685101521292807,
+      "status": "confident",
+      "group_id": "g022836",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Parasitic diseases/aug_0_6660.jpeg"
+    },
+    {
+      "true": "Parasitic Disease",
+      "pred": "Parasitic Disease",
+      "match": true,
+      "confidence": 0.9115501181934602,
+      "status": "confident",
+      "group_id": "g000622",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_atunnah/train/parasitic_infection/Parasitic_diseases_5.jpeg"
+    },
+    {
+      "true": "Red Spot",
+      "pred": "Red Spot",
+      "match": true,
+      "confidence": 0.9999993345673754,
+      "status": "confident",
+      "group_id": "g027136",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Redspot/13372.jpg"
+    },
+    {
+      "true": "Red Spot",
+      "pred": "Red Spot",
+      "match": true,
+      "confidence": 0.9999997077307111,
+      "status": "confident",
+      "group_id": "g027135",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Redspot/10.jpg"
+    },
+    {
+      "true": "Red Spot",
+      "pred": "Red Spot",
+      "match": true,
+      "confidence": 0.9999650819626545,
+      "status": "confident",
+      "group_id": "g027143",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_utpolkantidas/Fresh Water Fish Dataset/Redspot/koi.jpg"
+    },
+    {
+      "true": "Rotten Gills",
+      "pred": "Rotten Gills",
+      "match": true,
+      "confidence": 0.9999958183067583,
+      "status": "confident",
+      "group_id": "g005618",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_xflip_378_jpg.rf.69385a85f4787f7f1a8bd49e9b9c73d8.jpg"
+    },
+    {
+      "true": "Rotten Gills",
+      "pred": "Rotten Gills",
+      "match": true,
+      "confidence": 0.9999971116225225,
+      "status": "confident",
+      "group_id": "g005666",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_origin_472_jpg.rf.2da45be9f7ac95b6787b165f7556b4cd.jpg"
+    },
+    {
+      "true": "Rotten Gills",
+      "pred": "Rotten Gills",
+      "match": true,
+      "confidence": 0.9999944661168693,
+      "status": "confident",
+      "group_id": "g005666",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_xflip_472_jpg.rf.0c34edb8b08c7d1db4a311a8d1756b72.jpg"
+    },
+    {
+      "true": "Rotten Gills",
+      "pred": "Rotten Gills",
+      "match": true,
+      "confidence": 0.9999974825930147,
+      "status": "confident",
+      "group_id": "g005666",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/valid/images/aug_box_xflip_472_jpg.rf.9ec5dda357606cda1530ad1f14b140e7.jpg"
+    },
+    {
+      "true": "Rotten Gills",
+      "pred": "Rotten Gills",
+      "match": true,
+      "confidence": 0.9999699970692325,
+      "status": "confident",
+      "group_id": "g005645",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_niniflo/Fishv3-Disease-2/train/images/aug_box_yflip_94_jpg.rf.48e9121169ad79b3a0c538ea19df4be2.jpg"
+    },
+    {
+      "true": "Streptococcosis",
+      "pred": "Streptococcosis",
+      "match": true,
+      "confidence": 0.9995919232604586,
+      "status": "confident",
+      "group_id": "g000762",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Streptococcosis/STr (154).jpg"
+    },
+    {
+      "true": "Streptococcosis",
+      "pred": "Streptococcosis",
+      "match": true,
+      "confidence": 0.9998226482480072,
+      "status": "confident",
+      "group_id": "g002483",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Streptococcosis/STr (62).jpg"
+    },
+    {
+      "true": "Streptococcosis",
+      "pred": "Streptococcosis",
+      "match": true,
+      "confidence": 0.9991629261866205,
+      "status": "confident",
+      "group_id": "g002424",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Streptococcosis/STr (458).jpg"
+    },
+    {
+      "true": "Streptococcosis",
+      "pred": "Streptococcosis",
+      "match": true,
+      "confidence": 0.9997598415255192,
+      "status": "confident",
+      "group_id": "g000755",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Streptococcosis/STr (256).jpg"
+    },
+    {
+      "true": "Streptococcosis",
+      "pred": "Streptococcosis",
+      "match": true,
+      "confidence": 0.9997463930185805,
+      "status": "confident",
+      "group_id": "g002865",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_ntd/extracted/archive/Dataset/NTD-2/1.Streptococcosis  (STr)/qa (111).jpg"
+    },
+    {
+      "true": "Tilapia Lake Virus",
+      "pred": "Tilapia Lake Virus",
+      "match": true,
+      "confidence": 0.9999850925226221,
+      "status": "confident",
+      "group_id": "g002513",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Tilapia Lake Virus/TiLV (19).jpg"
+    },
+    {
+      "true": "Tilapia Lake Virus",
+      "pred": "Tilapia Lake Virus",
+      "match": true,
+      "confidence": 0.9999488667529219,
+      "status": "confident",
+      "group_id": "g002656",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Tilapia Lake Virus/TiLV (99).jpg"
+    },
+    {
+      "true": "Tilapia Lake Virus",
+      "pred": "Tilapia Lake Virus",
+      "match": true,
+      "confidence": 0.9999832221639436,
+      "status": "confident",
+      "group_id": "g001119",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/4.Tilapia Lake virus (TiLV)/TL (82).jpg"
+    },
+    {
+      "true": "Tilapia Lake Virus",
+      "pred": "Tilapia Lake Virus",
+      "match": true,
+      "confidence": 0.9999838786501669,
+      "status": "confident",
+      "group_id": "g002578",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_djragadio_tilapia/extracted/Model Training/Tilapia Lake Virus/TiLV (189).jpg"
+    },
+    {
+      "true": "Tilapia Lake Virus",
+      "pred": "Tilapia Lake Virus",
+      "match": true,
+      "confidence": 0.9999782762446885,
+      "status": "confident",
+      "group_id": "g001119",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_chanachai_tilapia/archive/Dataset/4.Tilapia Lake virus (TiLV)/TL (210).jpg"
+    },
+    {
+      "true": "Viral White Tail Disease",
+      "pred": "Viral White Tail Disease",
+      "match": true,
+      "confidence": 0.9862836596539997,
+      "status": "confident",
+      "group_id": "g004956",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_irfanulhuda/extracted/New Dataset/train_split/Viral diseases White tail disease/Viral diseases White tail disease_aug_60.jpg"
+    },
+    {
+      "true": "Viral White Tail Disease",
+      "pred": "Viral White Tail Disease",
+      "match": true,
+      "confidence": 0.9992454492044909,
+      "status": "confident",
+      "group_id": "g024363",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Viral diseases White tail disease/aug_0_2206.jpeg"
+    },
+    {
+      "true": "Viral White Tail Disease",
+      "pred": "Viral White Tail Disease",
+      "match": true,
+      "confidence": 0.9963352496063376,
+      "status": "confident",
+      "group_id": "g026499",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Viral diseases White tail disease/aug_0_8683.jpeg"
+    },
+    {
+      "true": "Viral White Tail Disease",
+      "pred": "Viral White Tail Disease",
+      "match": true,
+      "confidence": 0.9945572751572456,
+      "status": "confident",
+      "group_id": "g025819",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train_Augmented/Viral diseases White tail disease/aug_0_655.jpeg"
+    },
+    {
+      "true": "Viral White Tail Disease",
+      "pred": "Viral White Tail Disease",
+      "match": true,
+      "confidence": 0.9984491404996776,
+      "status": "confident",
+      "group_id": "g004829",
+      "file": "/home/dev/WorkSpace/FishDProj/data/downloads/kaggle_rukesh17/Fish Disease Dataset/Train/Viral diseases White tail disease/Viral diseases White tail disease (149).jpg"
+    }
+  ]
+}

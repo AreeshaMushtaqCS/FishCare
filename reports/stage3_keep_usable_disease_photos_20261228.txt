@@ -1,0 +1,137 @@
+FishCare step 3: keep only usable disease photos
+Created: 2026-12-28T18:29:12
+
+Input: data/inventory/image_inventory_step2.csv
+Kept table: data/inventory/step3_kept_usable.csv
+Set-aside table: data/inventory/step3_set_aside.csv
+All-rows status: data/inventory/step3_status_all.csv
+
+Input image files: 83977
+Kept named disease or healthy photos: 61266
+Set aside: 22711
+Kept rows marked original_like: 17745
+Files were not hashed. Labels were not mapped to FishCare classes.
+Step 4 was not started.
+
+Keep rule: named disease folders and healthy folders.
+Set-aside rules:
+- species-only folders and species YOLO classes
+- YOLO mixed boxes
+- nutritional-deficiency climbing-perch photos
+- RMS trout photographs without a FishCare disease label
+- numbered folders whose class names are unknown
+- binary sick/infected labels
+- symptom folders
+- unknown or unlabeled photos
+
+Kept by label kind
+   48409  disease_label
+   12857  healthy_label
+
+Kept by copy kind
+   27097  augmented_copy
+   17745  original_like
+   16152  re_upload
+     272  unknown
+
+Set aside by reason
+    8519  species-only folder or species YOLO class
+    7213  binary sick/infected label, not a named disease
+    2707  numbered folder whose class names are unknown
+    2020  YOLO mixed boxes or several classes in one image
+    1502  RMS trout photograph without a FishCare disease label
+     491  symptom folder, not a named disease
+     200  nutritional-deficiency climbing-perch photos
+      59  unknown or unconfirmed class name
+
+Kept by source
+     163 kept /    142 set aside  kaggle_alaamahmoud
+    2145 kept /      0 set aside  kaggle_atunnah
+       0 kept /    652 set aside  kaggle_belangeri
+    1795 kept /      0 set aside  kaggle_chanachai_tilapia
+     420 kept /    200 set aside  kaggle_climbing_perch
+    2474 kept /      0 set aside  kaggle_djragadio_tilapia
+    6114 kept /      0 set aside  kaggle_ghosthimura
+    3503 kept /      0 set aside  kaggle_irfanulhuda
+    2400 kept /      0 set aside  kaggle_jihad080
+       0 kept /   2055 set aside  kaggle_moonburntcat
+    3159 kept /   7868 set aside  kaggle_niniflo
+    3053 kept /      0 set aside  kaggle_ntd
+   23808 kept /      0 set aside  kaggle_rukesh17
+     696 kept /      0 set aside  kaggle_samuanders
+    2869 kept /      0 set aside  kaggle_shuvoalok
+      33 kept /     59 set aside  kaggle_utpoldas
+     133 kept /      0 set aside  kaggle_utpolkantidas
+       0 kept /   5785 set aside  kaggle_wisnusatrio_class
+    3248 kept /   3114 set aside  kaggle_wisnusatrio_fist
+    2137 kept /      0 set aside  matsyadx_bd
+     479 kept /    843 set aside  mendeley_salmonscan
+     187 kept /    491 set aside  mendeley_tilapia
+    2450 kept /      0 set aside  south_asia_hf
+       0 kept /   1502 set aside  zenodo_rms
+
+Kept original class names
+    5355  Healthy Fish
+    4807  Bacterial diseases - Aeromoniasis
+    4445  Bacterial gill disease
+    4437  Parasitic diseases
+    4428  Bacterial Red disease
+    4422  Viral diseases White tail disease
+    4419  Fungal diseases Saprolegniasis
+    3248  sehat
+    1682  MAS
+    1593  Prd
+    1537  TiLV
+    1437  Col
+    1383  NN
+    1351  STr
+    1100  Rotten Gills
+    1001  bacterial_infection
+     970  EUS
+     944  5.Motile Aeromonad Septicemia (MAS)
+     905  6.Normal Nile Tilapia(NN)
+     873  4.Tilapia Lake virus (TiLV)
+     871  2.Parasitic Diseases (Prd)
+     838  Fin Lesions
+     747  Eye Disease
+     653  Bacterial Red Diseases
+     652  1.Streptococcosis (STr)
+     642  FreshFish
+     559  Streptococcosis
+     481  3.Columnaris Disease(Col)
+     418  Tilapia Lake Virus
+     414  Parasitic Diseases
+     408  Normal Tilapia
+     357  Columnaris Disease
+     353  fungal_infection
+     343  healthy
+     332  Epizootic Ulcerative Syndrome (EUS)
+     318  Motile Aeromonad Septicemia
+     300  EUS Disease
+     289  parasitic_infection
+     281  streptococcosis
+     275  Bacterial Gill Diseases
+     249  saprolegnia
+     220  NCP normal climbing perch
+     200  BI bacterial infection
+     187  Healthy
+     166  normal_nile_tilapia
+     122  1.Streptococcosis  (STr)
+      59  fin_rot
+      50  swim_bladder_disease
+      50  white_spot_disease
+      31  Redspot
+      26  Argulus
+      14  Broken antennae and rostrum
+      11  Tail And Fin Rot
+       7  THE BACTERIAL GILL ROT
+       6  Red Spot
+
+Notes
+- Augmented copies and re-uploads of named disease or healthy folders stay in the kept table. Hashing and copy removal are later steps.
+- mendeley_tilapia Healthy photos are kept. Eye, Fin and Skin symptom photos are set aside.
+- SalmonScan and alaamahmoud FreshFish/healthy photos are kept. InfectedFish photos are set aside.
+- wisnusatrio sehat photos are kept. sakit and species folders are set aside.
+- niniflo single disease classes EUS, Eye Disease, Fin Lesions and Rotten Gills are kept. Species and mixed boxes are set aside.
+- belangeri and moonburntcat are set aside because the folders are numbered 1-5.
+- All 1,502 RMS photographs are set aside.
